@@ -1,0 +1,208 @@
+{
+  "scope": "Independent checks of the original Chapter22--26 application examples.\n\nFinite state enumeration, actual-choice comparisons, resource accounts,\nglobal grids, and derivative checks complement the manuscript derivations.\nNo example is an empirical or legal-policy calibration.",
+  "passed": 85,
+  "total": 85,
+  "checks": {
+    "medical_first_best_number": true,
+    "medical_first_best_global": true,
+    "medical_patient_full_cover_global": true,
+    "medical_budget_actual_use": true,
+    "medical_optimal_resource_account": true,
+    "medical_contractible_vs_autonomous": true,
+    "medical_contractible_utility": true,
+    "medical_derivative_finite_difference": true,
+    "care_resource_account_0": true,
+    "care_resource_account_5": true,
+    "care_resource_account_12.5": true,
+    "care_resource_account_20": true,
+    "care_resource_account_60": true,
+    "care_small_no_improvement": true,
+    "care_threshold": true,
+    "care_full_allocation": true,
+    "care_full_globally_preferred": true,
+    "care_public_only_utility": true,
+    "life_full_global": true,
+    "life_equal_consumption": true,
+    "life_household_expected_budget": true,
+    "annuity_allocation": true,
+    "annuity_expected_funding": true,
+    "annuity_global_bond_grid": true,
+    "annuity_vs_bond_same_saving": true,
+    "annuity_positive_current_consumption": true,
+    "survival_event_mass": true,
+    "annuity_two_period_value": true,
+    "death_two_period_value": true,
+    "longevity_mixture_probability_mass": true,
+    "longevity_variance_enumerated": true,
+    "longevity_common_limit_positive": true,
+    "mortality_complement_all_states": true,
+    "liability_high_care_social": true,
+    "liability_full_fixed_no_care": true,
+    "liability_deductible_implementation": true,
+    "liability_quoted_budget": true,
+    "liability_negligence_comparison": true,
+    "liability_recovery_gaps": true,
+    "liability_defense_inside_limit": true,
+    "enterprise_uninsured_terminal": true,
+    "enterprise_insured_terminal": true,
+    "enterprise_threshold": true,
+    "enterprise_grid_expected_gain": true,
+    "enterprise_expense_threshold": true,
+    "enterprise_expense_terminal": true,
+    "enterprise_delay_no_current_project": true,
+    "network_outcome_distribution": true,
+    "network_marginals": true,
+    "network_joint": true,
+    "network_covariance": true,
+    "network_count_variance": true,
+    "network_same_marginal_independent_variance": true,
+    "network_probability_mass_(0.1, 0.1, 0)": true,
+    "network_formula_(0.1, 0.1, 0)": true,
+    "network_probability_mass_(0.1, 0.1, 1)": true,
+    "network_formula_(0.1, 0.1, 1)": true,
+    "network_probability_mass_(0.2, 0.3, 0.7)": true,
+    "network_formula_(0.2, 0.3, 0.7)": true,
+    "network_probability_mass_(0.8, 0.4, 0.5)": true,
+    "network_formula_(0.8, 0.4, 0.5)": true,
+    "network_no_transmission_independent": true,
+    "network_full_transmission_equal": true,
+    "network_own_prevention_derivative": true,
+    "network_other_prevention_derivative": true,
+    "robust_quantile_tail_all_laws": true,
+    "robust_quantile_stricter_candidate": true,
+    "technology_uninsured_preference": true,
+    "technology_ce_value": true,
+    "technology_insured_preference": true,
+    "technology_fair_indemnity_price": true,
+    "technology_output_gain": true,
+    "technology_uninsured_expected_resources": true,
+    "technology_transfer_mean_zero": true,
+    "log_sharing_resource_50": true,
+    "log_sharing_marginal_50": true,
+    "log_sharing_resource_100": true,
+    "log_sharing_marginal_100": true,
+    "log_sharing_resource_300": true,
+    "log_sharing_marginal_300": true,
+    "log_sharing_own_income_offset": true,
+    "group_separate_payment": true,
+    "group_transferable_payment": true,
+    "group_resource_conservation": true,
+    "group_transferability_bound_grid": true
+  },
+  "results": {
+    "medical": {
+      "prescribed_treatment": 17.45558575900995,
+      "consumption": 98.254441424099,
+      "welfare": 4.66626564629603,
+      "autonomous_full_cover_welfare": 4.664967478670572
+    },
+    "care": {
+      "public_only": [
+        100.0,
+        50.0,
+        10.0,
+        4.466540749876103
+      ],
+      "small_I5": [
+        99.0,
+        50.0,
+        6.0,
+        4.458500481193301
+      ],
+      "full": [
+        88.0,
+        88.0,
+        0,
+        4.477336814478207
+      ]
+    },
+    "annuity": {
+      "current_consumption": 55.55555555555556,
+      "contribution": 44.44444444444444,
+      "survivor_consumption": 55.55555555555555,
+      "five_member_average_survival_variance": 0.05550000000000001
+    },
+    "enterprise": {
+      "uninsured": {
+        "b": 0,
+        "expense": 0,
+        "premium": 0.0,
+        "cash": [
+          50.0,
+          10.0
+        ],
+        "invest": [
+          true,
+          false
+        ],
+        "terminal": [
+          60.0,
+          10.0
+        ],
+        "mean_terminal": 50.0
+      },
+      "insured": {
+        "b": 25,
+        "expense": 0,
+        "premium": 5.0,
+        "cash": [
+          45.0,
+          30.0
+        ],
+        "invest": [
+          true,
+          true
+        ],
+        "terminal": [
+          55.0,
+          40.0
+        ],
+        "mean_terminal": 52.0
+      },
+      "expense1": {
+        "b": 26.25,
+        "expense": 1,
+        "premium": 6.25,
+        "cash": [
+          43.75,
+          30.0
+        ],
+        "invest": [
+          true,
+          true
+        ],
+        "terminal": [
+          53.75,
+          40.0
+        ],
+        "mean_terminal": 51.0
+      }
+    },
+    "network": {
+      "none": 0.81,
+      "only1": 0.045000000000000005,
+      "only2": 0.045000000000000005,
+      "both": 0.10000000000000002,
+      "p1": 0.14500000000000002,
+      "p2": 0.14500000000000002,
+      "covariance": 0.07897500000000002,
+      "count_variance": 0.40590000000000004
+    },
+    "technology": {
+      "uninsured_risky_ce": 173.20508075688775,
+      "safe_consumption": 180,
+      "insured_risky_consumption": [
+        200,
+        200
+      ],
+      "expected_output_gain": 20
+    },
+    "group_capital": {
+      "separate_payment": 100,
+      "transferable_payment": 120,
+      "separate_equity": 60,
+      "transferable_equity": 40,
+      "total_assets": 160
+    }
+  }
+}

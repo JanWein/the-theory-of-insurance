@@ -1,0 +1,391 @@
+{
+  "purpose": "Sources actually checked for the English manuscript; update as chapters are researched.",
+  "records": [
+    {
+      "key": "arrow1963",
+      "status": "original article accessed",
+      "url": "https://casbs.stanford.edu/sites/default/files/media/file/kenneth-arrow-medical-care.pdf",
+      "use": "Institutional importance of uncertainty and information; detailed health discussion reserved for later chapter. Original exposition and demonstrations are not quotations."
+    },
+    {
+      "key": "artzner1999",
+      "status": "published metadata verified at publisher; original July22,1998 author preprint accessed and downloaded from ETH; cash/monotonicity/subadditivity/homogeneity definitions and quantile counterexample discussion inspected",
+      "url": "https://doi.org/10.1111/1467-9965.00068",
+      "original_preprint": "https://people.math.ethz.ch/~delbaen/ftp/preprints/CoherentMF.pdf",
+      "use": "Coherent-risk-measure attribution. Chapter13 uses an explicitly loss-positive convention and independently constructed discrete VaR/ES example and positive-part proof; it does not identify a discrete conditional tail mean with ES."
+    },
+    {
+      "key": "borch1962",
+      "status": "bibliographic metadata verified at NHH author institution; original JSTOR landing page accessed, full text not obtained",
+      "url": "https://doi.org/10.2307/1909887",
+      "metadata_source": "https://nhh.no/en/departments/business-and-management-science/pioneers-and-honorary-doctors---department-of-business-and-management-science/karl-h.-borch",
+      "use": "Historical attribution only until full-text research; statewise Pareto conditions independently derived in manuscript."
+    },
+    {
+      "key": "brownfinkelstein2008",
+      "status": "Published original MIT PDF downloaded/extracted; title/pages and introduction including means-testing/secondary-payer mechanism inspected; detailed model calibration and result tables not audited",
+      "url": "https://doi.org/10.1257/aer.98.3.1083",
+      "original": "https://economics.mit.edu/sites/default/files/2022-08/The%20Interaction%20of%20Public%20and%20Private%20Insurance-%20M.pdf",
+      "use": "Limited public/private care crowd-out mechanism attribution. Chapter22 public-floor example independently constructed; no empirical coefficient or current Medicaid eligibility rule imported."
+    },
+    {
+      "key": "buhlmann1967",
+      "status": "CAS original 1967 PDF downloaded and extracted; Sections 4 and 5, conditional-mean equilibrium and linear least-squares approximation read; CAS metadata and publisher search record checked",
+      "url": "https://doi.org/10.1017/S0515036100008989",
+      "original": "https://www.casact.org/sites/default/files/database/astin_vol4no3_199.pdf",
+      "use": "Historical credibility attribution; beta-Bernoulli illustration, predictive count variance, reporting and effort examples independently derived. Not the different 1969 article with the same title."
+    },
+    {
+      "key": "chetty2006",
+      "status": "Published bibliographic metadata checked at journal; original NBER Working Paper11386, revised February2006, downloaded and extracted; introduction and Section2 setup, envelope proof and budget derivative inspected",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0047272706000223",
+      "original": "https://www.nber.org/system/files/working_papers/w11386/w11386.pdf",
+      "use": "Brief attribution of consumption-smoothing and incentive tradeoff; Chapter21 derives and globally checks its own explicitly different probability/effort model. No empirical calibration or copied numerical result."
+    },
+    {
+      "key": "cochrane1995",
+      "status": "Author research page and its premium-increase-insurance description read; journal title, volume and pages verified there. Scanned original downloaded but text extraction empty; full original not read",
+      "url": "https://www.johnhcochrane.com/research-all/time-consistent-health-insurance",
+      "use": "Historical attribution for portable compensation against premium increases only; original two-type budget equivalence derived in Chapter19 without claiming replication of the full article."
+    },
+    {
+      "key": "cole2013",
+      "status": "original published article accessed through World Bank repository and downloaded; introduction, contract description, basis-risk discussion and randomized price, endorsement, cash-reward and education intervention descriptions inspected",
+      "url": "https://documents1.worldbank.org/curated/en/365141468035383446/pdf/929230JRN0130A00Box385285B00PUBLIC0.pdf",
+      "doi": "10.1257/app.5.1.104",
+      "use": "Rainfall-index insurance application and setting-specific price/nonprice adoption frictions; no quantitative estimate imported into the constructed four-state example."
+    },
+    {
+      "key": "courbage2025",
+      "status": "publisher abstract and bibliographic record checked; full chapter not obtained",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-69674-9_2",
+      "use": "Definitions and scope of prevention/precaution literature; not treated as a full-text review."
+    },
+    {
+      "key": "cumminsdoherty2006",
+      "status": "Published original PDF downloaded from university-hosted insurance readings; abstract, introduction, marketing channels and intermediary functions discussion read; publisher metadata checked",
+      "url": "https://doi.org/10.1111/j.1539-6975.2006.00180.x",
+      "original": "https://firn.garven.com/readings/distribution/Cummins_Doherty_2006JRI.pdf",
+      "use": "Qualitative intermediary services and compensation mechanisms, with commercial property-casualty scope; no empirical commission estimate imported. Adviser preference illustration is expressly constructed."
+    },
+    {
+      "key": "currat2026",
+      "status": "Official landing date/authors verified; complete44-page FSI paper downloaded/extracted; title, executive-summary underwriting/accumulation paragraphs and scope inspected, not annexes or complete interview analysis",
+      "url": "https://www.bis.org/publications/fsi-insight-75-cyber-insurance-unpacked-corporate-digital-safety-net",
+      "original": "https://www.bis.org/publications/fsi-insight-75-cyber-insurance-unpacked-corporate-digital-safety-net.pdf",
+      "use": "Qualitative shared-dependency accumulation and contract/underwriting scope only. Two-node numerical network is original; no market-size forecast, AI prediction or calibrated probability imported. Views are authors, not binding BIS rules."
+    },
+    {
+      "key": "dionne2025a",
+      "status": "publisher description and contents checked; individual chapters not assumed read",
+      "url": "https://link.springer.com/book/10.1007/978-3-031-69561-2",
+      "use": "Scope and further reading."
+    },
+    {
+      "key": "dionne2025b",
+      "status": "publisher description and contents checked; individual chapters not assumed read",
+      "url": "https://link.springer.com/book/10.1007/978-3-031-69674-9",
+      "use": "Scope and further reading."
+    },
+    {
+      "key": "dohertyschlesinger1990",
+      "status": "publisher authors, title, journal, date, pages and DOI verified; full article not obtained",
+      "url": "https://academic.oup.com/qje/article-abstract/105/1/243/1928501",
+      "doi": "10.2307/2937829",
+      "use": "Historical further-reading reference on contract nonperformance only. Book identities and numerical guarantee/default examples are independently derived, not represented as the paper's complete results."
+    },
+    {
+      "key": "ehrlichbecker1972",
+      "status": "publisher title, authors, journal, volume, pages and DOI verified; full text not obtained",
+      "url": "https://www.journals.uchicago.edu/doi/10.1086/259916",
+      "use": "Attribution for the market-insurance/self-insurance/self-protection distinction. Chapter 4 derives its own specified models."
+    },
+    {
+      "key": "einavfinkelstein2011",
+      "status": "published journal metadata verified; original January 2011 NBER working paper downloaded directly and introductory fixed-product demand, average-cost, marginal-cost and welfare framework read locally",
+      "url": "https://www.nber.org/papers/w16723",
+      "original_working_paper": "https://www.nber.org/system/files/working_papers/w16723/w16723.pdf",
+      "doi": "10.1257/jep.25.1.115",
+      "use": "Selection-cost framework attribution. Linear schedules and numerical subsidies in Chapter 9 are independently constructed, with an explicit no-income-effect money-metric welfare assumption."
+    },
+    {
+      "key": "eiopa2025ai",
+      "status": "official dated supervisory communication read; linked opinion landing page accessed, full opinion not treated as read",
+      "url": "https://www.eiopa.europa.eu/eiopa-publishes-opinion-ai-governance-and-risk-management-2025-08-06_en",
+      "date": "2025-08-06",
+      "use": "Dated illustration of governance topics around AI in insurance, limited to data governance, fairness, explainability, cybersecurity and human oversight. Not presented as complete legal guidance or a statement of all rules in force in December 2026."
+    },
+    {
+      "key": "eiopa2025costs",
+      "status": "Official report landing page and product definitions table in the report inspected.",
+      "url": "https://www.eiopa.europa.eu/publications/costs-and-past-performance-report-2025_en",
+      "use": "Chapter 23 distinguishes investment-linked and participating benefits. No return or cost estimates used."
+    },
+    {
+      "key": "eiopa2026igs",
+      "status": "Official landing date verified and complete31-page final advice downloaded/extracted; introduction, Sections3.40-3.43 continuation and3.60-3.62 hybrid funding options and preference inspected",
+      "url": "https://www.eiopa.europa.eu/publications/eiopas-advice-minimum-common-standards-insurance-guarantee-schemes-igs-eu_en",
+      "use": "Dated institutional illustration of continuation and funding; document dated31August2026, published1September2026. Explicitly technical advice, not a harmonized enacted entitlement. No annex or detailed national implementation claimed read."
+    },
+    {
+      "key": "finkelsteinmcgarry2006",
+      "status": "original published article accessed and downloaded; abstract, introduction, conceptual background and conditional-information empirical strategy inspected; no complete replication performed",
+      "url": "https://elearning.uniroma1.it/pluginfile.php/971317/mod_resource/content/8/FinkelsteinMcGarry06.pdf",
+      "doi": "10.1257/aer.96.4.938",
+      "use": "Setting-specific evidence on multidimensional private information and offsetting coverage-risk associations. No empirical coefficient imported. The two-type CARA illustration is original."
+    },
+    {
+      "key": "finkelsteinpoterba2004",
+      "status": "Publisher metadata and183-208pages checked; original MIT PDF downloaded/extracted, abstract and introduction through annuity selection definitions inspected; empirical tables not replicated",
+      "url": "https://doi.org/10.1086/379936",
+      "original": "https://economics.mit.edu/sites/default/files/2022-08/Adverse%20Selection%20in%20Insurance%20Markets%20%20Policyhold.pdf",
+      "use": "Setting-specific selection across contract features; explicitly does not claim that size alone diagnoses every market or all findings establish causality."
+    },
+    {
+      "key": "friedland2010",
+      "status": "Actual CAS version-three PDF downloaded. Title page and development-technique material, including matched age pairs and common averaging choices, inspected.",
+      "url": "https://www.casact.org/sites/default/files/2021-03/5_Friedland.pdf",
+      "use": "Chapter 13 uses its own paid development triangle and prior-ultimate comparison."
+    },
+    {
+      "key": "froot2007",
+      "status": "published original accessed and downloaded from university-hosted copy; abstract, introduction, capital/underwriting/hedging timing and initial capital-friction model setup inspected",
+      "url": "https://firn.garven.com/readings/risk_management/Froot_2007JRI.pdf",
+      "doi": "10.1111/j.1539-6975.2007.00213.x",
+      "use": "Attribution for joint underwriting, hedging and financing under frictions. No empirical quote or model coefficient imported, and no claim to a full proof-by-proof reading of all27 pages."
+    },
+    {
+      "key": "frootscharfsteinstein1993",
+      "status": "Published journal metadata/DOI checked at publisher; original1992NBER4084 scanned PDF downloaded; abstract visually read at1300px, text extraction empty; full theory/appendices not read",
+      "url": "https://doi.org/10.1111/j.1540-6261.1993.tb05123.x",
+      "original": "https://www.nber.org/system/files/working_papers/w4084/w4084.pdf",
+      "use": "Limited investment-funding mechanism attribution. Discrete business-interruption example original, not a replication or imported corporate-finance book structure."
+    },
+    {
+      "key": "gerbergoovaertskaas1987",
+      "status": "Publisher metadata, original abstract and introductory collective risk model inspected.",
+      "url": "https://doi.org/10.2143/AST.17.2.2014970",
+      "use": "Classical time and severity of ruin in Chapter 16. The book derives a separate discrete example."
+    },
+    {
+      "key": "handel2013",
+      "status": "original published article downloaded from author university site; abstract and introductory active-choice/default design and selection interaction inspected",
+      "url": "https://eml.berkeley.edu/~bhandel/wp/Handel_ASIN_2013.pdf",
+      "doi": "10.1257/aer.103.7.2643",
+      "use": "Setting-specific empirical/model-based example of inertia interacting with endogenous insurance prices. No quantitative welfare estimate imported or universal policy conclusion asserted."
+    },
+    {
+      "key": "hansmann1985",
+      "status": "Publisher bibliographic record checked. Yale faculty download contained only a one-page HeinOnline placeholder, and alternate repository returned HTML; full article not obtained",
+      "url": "https://doi.org/10.1093/oxfordjournals.jleo.a036884",
+      "use": "Classic mutual-versus-stock reference only; ownership cash flows and mutual numerical example independently derived, no specific historical or empirical finding attributed."
+    },
+    {
+      "key": "hendellizzeri2003",
+      "status": "Published metadata checked at QJE. Original NBER January2000 Working Paper7470 downloaded; extracted introduction is font-offset encoded but legible after character correction; introductory model commitments and front-loading predictions inspected, not empirical tables or appendices",
+      "url": "https://doi.org/10.1162/00335530360535216",
+      "original": "https://www.nber.org/system/files/working_papers/w7470/w7470.pdf",
+      "use": "Brief historical attribution for one-sided commitment and front-loading; no empirical finding or magnitude reproduced. Chapter19 two-period example is original and fully specified."
+    },
+    {
+      "key": "hendren2013",
+      "status": "published original article accessed through MIT; abstract and introductory no-trade argument and empirical scope inspected",
+      "url": "https://economics.mit.edu/sites/default/files/2023-07/Private%20Information%20and%20Insurance%20Rejections%20-%20Publication.pdf",
+      "doi": "10.3982/ECTA10931",
+      "use": "Brief contextual reference on missing trade and rejections in particular non-group insurance settings. The manuscript does not assert or reproduce the full no-trade theorem."
+    },
+    {
+      "key": "hirshleifer1971",
+      "status": "original scanned article accessed; cover metadata and machine-readable opening page verified, bibliographic scope and contribution cross-checked at UCLA author institution; no claim to complete original-text reading",
+      "url": "https://people.duke.edu/~qc2/BA532/1971%20AER%20Hirshleifer.pdf",
+      "metadata_source": "https://economics.ucla.edu/person/jack-hirshleifer/",
+      "doi": "10.2307/1811850",
+      "use": "Historical attribution for private versus social value of information. Chapter 11 independently proves its specified three-date insurance comparison; it does not identify that proof with a general theorem of the paper."
+    },
+    {
+      "key": "holmstrom1979",
+      "status": "original university-hosted scanned article downloaded; cover metadata and first substantive page visually inspected",
+      "url": "https://people.duke.edu/~qc2/BA532/1979%20Rand%20Holmstrom.pdf",
+      "use": "Attribution for hidden action and informative signals; insurance formulation additionally checked in Parra/Winter. No claim to a complete reading of all original pages."
+    },
+    {
+      "key": "iais2020liquidity",
+      "status": "official25-page application paper accessed and downloaded; introduction, scope, governance, liquidity-risk identification, policyholder behavior, collateral and transferability sections inspected",
+      "url": "https://www.iais.org/uploads/2022/01/200629-Application-Paper-on-Liquidity-Risk-Management.pdf",
+      "date": "2020-06-29",
+      "use": "Dated institutional context for liquidity identification and planning. Chapter16 explicitly says application guidance, not a universal legal liquidity rule; cash-sale and run games are original hypothetical examples."
+    },
+    {
+      "key": "iais2023pps",
+      "status": "official December2023 issues paper accessed; contents, coverage scope and funding discussion including sources, ex-ante/ex-post funding and sector-wide stress inspected",
+      "url": "https://www.iais.org/uploads/2023/12/Issues-Paper-on-roles-and-functioning-of-policyholder-protection-schemes-PPSs.pdf",
+      "use": "Dated discussion of protection-scheme design, not an assertion of uniform law. Chapter15 shared-fund arithmetic is original and distinguishes promised scheme benefits from funded actual payments."
+    },
+    {
+      "key": "iais2024principles",
+      "status": "official December2024 document downloaded; ICP14 introductory valuation and total-balance-sheet guidance and ICP17 introductory capital-adequacy/total-balance-sheet guidance read locally; detailed group and calibration provisions not treated as fully read",
+      "url": "https://www.iais.org/uploads/2024/12/IAIS-ICPs-and-ComFrame-adopted-in-December-2024.pdf",
+      "use": "Valuation/capital consistency and dated total-balance-sheet context in Chapters13–14. No numerical regulatory calibration or claim to universal jurisdictional implementation. Further public-insurance/regulation chapter must research its detailed applicable provisions."
+    },
+    {
+      "key": "ifrs17overview",
+      "status": "official IFRS Foundation overview and standard-history section read; full standard and implementation material not treated as read",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-17-insurance-contracts/",
+      "accessed": "2026-12-07",
+      "use": "Brief accounting-context distinction between fulfilment cash flows and contractual service margin. No complete IFRS17 measurement, capital eligibility or jurisdiction-specific accounting advice claimed. Undated web overview is cited n.d., not assigned a fabricated publication year."
+    },
+    {
+      "key": "jaffeewalden2013",
+      "status": "original September4,2013 working-paper version accessed and downloaded; abstract, introduction, Sections2–3 funded-indemnity setup, deductible/cap structure and endogenous-capital first-order conditions inspected; full appendices not treated as completely read",
+      "url": "https://faculty.haas.berkeley.edu/walden/HaasWebpage/17._optimalinsurance2013.pdf",
+      "use": "Connection between contract design, limited liability and costly internal funds. Chapters5 and13–15 derive their own contributed-equity examples and explicitly distinguish the paper's internal-funding variable/cost convention. No general theorem is inferred by relabeling its funding as contributed K."
+    },
+    {
+      "key": "karlan2014",
+      "status": "Published original university-hosted PDF downloaded/extracted; authors/pages/DOI, abstract and introductory northern Ghana randomized cash/insurance design and motivation inspected; treatment tables not independently replicated",
+      "url": "https://doi.org/10.1093/qje/qju002",
+      "original": "https://cega.berkeley.edu/wp-content/uploads/2021/03/Agricultural-Decisions-after-Relaxing-Credit-and-Risk-Constraints.pdf",
+      "use": "Setting-specific evidence of changed investment/production choices, with basis/trust qualifications. No magnitude imported; original two-technology illustration is not an empirical calibration."
+    },
+    {
+      "key": "kimball1990",
+      "status": "published DOI and journal metadata checked at author institution; 1989 NBER original working-paper introductory sections accessed locally",
+      "url": "https://doi.org/10.2307/2938334",
+      "original_working_paper": "https://www.nber.org/system/files/working_papers/w2848/w2848.pdf",
+      "metadata_source": "https://experts.colorado.edu/display/pubid_151814",
+      "use": "Attribution for systematic prudence theory; elementary saving comparison independently derived."
+    },
+    {
+      "key": "manning1987",
+      "status": "Published original scanned PDF downloaded; text extraction empty; journal page251 title, SIX authors including M.SusanMarquis, abstract and opening text visually read at1300px. Related RAND1988report landing also read, not conflated with journal article",
+      "url": "https://blogs.bu.edu/ellisrp/files/2012/01/ManningNewhouse_etal_AER_1987_Rand-HIE.pdf",
+      "related_report": "https://www.rand.org/pubs/reports/R3476.html",
+      "use": "Qualitative randomized evidence that utilization responds to cost sharing, not an outcome/welfare claim. No historical elasticity, percentage, utilization or cost statistic imported. Treatment example is original."
+    },
+    {
+      "key": "migaguide",
+      "status": "Official investment guarantee guide and institutional product descriptions inspected.",
+      "url": "https://www.miga.org/guide/miga-investment-guarantee-guide",
+      "use": "Chapter 24 describes examples of specified political-risk triggers. No universal legal terms inferred."
+    },
+    {
+      "key": "moitra2024",
+      "status": "original MIT lecture notes accessed; definitions and proof of Chebyshev and weak LLN inspected",
+      "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/mit18_200_s24_lec09-10.pdf",
+      "use": "Standard probability reference for concentration. Insurance applications and examples constructed independently."
+    },
+    {
+      "key": "mossin1968",
+      "status": "publisher metadata verified; full article behind access restriction",
+      "url": "https://www.journals.uchicago.edu/doi/10.1086/259427",
+      "use": "Historical attribution for insurance purchasing; no claim to a full-text reading. Relevant contract results independently derived."
+    },
+    {
+      "key": "naicils",
+      "status": "official NAIC overview read, including catastrophe-bond/sidecar terminology and collateral discussion; page is mixed historical/current material and is not used for market statistics",
+      "url": "https://content.naic.org/insurance-topics/insurance-linked-securities",
+      "accessed": "2026-12-07",
+      "use": "Institutional terminology only. The one-period funded vehicle is independently specified; no current issuance number, investment recommendation or uniform legal treatment inferred from the overview."
+    },
+    {
+      "key": "oecd2026cat",
+      "status": "official report landing page, date, DOI, and framework section checked",
+      "url": "https://www.oecd.org/en/publications/financial-protection-against-catastrophic-risks_32a3acd7-en.html",
+      "doi": "10.1787/32a3acd7-en",
+      "publication_date": "2026-03-05",
+      "use": "Distinction between availability, affordability, and take-up. No empirical statistics imported into foundational chapters."
+    },
+    {
+      "key": "parrawinter2023",
+      "status": "original August 30, 2023 manuscript accessed; model sections on ex ante moral hazard and global versus first-order incentive conditions inspected",
+      "url": "https://blogs.ubc.ca/alvaroparra/files/2023/05/IMH.pdf",
+      "use": "Insurance-specific hidden-action context and contract-shape qualifications. The two-action log example and finite-outcome stationarity calculation are independently derived."
+    },
+    {
+      "key": "pauly1995",
+      "status": "Original university-repository abstract and page snippets indexed by search checked; title/authors/year/pages verified. Direct local download returned HTML, full text not obtained",
+      "url": "https://doi.org/10.1007/BF01083557",
+      "original": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/47916/11166_2005_Article_BF01083557.pdf",
+      "use": "Guaranteed-renewability/front-loading historical reference only. Distinct from the 2006 Herring-Pauly title; original numerical model is not presented as a replication."
+    },
+    {
+      "key": "pratt1964",
+      "status": "original scanned article accessed; first substantive pages inspected via PDF screenshot",
+      "url": "https://msuweb.montclair.edu/~lebelp/PrattRiskSmalllargeEC1964.pdf",
+      "use": "Attribution for local risk aversion and risk-premium comparison. Numerical examples and derivations in manuscript constructed independently."
+    },
+    {
+      "key": "raviv1979",
+      "status": "title, date, journal, volume and pages verified on author's institutional publication record; full original text not obtained",
+      "url": "https://www.kellogg.northwestern.edu/faculty/raviv/htm/research.htm",
+      "use": "Historical reference for optimal insurance design and insurer costs. Chapter 6 gives its own fixed-premium pointwise proof under explicitly restricted assumptions."
+    },
+    {
+      "key": "redington1952",
+      "status": "publisher journal metadata verified; Society of Actuaries reprint accessed and downloaded; opening valuation discussion and matching/immunization/large-interest-change discussion inspected",
+      "url": "https://www.soa.org/globalassets/assets/library/monographs/50th-anniversary/investment-section/1999/january/m-as99-2-01.pdf",
+      "metadata_source": "https://www.cambridge.org/core/journals/journal-of-the-institute-of-actuaries/article/abs/review-of-the-principles-of-lifeoffice-valuations/42DE39108ADCAD8D476B8E633F8E606F",
+      "use": "Classical actuarial valuation/matching attribution. Continuous-yield duration, convexity, barbell and twist examples are independently constructed and do not assume the paper's historical market setting is current."
+    },
+    {
+      "key": "rothschildstiglitz1976",
+      "status": "original published article accessed from university-hosted copy and downloaded; basic model, exclusive-contract equilibrium definition, pooling deviation, separating candidate and nonexistence discussion inspected",
+      "url": "https://www.uh.edu/~bsorense/Rothschild%26Stiglitz.pdf",
+      "doi": "10.2307/1885326",
+      "use": "Classical competition and private-risk attribution. Chapters 9–10 independently construct and verify examples, distinguish fixed-product competition from contract entry, and do not claim every implementable menu is an equilibrium."
+    },
+    {
+      "key": "sbasurety",
+      "status": "Official program overview inspected, including bid, payment and performance categories.",
+      "url": "https://www.sba.gov/loans/additional-funding-opportunities/surety-bonds/",
+      "use": "Chapter 24 illustrates the product taxonomy. No eligibility or rate guidance used."
+    },
+    {
+      "key": "schanz2020",
+      "status": "Complete34-page industry research report downloaded/extracted; title/authorship, contents, aggregation/insurability Sections3.3.1 and3.3.2 opening comparison inspected, not all quantitative scenario calculations",
+      "url": "https://www.genevaassociation.org/sites/default/files/research-topics-document-type/pdf_public/insurability_report_web.pdf",
+      "use": "Explicitly industry assessment distinguishing interruption from life/health exposures. No universal legal-coverage or category-wide mathematical uninsurability conclusion imported; bounded funded layers remain feasible in book."
+    },
+    {
+      "key": "shavell1982",
+      "status": "Harvard author bibliography abstract read; exact120-132page range corroborated by original Harvard-hosted handbook reference list indexed by search. Original1982full text not obtained",
+      "url": "https://hls.harvard.edu/bibliography/on-liability-and-insurance/",
+      "primary_page_range": "https://www.law.harvard.edu/faculty/shavell/pdf/07-Shavell-Liability%20for%20Accidents-Hdbk%20of%20LE.pdf",
+      "use": "Classic reference only for interaction of liability/insurance/care. Two-action care, negligence and deductible examples independently specified; no jurisdictional legal entitlement asserted."
+    },
+    {
+      "key": "sydnor2010",
+      "status": "publisher abstract, author, title, pages and DOI verified; full article not obtained in this phase",
+      "url": "https://benny.aeaweb.org/articles?id=10.1257%2Fapp.2.4.177",
+      "doi": "10.1257/app.2.4.177",
+      "use": "Brief motivation for evaluating deductible choices against standard risk-aversion calibrations. No empirical number or detailed identification claim reproduced; Chapter 12 uses its own CARA illustration."
+    },
+    {
+      "key": "townsend1979",
+      "status": "original article accessed through author institution; verification setup and consistency conditions inspected",
+      "url": "https://economics.mit.edu/sites/default/files/2022-09/Optimal%20Contracts%20and%20Competitive%20Markets%20with%20Costly%20State%20Verification.pdf",
+      "doi": "10.1016/0022-0531(79)90031-0",
+      "use": "Costly state verification and implementable transfers. Chapter 7 separates independent report-only, claim-cost and audit illustrations from the paper's complete competitive model."
+    },
+    {
+      "key": "townsend1994",
+      "status": "Original MIT-hosted published article downloaded/extracted; title/pages, abstract, introductory full-sharing implications and institution/identification discussion inspected, not full statistical replication",
+      "url": "https://doi.org/10.2307/2951659",
+      "original": "https://economics.mit.edu/sites/default/files/2022-09/Risk%20and%20Insurance%20in%20Village%20India.pdf",
+      "use": "Full-insurance empirical benchmark and limits of institutional/friction identification. Proportional log-utility model independently derived; no empirical coefficient imported."
+    },
+    {
+      "key": "wernermodlin2016",
+      "status": "Actual CAS fifth-edition study note downloaded. Chapters 2 sections on frequency, severity, pure premium and combined ratio inspected.",
+      "url": "https://www.casact.org/sites/default/files/2021-03/5_Werner_Modlin.pdf",
+      "use": "Definitions and differences in denominator conventions in Chapters 5 and 20. The numerical examples are original."
+    },
+    {
+      "key": "yaari1965",
+      "status": "Publisher search record and author Hebrew University institutional metadata checked, including DOI/year/pages. Original full text not obtained",
+      "url": "https://doi.org/10.2307/2296058",
+      "metadata_source": "https://cris.huji.ac.il/en/publications/uncertain-lifetime-life-insurance-and-the-theory-of-the-consumer/",
+      "use": "Historical foundational uncertain-lifetime reference only. Two-date annuity saving/dominance example is original and explicitly narrower, not replication of full continuous-time article."
+    }
+  ]
+}

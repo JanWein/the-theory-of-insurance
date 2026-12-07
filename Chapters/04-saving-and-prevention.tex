@@ -1,0 +1,158 @@
+\chapter{Insurance, Saving, and Prevention}
+\label{ch:saving-prevention}
+
+A household worried about a fire has several choices. It can transfer part of the financial loss to others, keep money available to meet the loss, install equipment that makes a fire less likely, or change the building so that a fire causes less damage. These responses can be combined, but they accomplish different things. Buying insurance changes who bears a realized financial burden. Saving changes when resources are available. Prevention changes the loss distribution itself.
+
+Keeping these distinctions explicit is essential to understanding insurance. If a repair becomes cheaper because protection equipment has been installed, the real burden has fallen. If the same repair is paid by a larger collective, the burden has been redistributed. Both can improve welfare. Their benefits, costs, and incentive problems are different.
+
+\section{Three margins of adjustment}
+
+Return to the binary loss $X=LD$ and consumption $c=w-X+T$. We can now change three objects. A contract changes the transfer $T$. A protective action changes the probability $p$ or the severity $L$. Saving changes the resources available at a later date, while requiring resources to be forgone earlier.
+
+Terminology requires care. In some practical settings, ``self-insurance'' means retaining a risk and setting money aside. In the classical economic distinction used here, self-insurance means a costly reduction in loss severity, while self-protection means a costly reduction in loss probability. We will call a dedicated fund a reserve or saving arrangement rather than rely on that ambiguous term.
+
+The distinction between probability and severity is useful but need not divide actual technologies cleanly. A maintenance program may do both. A defensive investment may reduce small losses but leave a catastrophic tail. We first isolate each margin so that its economic effect can be derived, then discuss their interaction.
+
+\section{Reducing the probability of loss}
+
+Let prevention $e\geq0$ reduce the loss probability to $p(e)$, with $p'(e)<0$. It costs $k(e)$ resource units before the loss is resolved, with $k'(e)>0$. For now there is no insurance and the loss severity remains $L$. Consumption is
+\[
+ c_0=w-k(e),\qquad c_1=w-k(e)-L,
+\]
+and the person chooses $e$ to maximize
+\begin{equation}
+ V(e)=(1-p(e))u(c_0)+p(e)u(c_1).\label{eq:self-protection-objective}
+\end{equation}
+Assume the functions are differentiable, feasible consumption is in the domain of utility, and an interior maximum exists. Differentiation gives
+\begin{equation}
+ -p'(e)[u(c_0)-u(c_1)]
+ =k'(e)[(1-p(e))u'(c_0)+p(e)u'(c_1)].
+ \label{eq:self-protection-foc}
+\end{equation}
+The left side values the probability shifted from the bad state to the good state. The right side values the resources spent in both states. This is a utility comparison, not a comparison of the probability reduction with the loss alone.
+
+For risk-neutral utility, the condition simplifies to
+\begin{equation}
+ -p'(e)L=k'(e).\label{eq:riskneutral-prevention}
+\end{equation}
+The marginal reduction in expected damage equals the marginal cost. Concave utility generally changes both sides of equation~\eqref{eq:self-protection-foc}. Greater aversion to uncertainty need not have an unambiguous effect on self-protection without further conditions: prevention shifts probabilities, and its cost reduces consumption in every state. It is not simply a mean-preserving reduction in an exogenously given risk.
+
+A first-order condition is only a characterization of an interior candidate. Boundary choices and second-order or global comparisons still matter. A technology can have a fixed setup cost, several local optima, or no economically worthwhile use. In such cases direct comparison of feasible alternatives is often clearer than pretending that a smooth marginal condition settles the decision.
+
+\section{Reducing the severity of loss}
+
+Now hold $p$ fixed and let an investment $e$ reduce loss severity to $L(e)$, with $L'(e)<0$. The cost is again $k(e)$ and
+\[
+ c_0=w-k(e),\qquad c_1=w-k(e)-L(e).
+\]
+The interior first-order condition becomes
+\begin{equation}
+ -pL'(e)u'(c_1)
+ =k'(e)[(1-p)u'(c_0)+pu'(c_1)].\label{eq:severity-reduction-foc}
+\end{equation}
+Severity reduction supplies resources precisely in the loss state. Its marginal benefit is therefore valued at $u'(c_1)$. The cost reduces resources in both states. With risk-neutral utility this reduces to $-pL'(e)=k'(e)$, but with concave utility the state in which resources arrive matters as well as their average amount.
+
+This calculation explains why loss mitigation and a financial indemnity can sometimes perform related functions for the household. Both can improve consumption in the bad state. They remain different for the economy: an indemnity moves the cost to another bearer, while a genuine reduction in damage saves resources. The comparison must include the prevention technology's cost, the price and reliability of indemnities, and any effects on other people.
+
+\section[Prevention and Pricing]{Observable prevention and the price of insurance}
+
+Suppose a contract pays a fixed indemnity $b$ after a loss and charges premium $P$. If prevention reduces the loss probability while the premium remains fixed, consumption is
+\[
+ c_0=w-k(e)-P,\qquad c_1=w-k(e)-P-L+b.
+\]
+For a given contract the prevention condition has the same form as equation~\eqref{eq:self-protection-foc}, using these new consumption values. If $b=L$, the two consumptions coincide. Changing the probability then has no private financial benefit, although prevention remains costly. Full financial protection eliminates the private incentive to use a costly probability-reduction technology in this particular fixed-price, hidden-action model.
+
+The timing and information assumptions are decisive. If prevention is observable and contractible, an insurer can adjust its premium to the chosen probability. In the costless, risk-neutral, credibly funded benchmark the fair premium is
+\[
+ P(e)=p(e)b.
+\]
+For full coverage, consumption is certain and equals
+\begin{equation}
+ c=w-k(e)-p(e)L.\label{eq:observable-prevention-consumption}
+\end{equation}
+The person therefore chooses prevention to minimize $k(e)+p(e)L$. The private first-order condition is again $k'(e)=-p'(e)L$, even if the person is risk averse. Full insurance and efficient resource-cost minimization are compatible because the premium rewards the reduction in expected damage.
+
+This observation is the foundation of prevention discounts, inspection requirements, and verifiable safety standards. It does not show that they are free to implement. Inspection can be costly, a stated action can be difficult to verify, and observable equipment may be an imperfect measure of actual behavior. The moral-hazard chapter will study these limitations directly.
+
+\begin{example}[A premium that rewards prevention]
+Let $p(e)=0.2e^{-e}$, $k(e)=2e$, and $L=40$. Assume prevention is verifiable and full insurance is available at its fair price. Total resource cost is $2e+8e^{-e}$. It is strictly convex, and its minimum over $e\geq0$ occurs at $e=\log4$. Prevention costs approximately $2.77259$, the loss probability falls to $0.05$, and the fair premium becomes $2$. Total cost is approximately $4.77259$, compared with $8$ without prevention. If instead a fully indemnified person faced an unchanged premium and could secretly choose effort, she would choose $e=0$ because effort would only reduce her consumption. The difference comes from the pricing and observability of the action, not from a change in her taste for safety.
+\end{example}
+
+The example holds nonfinancial effects of the loss outside the model. If a fire also causes harm that indemnity cannot offset, a fully financially insured person may still have a strong private motive to prevent it. The statement that insurance removes a particular financial incentive should never be confused with the statement that a person becomes indifferent to every consequence of an accident.
+
+\section{Saving moves resources through time}
+
+A one-period model cannot represent the sacrifice involved in building a reserve. Introduce two dates. At date 0 the household receives income $y_0$, saves $s$, and pays any premium $P$. At date 1 it receives income $y_1$, its saving yields gross return $R_f$, and a loss occurs. For this section, exclude prevention and let actual insurance indemnity be $I$. Then
+\begin{equation}
+ c_0=y_0-s-P,\qquad c_1=y_1+R_fs-X+I.
+ \label{eq:two-date-saving}
+\end{equation}
+The household maximizes
+\begin{equation}
+ u(c_0)+\beta\E[u(c_1)],\qquad \beta>0,\label{eq:two-date-utility}
+\end{equation}
+subject to its budget and any borrowing constraints. At an interior saving choice,
+\begin{equation}
+ u'(c_0)=\beta R_f\E[u'(c_1)].\label{eq:saving-euler}
+\end{equation}
+Saving gives up resources today to provide them in every future state. Insurance directs resources toward selected future states in return for a premium. A safe reserve of $40$ supplies $40$ whether the loss occurs or not. A full indemnity supplies $40$ only when there is a loss. The two instruments therefore have different prices and different effects on the distribution of resources.
+
+For a household without insurance, holding a larger safe reserve does not change the absolute gap $L$ between its future loss and no-loss consumption. It raises both outcomes. This can make the loss easier to bear, particularly when absolute risk aversion falls with resources. It still does not reproduce an indemnity's state-contingent transfer. The unused reserve also remains the household's asset if no loss occurs, whereas the premium finances a collective arrangement.
+
+The Euler equation does not guarantee positive saving. If borrowing is prohibited and the household would prefer to borrow against high future income, $s=0$ can bind. Then
+\[
+ u'(c_0)\geq\beta R_f\E[u'(c_1)],
+\]
+because increasing saving from zero would lower utility. Paying a premium today has an opportunity cost measured by current marginal utility, which can be high. The future value of protection and the ability to finance its purchase are separate constraints.
+
+\section{Precautionary saving and remaining exposure}
+
+Uncertainty about future resources can create a precautionary motive to save. Let future uninsurable income be $y_1+\varepsilon$, where $\E[\varepsilon]=0$. At a fixed saving choice, if $u'''\geq0$, marginal utility $u'$ is convex and
+\[
+ \E[u'(y_1+R_fs+\varepsilon)]\geq u'(y_1+R_fs).
+\]
+Thus the right side of the Euler equation is larger than in the certain-income comparison. With concavity, an interior solution, appropriate regularity, and the same feasible choice set, this raises optimal saving. The condition $u'''\geq0$ is often called prudence; it is different from the condition $u''\leq0$ for risk aversion.
+
+To make the direction precise, the derivative of the saving objective is
+\[
+ F(s)=-u'(y_0-s)+\beta R_f\E[u'(y_1+R_fs+\varepsilon)].
+\]
+Its derivative is $u''(y_0-s)+\beta R_f^2\E[u''(c_1)]$, which is negative under strict concavity and admissible differentiation. Raising $F$ at each feasible $s$ moves an interior root to the right. Constraints can instead leave saving at a boundary.
+
+Complete credible insurance can remove the particular uncertainty being insured and reduce the corresponding precautionary motive. That does not imply that every insurance purchase lowers total saving. A premium changes current resources, products can include an investment component, other risks remain, and insurance can change labor or investment decisions. General claims about observed saving require a model of those other margins.
+
+\section{Private actions and collective benefits}
+
+Prevention may benefit people other than the person paying for it. Clearing vegetation can reduce a neighbor's fire exposure. An infection-control measure can reduce transmission. Security in one organization can reduce the risk of a compromised network spreading an attack. These are external effects, not automatically captured by an individual's insurance contract.
+
+If action $e_i$ changes several probabilities $p_j$, a risk-neutral social calculation includes all effects on expected losses,
+\[
+ -\sum_j \frac{\partial p_j}{\partial e_i}L_j,
+\]
+while the individual may receive only the benefit associated with her own retained loss and any premium adjustment. The difference can cause underinvestment in beneficial prevention. A collective that can measure and contract on all relevant actions may internalize part of the effect. Benefits to people outside the collective can remain unpriced.
+
+Pooling itself can also change the incentive to act. Under equal sharing among $n$ members, reducing one's own realized loss by one unit reduces one's own contribution by only $1/n$ of a unit. The other members receive the remaining benefit. The full expected-utility comparison depends on the state and on how the action changes probabilities, but the resource incidence already exposes a free-rider mechanism. A sharing rule that is optimal when behavior is fixed need not remain implementable when behavior is chosen afterward.
+
+Not every increase in utilization after insurance is wasteful. Insurance may make valuable treatment or repair affordable. Whether a change is inefficient depends on the benefit of the activity, its resource cost, and the incentives facing the decision maker. The useful question is how much activity the arrangement induces compared with a clearly specified benchmark.
+
+\section{A portfolio of responses to risk}
+
+Insurance, saving, probability reduction, and severity reduction usually coexist. A household may insure large losses, retain a deductible in a liquid account, and satisfy a safety standard. A firm may maintain continuity systems, hold cash, transfer severe losses, and diversify its suppliers. Each component addresses a different part of the problem.
+
+Their interaction cannot be classified once and for all as substitution or complementarity. A higher insurance price may encourage retaining risk, but it can also reduce the resources available for prevention. A premium discount can make prevention and insurance mutually reinforcing. A deductible can preserve an incentive, while a liquidity constraint can prevent the policyholder from financing the very action that would reduce the risk. The direction must be derived from the particular technology, contract, and budget.
+
+The next chapter puts these mechanisms into a fixed contract. It specifies who contributes, which losses are paid, and how the promise is financed.
+
+\section*{Literature and further reading}
+
+Ehrlich and Becker distinguish market insurance, self-insurance, and self-protection \cite{ehrlichbecker1972}. Courbage and coauthors relate prevention to preferences, wealth, background risk, and information \cite{courbage2025}. Kimball develops the measurement of precautionary saving and its relationship to risk aversion \cite{kimball1990}.
+
+\section*{Exercises}
+\begin{BookExercises}
+\item\label{ex:ch4-prevention} Derive equation~\eqref{eq:self-protection-foc} carefully, including the effects of the prevention cost in both states. Why is it incorrect to replace the left side by $-p'(e)L$ for every risk-averse person?
+\item\label{ex:ch4-observable} Verify the observable-prevention example. Compare the minimizer of total expected resource cost with the choice under a fixed-premium full-indemnity contract when action is hidden.
+\item\label{ex:ch4-severity} Derive equation~\eqref{eq:severity-reduction-foc}. Under risk neutrality, let $L(e)=40e^{-e}$, $k(e)=e$, and $p=0.1$. Find the optimal nonnegative investment and verify it is a global minimum of expected cost.
+\item\label{ex:ch4-saving} Derive the saving Euler equation and the stated boundary inequality when $s\geq0$. Explain why a reserve and an indemnity of equal size are not the same contract.
+\item\label{ex:ch4-prudence} For logarithmic and exponential utility, compute $u'''$ and verify the precautionary-saving condition. Identify the additional assumptions required to infer an increase in the optimal saving choice from a higher expected marginal utility at a fixed choice.
+\item\label{ex:ch4-externality} Two identical people face loss \(L\) with probability \(p(e_1+e_2)\), where \(p'<0\), and each pays \(k(e_i)\). With no insurance, derive the private and social interior conditions for a symmetric effort choice using expected resource costs. Identify the external benefit and explain why the conditions alone cannot establish global optimality.
+\end{BookExercises}

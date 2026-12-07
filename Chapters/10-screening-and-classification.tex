@@ -1,0 +1,143 @@
+\chapter[Menus, Classification, and Selection]{Menus, Classification, and Advantageous Selection}
+\label{ch:screening}
+
+A uniform premium for one fixed product is a severe restriction. Insurers usually offer choices: deductibles, benefit limits, service networks, waiting periods, or several levels of coverage. Choices can reveal information that a buyer will not report directly. The resulting menu trades protection against the incentive to imitate another buyer.
+
+But a menu is not an unlimited information machine. A deductible can attract a low-risk person because she expects few losses, or repel her because she is poor and cannot finance a retained loss. A broad network may appeal to someone with expected medical needs or to someone who values flexibility. We first isolate screening by risk alone, then examine what changes when preferences differ too.
+
+\section{Self-selection as a pair of inequalities}
+
+Retain the two types and credible contracts of Chapter~\ref{ch:adverse-selection}. A direct menu assigns $C_\ell=(P_\ell,b_\ell)$ and $C_h=(P_h,b_h)$. Private information requires
+\begin{align}
+ U_\ell(C_\ell)&\geq U_\ell(C_h),\label{eq:screening-ic-low}\\
+ U_h(C_h)&\geq U_h(C_\ell).\label{eq:screening-ic-high}
+\end{align}
+Each assigned contract must also beat its type's uninsured option. These conditions make truthful choice a best response; they do not make reporting true risk directly observable. If equality holds, implementation needs a stated choice on indifference or a limiting perturbation that gives a strict preference.
+
+The supplier's budget depends on market structure. A single organization may require only
+\begin{equation}
+ (1-\pi)(P_\ell-p_\ell b_\ell)
+       +\pi(P_h-p_hb_h)\geq0.
+ \label{eq:menu-pooled-budget}
+\end{equation}
+This permits a transfer between contracts. A separating candidate in a competitive market with independent contract entry is commonly required to break even on each type separately. Neither budget should be silently substituted for the other. A menu that a regulated mutual can sustain need not survive selective entry by a rival.
+
+\section{Why high risks value marginal coverage more}
+
+Let $c_0=w-P$ and $c_1=w-P-L+b$. Along a type's indifference curve, differentiation gives the maximum premium increase per extra unit of indemnity:
+\begin{equation}
+ \left.\frac{dP}{db}\right|_{U_\theta}
+ =\frac{p_\theta u'(c_1)}{(1-p_\theta)u'(c_0)+p_\theta u'(c_1)}.
+ \label{eq:type-indifference-slope}
+\end{equation}
+For fixed $c_0,c_1$, this slope increases strictly with $p_\theta$. This is a single-crossing property. At a common contract, high types will accept a larger premium increase for an additional unit of loss payment. A nearby contract with a lower benefit and a suitably lower premium can therefore appeal to low types without attracting high types.
+
+To see the competitive consequence, suppose both types buy the same positive-coverage contract at its pooled break-even price $P=\bar p b$, where $p_\ell<\bar p<p_h$. A low type is profitable at this contract: $P-p_\ell b>0$. Choose a small reduction $\delta$ in benefit and a premium reduction $t\delta$, with $t$ strictly between the two slopes in equation~\eqref{eq:type-indifference-slope}. The low type gains locally; the high type loses. By continuity, a sufficiently small deviation retains positive profit on the low types who move. Thus positive-coverage pooling cannot survive this kind of unrestricted contract entry.
+
+The argument assumes a positive feasible reduction, common preferences, exclusive contract choice, and entrants who cannot be identified as high or low risks. It does not say a mandatory pool, an administered menu, or every real insurance market must unravel. It explains a precise threat to voluntary cross-subsidies under a specified form of competition.
+
+\section{A separating candidate}
+
+Consider the following allocation. High types obtain their full-insurance benchmark,
+\[
+ C_h=(p_hL,L),\qquad U_h(C_h)=u(w-p_hL).
+\]
+Low types receive a contract on their own fair-price line $P_\ell=p_\ell b_\ell$, with the largest benefit that high types will not strictly prefer to their assignment:
+\begin{equation}
+ (1-p_h)u(w-p_\ell b_\ell)
+ +p_hu(w-L+(1-p_\ell)b_\ell)
+ =u(w-p_hL).
+ \label{eq:separating-benefit}
+\end{equation}
+Both contracts break even for their intended buyers. The constraint binding here is the high type's temptation to choose the low type's cheaper coverage.
+
+There is a unique solution with $0<b_\ell<L$ under the maintained strict assumptions. At $b=0$, a high type has less utility than at her own fair full coverage, by strict concavity. At $b=L$ on the low fair line, she enjoys certain consumption $w-p_\ell L>w-p_hL$. Between these endpoints her utility increases strictly. Indeed its derivative is
+\[
+ -(1-p_h)p_\ell u'(c_0)+p_h(1-p_\ell)u'(c_1)>0,
+\]
+because $c_1\leq c_0$ and $p_h>p_\ell$. Continuity gives the unique crossing.
+
+Low types prefer this partial coverage to remaining uninsured: along their fair-price line expected consumption is fixed and more coverage reduces dispersion. They also prefer it to $C_h$. At the high type's indifference in equation~\eqref{eq:separating-benefit}, the partial contract has more consumption in the no-loss state and less in the loss state than $C_h$. A low type puts greater weight on the former and hence strictly prefers the partial contract. Thus both participation and self-selection hold, with a choice convention for indifferent high types.
+
+The resulting low-type deductible is not explained by hidden action, transaction costs, or limited supplier capital. It is an information cost: too much cheap protection would attract expensive risks. Observable risk pricing would eliminate this particular distortion, though it would have distributional consequences of its own.
+
+\begin{example}[Cheap coverage with a large retained loss]
+\label{ex:separating-log}
+Let $w=100$, $L=40$, $u(c)=\log c$, $p_\ell=0.05$, and $p_h=0.25$. High types receive $b_h=40$, $P_h=10$, giving $\log90\simeq4.499810$. Solving equation~\eqref{eq:separating-benefit} gives
+\[
+ b_\ell\simeq6.592767,\qquad P_\ell\simeq0.329638.
+\]
+Low-type expected utility is approximately $4.581457$. It exceeds their uninsured utility and $\log90$, but is below their observable-type full-insurance utility $\log98\simeq4.584967$. A retained loss of about $33.40723$ is required to discourage imitation by high types in this candidate. All numbers are illustrative.
+\end{example}
+
+\section{Feasibility and competitive existence}
+
+In Figure~\ref{fig:screening-menu}, the high type values the two marked contracts equally. The low type's indifference curve passes below the high type's full-cover premium, so the low type prefers the smaller contract. The figure describes this candidate menu before considering entry.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{Figures/screening-menu.pdf}
+\caption[Incentive constraints in a contract menu]{Indifference and fair-price schedules in Example~\ref{ex:separating-log}. At a given benefit, a type prefers premiums below its indifference curve. The cheap low-risk fair full-cover point is outside the menu because it attracts high risks.}
+\label{fig:screening-menu}
+\end{figure}
+
+The candidate just constructed obeys both incentive constraints and both individual budgets. That establishes implementability under a particular menu. It does not check every profitable entrant's offer. A new contract might attract both types and earn a profit on the mixture, even though no contract can profitably attract just one type.
+
+In Example~\ref{ex:separating-log}, suppose only $\pi=0.01$ are high types. Average full-insurance claims are $40[0.99(0.05)+0.01(0.25)]=2.08$. A full-coverage offer charging $2.28$ earns $0.20$ per buyer and gives both types $\log97.72\simeq4.582106$, above both assignments. It defeats the separating candidate. A positive-coverage pooling allocation is itself vulnerable to the selective deviation described above. Under the classical independent-contract competitive assumptions, a pure-strategy equilibrium need not exist.
+
+This is not a prediction that insurance transactions physically stop. It says that a particular equilibrium concept has no solution for those primitives. Alternative assumptions about withdrawal of loss-making contracts, commitment to menus, cross-subsidies, exclusive dealing, or regulation change the game and can change existence. We must specify the institution rather than label every feasible menu an equilibrium.
+
+The numerical example also makes clear why the share of high risks matters even though it does not enter equation~\eqref{eq:separating-benefit}. It determines the profitability of an offer that attracts a mixture. The candidate's incentive constraints alone cannot decide its stability against entry.
+
+\section{Preference differences and advantageous selection}
+
+Now allow utility curvature to differ. For CARA utility $u_\theta(c)=-e^{-a_\theta c}$, willingness to pay for full coverage is
+\begin{equation}
+ v(p_\theta,a_\theta)
+ =\frac{1}{a_\theta}\log\{1-p_\theta+p_\theta e^{a_\theta L}\}.
+ \label{eq:cara-selection-reservation}
+\end{equation}
+It depends on risk and on the value of removing that risk. A person with low expected claims can value the same coverage more than someone with high expected claims.
+
+\begin{example}[The safer person buys]
+For $L=40$, type A has $p_A=0.05$ and $a_A=0.1$; type B has $p_B=0.25$ and $a_B=0.001$. Their full-coverage reservation premiums are approximately $13.02888$ and $10.15100$. At an offered price $11$, A buys and B does not. Expected losses of buyers are $2$; those of nonbuyers are $10$.
+
+The illustration is a demand comparison at a given price, not a competitive equilibrium: entry and repricing could change membership. It proves that insurance demand need not rank people by their claim costs. No prevention response is needed to generate the negative coverage--risk association.
+\end{example}
+
+If the people most eager to insure have low expected costs relative to the offered population, there is advantageous selection. Along the demand ranking used in Chapter~\ref{ch:adverse-selection}, $k(q)$ can then increase rather than decrease. Average cost lies below marginal cost. In the full-coverage, no-expense benchmark used here, however, each risk-averse person's willingness to pay still exceeds her own expected claim. Advantageous selection alone does not make full coverage inefficient in that benchmark. If we add real administration costs or examine incremental coverage whose value can lie below its incremental resource cost, a common price below marginal cost can instead induce excessive coverage at the margin. That is a further model, not an implication of the two-type example by itself.
+
+A realistic type can include probability, severity, risk preferences, wealth, beliefs, private health information, or the cost of managing a retained loss. It may also predict how behavior responds to coverage. With several dimensions, the common-utility single-crossing proof need not apply. A one-dimensional menu calculation cannot establish a general ordering of multidimensional people.
+
+\section{Voluntary evidence and signaling}
+
+A menu asks buyers to choose a contract. A signal lets a buyer take a visible action before the price is set. Suppose a low-risk customer can pay \(k>0\) to produce a verifiable certificate of her type, while a high-risk customer cannot produce that certificate. If those without certificates face the high-risk full-cover price \(p_hL\), a certified customer can buy at \(p_\ell L\). A low risk reveals when \(k<(p_h-p_\ell)L\); a high risk cannot imitate. With strict disclosure by the low risks, the high-risk price for the uncertified group is consistent with who remains in it. The price difference finances real expenditure on evidence although the certificate itself does not change claims.
+
+A costly action may instead be available to both types. For a premium discount \(d\) with otherwise identical payments and monetary signal costs \(k_\ell\) and \(k_h\), separation in the same direction requires \(k_\ell\leq d\leq k_h\), with a choice convention at the boundaries. The inequalities concern participation in the signal at posted terms. The insurer must still price the resulting groups and evaluate whether the signal measures underlying risk, changes behavior, or simply consumes resources.
+
+\section{Classification and residual selection}
+
+Suppose an observable characteristic $z$ divides the market into rating groups. A supplier may quote different menus by $z$ while still facing private information within each group. Better prediction between groups and persistent selection within groups are compatible. The correct budget uses the expected risk among buyers of each contract conditional on the rating information actually used.
+
+Risk adjustment changes this budget through payments based on observed characteristics. A deductible changes buyers' incentives to sort. An exclusion changes what risks the contract covers. These instruments may interact, but are not interchangeable. For example, an adjustment formula that reimburses all realized costs can weaken an insurer's incentive to control avoidable spending, even while reducing incentives to select healthy members. An adjustment formula based on predetermined indicators may preserve more cost-control incentives while leaving more residual risk. Each statement follows from which quantity enters the payment formula.
+
+The availability of supplementary policies is equally important. If a buyer can secretly combine several partial policies into full coverage, an exclusive menu's screening condition may fail. A model must then specify aggregate coverage, disclosure, coordination, and enforceability. Contracts are offered in a market with other contracts, not to an isolated person whose remaining exposure the supplier can automatically control.
+
+\section{Interpreting insurance data}
+
+The sign of a raw correlation between coverage and realized losses cannot classify an entire market. Moral hazard can create a positive correlation; preference-based selection can offset risk-based selection; rating variables can explain both price and coverage. Even within a common observable category, a zero correlation can conceal opposing sources of private information.
+
+Finkelstein and McGarry \cite{finkelsteinmcgarry2006} document such a pattern in their study of US long-term-care insurance: subjective risk beliefs and preferences for insurance help explain selection even though the aggregate coverage--risk correlation is not positive. The empirical lesson is to examine information dimensions conditional on insurers' rating information. It is not a universal conclusion about the direction of selection in all long-term-care markets.
+
+Rothschild and Stiglitz \cite{rothschildstiglitz1976} provide the classical setting for the competitive distinction between pooling and separation. The independently solved examples here emphasize a further modeling discipline: check participation, self-selection, financing, and entry separately. The next chapter asks whether finer classification is desirable when the information itself can destroy a form of insurance people would have wanted earlier.
+
+\section*{Exercises}
+\begin{BookExercises}
+\item\label{ex:screening-slopes} Derive equation~\eqref{eq:type-indifference-slope} and show its derivative with respect to $p$ is positive at a fixed consumption pair. Explain the selective deviation from a pooled contract.
+\item\label{ex:screening-root} Prove existence and uniqueness of the low benefit in equation~\eqref{eq:separating-benefit}. Explain why the low type's participation and incentive conditions also hold.
+\item\label{ex:screening-log} Solve Example~\ref{ex:separating-log} numerically. Report the two consumption pairs, both types' utilities at both contracts, and expected profits on the assigned types.
+\item\label{ex:screening-entry} Verify the full-coverage deviation when $\pi=0.01$. Find the largest high-type share for which some full-coverage offer can profitably attract both types away from the candidate.
+\item\label{ex:screening-cara} Derive equation~\eqref{eq:cara-selection-reservation} and verify the advantageous-selection example. Explain why this offered-price calculation does not prove a competitive equilibrium.
+\item\label{ex:screening-adjustment} An insurer receives a fraction $\gamma$ of each realized claim from an adjustment fund. A cost-control action costing $k(e)$ reduces expected claims to $m(e)$. Derive its private first-order condition and compare it with minimizing total resource costs. State the restrictions under which your comparison is valid.
+\item\label{ex:screening-test} Explain why a zero coverage--loss correlation does not establish symmetric information. Describe how subjective beliefs could help investigate risk-based selection and why inaccurate reports of those beliefs complicate the test.
+\end{BookExercises}

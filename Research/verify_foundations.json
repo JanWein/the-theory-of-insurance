@@ -1,0 +1,74 @@
+{
+  "reservation_values": {
+    "sqrt_ce": 95.54274004634668,
+    "sqrt_reservation": 4.45725995365332,
+    "sqrt_risk_premium": 0.4572599536533204,
+    "log_expected_utility": 4.554087623611493,
+    "log_ce": 95.02002165056771,
+    "log_reservation": 4.979978349432287,
+    "small_risk_sqrt_approximation": 0.375
+  },
+  "two_households": {
+    "sqrt_expected_utility": 9.787428610724,
+    "log_expected_utility": 4.559896090513875,
+    "variance": 72.0
+  },
+  "heterogeneous_members": {
+    "uninsured_eu": [
+      9.887298334620741,
+      9.436491673103708
+    ],
+    "equal_sharing_eu": 9.681499358904954,
+    "balanced_eu": [
+      9.88651943909543,
+      9.471981620548776
+    ]
+  },
+  "quantile_buffers": [
+    {
+      "n": 1,
+      "claim_quantile": 40,
+      "capital_total": 36,
+      "capital_per_member": 36.0,
+      "actual_default_probability": 0
+    },
+    {
+      "n": 10,
+      "claim_quantile": 160,
+      "capital_total": 120,
+      "capital_per_member": 12.0,
+      "actual_default_probability": 0.0016349374000000007
+    },
+    {
+      "n": 100,
+      "claim_quantile": 720,
+      "capital_total": 320,
+      "capital_per_member": 3.2,
+      "actual_default_probability": 0.004580754180004501
+    }
+  ],
+  "equal_correlation_example": {
+    "variance": 15.696000000000002,
+    "standard_deviation": 3.961817764612603,
+    "effective_size": 9.174311926605505
+  },
+  "common_environment": [
+    {
+      "n": 1,
+      "variance": 144.0
+    },
+    {
+      "n": 10,
+      "variance": 28.800000000000004
+    },
+    {
+      "n": 100,
+      "variance": 17.28
+    }
+  ],
+  "verification": {
+    "checks": 131,
+    "passed": 131,
+    "all_passed": true
+  }
+}

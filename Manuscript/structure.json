@@ -1,0 +1,179 @@
+{
+  "title": "The Theory of Insurance",
+  "subtitle": "Risk Sharing, Contracts, and Credible Protection",
+  "language": "English",
+  "working_structure": false,
+  "scope_note": "Revised English edition. Research/topic-coverage-review.md and Research/revision-verification.json record the scope and checks. The editable manuscript and website are published together.",
+  "parts": [
+    {
+      "title": "Why Insurance Works",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Risk and the Value of Insurance",
+          "file": "Chapters/01-risk-and-value.tex"
+        },
+        {
+          "number": 2,
+          "title": "Sharing Risk in a Collective",
+          "file": "Chapters/02-risk-sharing.tex"
+        },
+        {
+          "number": 3,
+          "title": "The Limits of Pooling",
+          "file": "Chapters/03-limits-of-pooling.tex"
+        },
+        {
+          "number": 4,
+          "title": "Insurance, Saving, and Prevention",
+          "file": "Chapters/04-saving-and-prevention.tex"
+        }
+      ]
+    },
+    {
+      "title": "Designing Insurance Contracts",
+      "chapters": [
+        {
+          "number": 5,
+          "title": "From Collective Sharing to a Fixed Promise",
+          "file": "Chapters/05-fixed-promises.tex"
+        },
+        {
+          "number": 6,
+          "title": "How Much Protection?",
+          "file": "Chapters/06-optimal-coverage.tex"
+        },
+        {
+          "number": 7,
+          "title": "Verifiable Losses and Contractible Payments",
+          "file": "Chapters/07-verification-and-basis-risk.tex"
+        },
+        {
+          "number": 8,
+          "title": "Insurance Changes Behavior",
+          "file": "Chapters/08-moral-hazard.tex"
+        }
+      ]
+    },
+    {
+      "title": "Membership, Information, and Demand",
+      "chapters": [
+        {
+          "number": 9,
+          "title": "Private Information and Adverse Selection",
+          "file": "Chapters/09-adverse-selection.tex"
+        },
+        {
+          "number": 10,
+          "title": "Menus, Classification, and Advantageous Selection",
+          "file": "Chapters/10-screening-and-classification.tex"
+        },
+        {
+          "number": 11,
+          "title": "Data, Privacy, and Solidarity",
+          "file": "Chapters/11-data-and-solidarity.tex"
+        },
+        {
+          "number": 12,
+          "title": "Trust, Complexity, and Affordability",
+          "file": "Chapters/12-insurance-demand.tex"
+        }
+      ]
+    },
+    {
+      "title": "Making Protection Credible",
+      "chapters": [
+        {
+          "number": 13,
+          "title": "Reserves, Equity, and the Cost of Security",
+          "file": "Chapters/13-capital-and-reserves.tex"
+        },
+        {
+          "number": 14,
+          "title": "Assets and Liabilities Together",
+          "file": "Chapters/14-asset-liability-management.tex"
+        },
+        {
+          "number": 15,
+          "title": "Guarantees, Default, and Actual Protection",
+          "file": "Chapters/15-guarantees-and-default.tex"
+        },
+        {
+          "number": 16,
+          "title": "Liquidity, Surrender, and Crisis",
+          "file": "Chapters/16-liquidity-and-surrender.tex"
+        },
+        {
+          "number": 17,
+          "title": "Reinsurance and Capital-Market Risk Transfer",
+          "file": "Chapters/17-reinsurance.tex"
+        }
+      ]
+    },
+    {
+      "title": "Insurance over Time and as an Institution",
+      "chapters": [
+        {
+          "number": 18,
+          "title": "Learning, Experience Rating, and Reclassification",
+          "file": "Chapters/18-learning-and-reclassification.tex"
+        },
+        {
+          "number": 19,
+          "title": "Long-Term Contracts and Generations",
+          "file": "Chapters/19-long-term-contracts.tex"
+        },
+        {
+          "number": 20,
+          "title": "Competition, Ownership, and Distribution",
+          "file": "Chapters/20-markets-and-organization.tex"
+        },
+        {
+          "number": 21,
+          "title": "Public Insurance and the Protection of Policyholders",
+          "file": "Chapters/21-public-insurance.tex"
+        }
+      ]
+    },
+    {
+      "title": "Important Risks and Wider Consequences",
+      "chapters": [
+        {
+          "number": 22,
+          "title": "Health and Long-Term Care",
+          "file": "Chapters/22-health-and-care.tex"
+        },
+        {
+          "number": 23,
+          "title": "Life, Longevity, and Retirement",
+          "file": "Chapters/23-life-and-longevity.tex"
+        },
+        {
+          "number": 24,
+          "title": "Liability, Employment, and Business Risks",
+          "file": "Chapters/24-liability-and-business.tex"
+        },
+        {
+          "number": 25,
+          "title": "Climate, Cyber, and Pandemics",
+          "file": "Chapters/25-climate-cyber-pandemics.tex"
+        },
+        {
+          "number": 26,
+          "title": "Insurance in the Economy",
+          "file": "Chapters/26-insurance-in-the-economy.tex"
+        }
+      ]
+    }
+  ],
+  "additional_requirements": [
+    "Complete exercise solutions",
+    "Mathematical tools and notation appendix",
+    "Common-model atlas linking chapter variations and their assumptions",
+    "Verified bibliography and source ledger",
+    "Mathematical verification",
+    "Cross-reference and continuity review",
+    "Rendered PDF review",
+    "Editable complete source"
+  ]
+}

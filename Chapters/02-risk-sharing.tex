@@ -1,0 +1,208 @@
+\chapter{Sharing Risk in a Collective}
+\label{ch:risk-sharing}
+
+Two households each face the possibility of a costly repair. They agree that, if either repair is needed, they will divide its cost equally. Neither has created new resources. If one suffers a loss, the other contributes. If both suffer, both remain exposed. The agreement changes who bears each realized burden, not how much repair work must be done.
+
+This is the simplest insurance mechanism: an exchange of contingent contributions. To understand it, we must account for resources in every state. An agreement whose payments balance on average can still leave somebody unable to pay when several losses occur together. We begin with arrangements that balance exactly, and only later introduce a separate institution that can finance a fixed promise.
+
+\section{The common model of transfers}
+
+There are $n$ people, indexed by $i$. Person $i$ has initial resources $w_i$ and a loss $X_i(s)$ in state $s$. A state describes everything relevant to the allocation, including which people suffer losses. The agreement specifies a net transfer $T_i(s)$ to each person. A positive transfer is received; a negative transfer is contributed. Final consumption is
+\begin{equation}
+ \boxed{c_i(s)=w_i-X_i(s)+T_i(s).}\label{eq:common-transfer-model}
+\end{equation}
+Without outside resources or administrative costs, feasibility requires
+\begin{equation}
+ \sum_{i=1}^nT_i(s)=0\quad\text{for every }s.\label{eq:statewise-feasibility}
+\end{equation}
+Equivalently, if $W=\sum_iw_i$ and $S(s)=\sum_iX_i(s)$,
+\begin{equation}
+ \sum_i c_i(s)=W-S(s).\label{eq:aggregate-resource-constraint}
+\end{equation}
+The agreement reallocates the resources that remain after losses. We assume those resources are nonnegative and that transfers can be enforced. Losses and the relevant state are observable and verifiable. No member can change the probability of a loss after agreeing to the allocation. Each of these assumptions will be relaxed in a later chapter.
+
+Feasibility is logically separate from willingness to participate. An allocation can satisfy equation~\eqref{eq:aggregate-resource-constraint} while making one member worse off. It is also separate from governance. The equations do not say who proposes the rule, who verifies losses, or who collects contributions. Those institutional tasks can be costly even when the underlying exchange is valuable.
+
+\section{Equal sharing in a symmetric group}
+
+Suppose all members have wealth $w$ and the same increasing concave utility function $u$. Let
+\[
+ \bar X=\frac1n\sum_iX_i.
+\]
+A complete equal-sharing rule is
+\begin{equation}
+ T_i=X_i-\bar X,\qquad c_i=w-\bar X.\label{eq:equal-sharing}
+\end{equation}
+A person with a loss above the group average receives a transfer. A person with a loss below the average contributes. Everyone ends with the same consumption in each state. Because the transfers sum to zero, the arrangement is feasible without an external fund.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{Figures/collective-sharing.pdf}
+\caption[A realized transfer within a collective]{Two households start with 100 each. One loses 40. Sharing transfers 20 from the unaffected household to the household with the loss. Total resources after the loss are 160 in either allocation.}
+\label{fig:collective-sharing}
+\end{figure}
+
+Figure~\ref{fig:collective-sharing} shows the transfer in one realized state. The welfare comparison comes earlier, when each household might be the one that suffers the loss.
+
+\begin{proposition}[Statewise efficiency of equal sharing]
+\label{prop:equal-sharing-efficiency}
+For identical concave utility functions and equal welfare weights, equal consumption maximizes the sum of utilities in each state subject to the aggregate resource constraint. If utility is strictly concave, the maximizing consumption allocation is unique.
+\end{proposition}
+
+\begin{proof}
+Fix a state. Jensen's inequality implies
+\[
+ \frac1n\sum_i u(c_i)\leq u\!\left(\frac1n\sum_i c_i\right)
+ =u(w-\bar X).
+\]
+Equal consumption attains the upper bound. Strict concavity makes equality possible only when all $c_i$ are equal.
+\end{proof}
+
+This result does not require independent losses. Independence determines how much aggregate uncertainty is available to diversify. Equal sharing determines how the remaining aggregate resources are distributed among identical members. Even highly dependent losses can be allocated efficiently, although there may then be little benefit from forming the group.
+
+\begin{proposition}[Ex ante participation under symmetry]
+\label{prop:symmetric-participation}
+If members have the same wealth, utility, and marginal distribution of losses, every member weakly prefers equal sharing to remaining uninsured, provided the expectations exist. The preference is strict under strict concavity if members' realized losses differ with positive probability.
+\end{proposition}
+
+\begin{proof}
+Apply concavity state by state to obtain
+\[
+ u(w-\bar X)\geq\frac1n\sum_j u(w-X_j).
+\]
+Take expectations. Identical marginal loss distributions make every term on the right equal to the expected utility of a particular uninsured member. Strictness follows when the consumptions being averaged differ with positive probability.
+\end{proof}
+
+The qualification ``ex ante'' matters. After one member learns that she has suffered no loss, she may prefer not to contribute to somebody else's repair. The initial advantage therefore relies on enforceability, repeated relationships, collateral, or another means of sustaining the agreement. A voluntary decision before uncertainty is resolved does not imply voluntary payment after every outcome.
+
+\section{A two-household calculation}
+
+Take the hypothetical parameters from Chapter~\ref{ch:risk-value}: $w=100$, $L=40$, $p=0.1$, and $u(c)=\sqrt c$. Suppose the two loss indicators are independent. There are four states:
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+Losses & Probability & Uninsured consumption & Shared consumption\\
+\midrule
+Neither & $0.81$ & $(100,100)$ & $(100,100)$\\
+First only & $0.09$ & $(60,100)$ & $(80,80)$\\
+Second only & $0.09$ & $(100,60)$ & $(80,80)$\\
+Both & $0.01$ & $(60,60)$ & $(60,60)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each household's expected loss remains $4$. Under sharing, each household's expected utility is
+\[
+ 0.81\sqrt{100}+0.18\sqrt{80}+0.01\sqrt{60}\simeq9.78743.
+\]
+This exceeds the uninsured value, approximately $9.77460$. The group has created value through redistribution across states and persons. It has not created a certain final consumption: the common outcome in which both households need repairs remains costly.
+
+The example also makes the direction of transfers concrete. In the first-only state, the first household receives $20$ and the second pays $20$. There is no need to collect $4$ from each household in advance. This is a contingent contribution arrangement. A commercial policy with a fixed advance premium would implement a different cash-flow pattern and require someone to finance its residual outcomes.
+
+\section{Larger pools: individual and aggregate uncertainty}
+
+Suppose $X_i=LD_i$ with independent Bernoulli indicators of common probability $p$. Then
+\begin{align}
+ \E[S]&=npL, & \Var(S)&=nL^2p(1-p),\label{eq:total-pool-moments}\\
+ \E[\bar X]&=pL, & \Var(\bar X)&=\frac{L^2p(1-p)}n.
+ \label{eq:average-pool-moments}
+\end{align}
+The total loss has a larger standard deviation in a larger pool. The standard deviation of each member's equal share is smaller. There is no contradiction: a pool ten times as large has ten times the members over whom its larger aggregate loss is divided.
+
+The coefficient of variation of the total loss is
+\[
+ \frac{\sqrt{\Var(S)}}{\E[S]}
+ =\sqrt{\frac{1-p}{np}}.
+\]
+It decreases with pool size when $p$ is fixed. This is one reason the same absolute fluctuation can be manageable for a large collective and disastrous for an individual. It does not mean that administrative scale, concentration, or dependence can be ignored.
+
+An increase in size also improves expected utility in the independent symmetric benchmark. The conclusion is stronger than a decline in variance alone, because concave utility evaluates more than the first two moments.
+
+\begin{proposition}[The value of an additional independent member]
+\label{prop:more-members}
+For identically distributed independent losses and concave $u$, expected utility under equal sharing is weakly increasing with $n$, whenever the expectations exist.
+\end{proposition}
+
+\begin{proof}
+For a realization of $n+1$ losses, define $M_i$ as the average of all losses except member $i$'s loss. The average of the $n+1$ quantities $M_i$ is the average loss of the full group. Concavity therefore gives
+\[
+ u(w-\bar X_{n+1})\geq\frac1{n+1}\sum_{i=1}^{n+1}u(w-M_i).
+\]
+Each $M_i$ has the distribution of an average of $n$ independent losses. Taking expectations gives the stated comparison.
+\end{proof}
+
+This proposition concerns the addition of another draw from the same risk distribution without extra costs. Buying a concentrated portfolio in a region already heavily represented, admitting a member with very different expected losses, or adding a costly new distribution channel is not the experiment in the proposition.
+
+\section{Heterogeneity and the price of membership}
+
+The symmetry assumption has done two jobs. It makes equal consumption an efficient allocation under equal welfare weights. It also makes that allocation acceptable to every member before losses are known. With heterogeneous members, these jobs must be separated.
+
+Suppose two households have identical wealth and preferences but loss probabilities $0.05$ and $0.25$, with the same loss $40$. Under equal sharing, each bears expected loss $6$. Without sharing, their expected losses are $2$ and $10$. The lower-risk member is being asked to accept an increase of $4$ in her average burden in exchange for some reduction in uncertainty. That exchange need not be attractive. Her refusal would not show that risk sharing creates no value. It would show that this particular membership rule combines risk sharing with an unfavorable expected transfer.
+
+A balancing payment can change participation without changing how the aggregate uncertainty is divided. Write
+\begin{equation}
+ c_i=w_i-\bar X+d_i,\qquad \sum_i d_i=0.\label{eq:sharing-with-balancing-transfers}
+\end{equation}
+The constants $d_i$ distribute expected resources. The random term $-\bar X$ allocates aggregate risk. For example, choosing
+\[
+ d_i=\E[\bar X]-\E[X_i]
+\]
+preserves each member's own expected consumption. Whether all members then prefer the arrangement depends on their preferences and the joint loss distribution; mean preservation by itself is not a general participation theorem for heterogeneous people.
+
+This separation anticipates a recurring issue. Contributions can differ because expected losses differ, because members bear different amounts of remaining risk, or because a community intentionally redistributes resources. Calling every difference ``actuarial fairness'' obscures the distinct roles. Nor does an actuarially balanced contribution ensure affordability. A member can value the arrangement and still lack resources to make its required advance payment.
+
+\section{General efficient sharing}
+
+Equal sharing is a benchmark, not a universal rule. To characterize efficient allocations, suppose for simplicity that there is a finite set of states, each with positive probability. Choose positive welfare weights $\lambda_i$ and maximize
+\begin{equation}
+ \sum_i\lambda_i\E[u_i(c_i(s))]
+ \quad\text{subject to}\quad
+ \sum_i c_i(s)=W-S(s)\quad\text{for each }s.
+ \label{eq:pareto-sharing-problem}
+\end{equation}
+Assume the objective is strictly concave and an interior solution exists. The first-order conditions are
+\begin{equation}
+ \lambda_i u_i'(c_i(s))=\eta(s)\quad\text{for every }i,s.
+ \label{eq:sharing-foc}
+\end{equation}
+The state probability cancels because the same probability weights every member's utility in that state. All weighted marginal utilities must be equal. Otherwise a small feasible transfer from a lower weighted marginal utility to a higher one would improve the objective. Concavity makes these conditions sufficient as well as necessary for an interior optimum.
+
+The multipliers $\eta(s)$ vary across states. A state with fewer aggregate resources generally has a higher marginal value of resources. Risk sharing equalizes marginal values across people within each state; it need not make anybody's consumption constant across all aggregate states.
+
+Welfare weights select a point on the Pareto frontier. They are not facts about interpersonal utility scales. Different bargaining positions, initial contracts, or transfer payments can select different efficient allocations. With common beliefs and unconstrained contingent transfers, equation~\eqref{eq:sharing-foc} also implies that consumption depends on the state only through total available resources. Two states with the same aggregate loss receive the same efficient consumption allocation even if different individuals suffered the original losses. Private information and limited enforceability can overturn that implication.
+
+\begin{example}[Risk tolerance determines aggregate exposure]
+\label{ex:cara-sharing}
+Let $u_i(c)=-\exp(-a_i c)$ with $a_i>0$. Define risk tolerance $\tau_i=1/a_i$. Taking logarithms of equation~\eqref{eq:sharing-foc} and differentiating with respect to the aggregate loss gives
+\[
+ \frac{dc_i}{dS}=-\frac{\tau_i}{\sum_j\tau_j}.
+\]
+Thus efficient consumption has the form
+\begin{equation}
+ c_i=d_i-\beta_i S,\qquad
+ \beta_i=\frac{\tau_i}{\sum_j\tau_j},\qquad
+ \sum_i d_i=W.\label{eq:cara-sharing}
+\end{equation}
+The more risk-tolerant person absorbs a larger share of fluctuations in total resources. Constants $d_i$ distribute the level of resources and reflect the selected welfare weights. The calculation assumes that all relevant consumption levels are admissible and transfers are unrestricted. A borrowing constraint or a maximum contribution can prevent this allocation.
+\end{example}
+
+\section{Why a collective needs institutions}
+
+The mathematical possibility of exchange is not its implementation. Members must agree on what counts as a loss. Someone must verify the event and distinguish a genuine repair from a discretionary improvement. Contributions must be collected when contributors would prefer to withhold them. New members must be admitted on terms that existing members will accept. A person leaving before a costly period can weaken the arrangement for those who remain.
+
+Different institutions solve these tasks differently. A mutual can combine ownership and membership. A shareholder-owned insurer can sell fixed contracts and supply outside capital. An employer can organize group coverage through a continuing relationship. A public scheme can compel participation and finance transfers through taxation. These institutions may implement similar elementary transfers while differing in information, enforcement, costs, and the identity of the residual risk bearer.
+
+The pure exchange model tells us what an institution must ultimately respect: the resources of somebody must back every transfer. Equal sharing solves that accounting problem by making each member's burden contingent on realized aggregate losses. A fixed premium and a fixed indemnity shift part of the contingency elsewhere. Before analyzing the shift, we must understand how much uncertainty remains after pooling and why it may remain large even when there are many members.
+
+\section*{Literature and further reading}
+
+Borch's work is a foundational reference for efficient risk exchange in reinsurance markets \cite{borch1962}. The finite-state optimization and exponential-utility example above are explicit pedagogical derivations of the sharing conditions, not a reproduction of every element of that market model. The handbook chapters on risk sharing, dependence, and reinsurance place these issues in a broader insurance setting \cite{dionne2025b}. Subsequent chapters will distinguish the efficient exchange conditions from the strategic and informational conditions needed for a market to implement them.
+
+\section*{Exercises}
+\begin{BookExercises}
+\item\label{ex:ch2-twopool} Reproduce the two-household calculation for logarithmic utility. Compute expected consumption, the variance of consumption, and expected utility before and after pooling. Identify exactly which states create the improvement.
+\item\label{ex:ch2-totalaverage} For $p=0.1$ and $L=40$, calculate the mean and standard deviation of total loss and average loss for $n=1$, $10$, and $100$. Explain why the two standard deviations move in opposite directions.
+\item\label{ex:ch2-participation} For the heterogeneous probabilities $0.05$ and $0.25$, evaluate equal sharing with square-root utility, wealth $100$, and loss $40$. Does the low-risk household participate? Repeat after assigning the balancing constants that preserve expected consumption.
+\item\label{ex:ch2-cara} Two people have exponential utility coefficients $a_1=0.02$ and $a_2=0.04$. Find their efficient shares of aggregate risk. If total loss rises by $30$, how much does each person's consumption fall? Explain why welfare weights affect the constants but not these shares.
+\item\label{ex:ch2-enforcement} Construct a two-person state in which a member who agreed to equal sharing ex ante prefers to refuse the required transfer ex post. Which assumption of the baseline model rules out the refusal? Describe two institutions that could make the agreement credible.
+\item\label{ex:ch2-idio} Suppose two states have the same aggregate loss but different identities of the affected members. Under the assumptions of equation~\eqref{eq:pareto-sharing-problem}, prove that their efficient consumption allocations coincide. Name two economically important changes that could invalidate the conclusion.
+\end{BookExercises}

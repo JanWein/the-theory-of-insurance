@@ -1,0 +1,47 @@
+{
+  "derivative_checks": [
+    {
+      "effort": 0.2,
+      "probability_reduction_derivative_error": 6.240328392914662e-11,
+      "severity_reduction_derivative_error": 1.6822904180813225e-11
+    },
+    {
+      "effort": 0.7,
+      "probability_reduction_derivative_error": 2.559165726556678e-11,
+      "severity_reduction_derivative_error": 4.0344795212976514e-11
+    },
+    {
+      "effort": 1.3,
+      "probability_reduction_derivative_error": 5.818434883203549e-11,
+      "severity_reduction_derivative_error": 1.3639310167401497e-11
+    },
+    {
+      "effort": 2.0,
+      "probability_reduction_derivative_error": 4.103635833918595e-13,
+      "severity_reduction_derivative_error": 3.733951082357523e-11
+    }
+  ],
+  "observable_prevention": {
+    "effort_analytic": 1.3862943611198906,
+    "effort_grid": 1.3863,
+    "probability": 0.05,
+    "prevention_cost": 2.772588722239781,
+    "premium": 2.0,
+    "total_cost": 4.772588722239782
+  },
+  "severity_reduction": {
+    "effort": 1.3862943611198906,
+    "severity": 10.0,
+    "total_cost": 2.386294361119891
+  },
+  "illustrative_precautionary_saving": {
+    "safe_income_saving": 4.9999999999999964,
+    "mean_zero_10_income_risk_saving": 6.084952830141507
+  },
+  "verification": {
+    "checks": 11,
+    "passed": 11,
+    "all_passed": true
+  },
+  "scope": "Constructed Chapter 4 examples and derivatives, not a general theorem audit."
+}

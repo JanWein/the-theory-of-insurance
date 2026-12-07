@@ -1,0 +1,139 @@
+\chapter[Guarantees, Default, and Protection]{Guarantees, Default, and Actual Protection}
+\label{ch:guarantees-default}
+
+A guarantee describes what should be paid. Its economic content depends on what finances the payment. An investment account with a guaranteed minimum, a fixed annuity, and a policyholder protection scheme all promise to shift an unfavorable outcome to someone else. None removes the need to identify that person's resources and obligations.
+
+This chapter studies the gap between a contractual benefit and its actual delivery. We first value the gap under limited liability, then construct a fully financed minimum guarantee. Finally, we examine the additional promise made by a guarantor whose own resources may also be limited.
+
+\section{The shortfall is a contingent claim}
+
+Under the one-period ranking in Chapter~\ref{ch:fixed-promises}, aggregate actual policyholder payment and equity residual are
+\begin{equation}
+ Y=\min(A,B),\qquad V_E=(A-B)^+.
+\end{equation}
+Define the contractual shortfall $S_D=(B-A)^+$. State by state,
+\begin{equation}
+ \boxed{Y=B-S_D=A-V_E.}
+ \label{eq:default-option-identity}
+\end{equation}
+When $B$ is a fixed face amount, $V_E$ is a call-option payoff on assets and $S_D$ a put-option payoff with strike $B$. If claims themselves are random, the same algebra holds, but the strike is contingent: a standard fixed-strike option need not replicate the shortfall.
+
+If the market valuation in equation~\eqref{eq:state-price-valuation} applies, then
+\begin{equation}
+ V(Y)=\E[mB]-\E[mS_D].
+ \label{eq:actual-claim-value}
+\end{equation}
+The second term is the value of the missing promised payments. For constant $B$, it is also the value of the loss imposed on policyholders by the insurer's limited asset commitment relative to full performance. This identity does not establish that the insurer has intentionally chosen to default; it describes the allocation implied by its resources and ranking.
+
+The policyholder's utility loss need not equal this market value. Her marginal utility may be particularly high in states in which her own loss and insurer shortfall coincide. Price compensation for an unreliable promise does not generally reproduce the consumption distribution of a reliable one.
+
+\section{Three measures of default exposure}
+
+An unconditional default probability $\Prob(A<B)$ measures the frequency of aggregate underpayment. Expected aggregate shortfall $\E S_D$ adds severity. For a particular policyholder, the relevant quantities can instead include
+\begin{equation}
+ \Prob(\alpha<1\mid D_i=1),\qquad
+ \E[\alpha\mid D_i=1],\qquad
+ \E[(1-\alpha)bD_i],
+ \label{eq:policyholder-default-measures}
+\end{equation}
+where $\alpha$ is the proportional recovery fraction. The first is a loss-conditional default probability, the second a loss-conditional average recovery, and the third an expected missing indemnity. They are not interchangeable. Claim size weighting is additionally needed if benefits differ across claimants.
+
+For example, consider a single $40$ benefit with loss probability $0.1$. Suppose the joint probability of a loss and an underpayment is $0.01$. In policy A, that underpayment is complete; in policy B, it is only $4$. Both have ten-percent conditional underpayment frequency. Expected missing indemnities are $0.4$ and $0.04$. Their conditional mean recovery fractions are $0.9$ and $0.99$. Frequency alone conceals a tenfold difference in expected missing payments.
+
+Dependence matters as well as severity. Missing a payment during a catastrophe in which the household also loses income can be more damaging than the same missing payment when other resources are high. An insolvency model that makes default independent of loss states has excluded this channel by assumption. Endogenous default through $B-A$ naturally retains it.
+
+\section{Risk shifting after a premium is collected}
+
+Equity has a convex payoff in assets for fixed promised claims. Once premiums and benefits are fixed, a shareholder can benefit from an asset change that transfers downside to policyholders. The adverse-exposure row in Example~\ref{ex:alm-joint} makes this transparent under zero-interest, constant state valuation. Expected assets remain $100$, while expected equity rises from $54$ to $63$ and expected policyholder payments fall from $46$ to $37$.
+
+No extra expected resources have been created. The gain is a transfer of an existing contractual claim. If buyers foresee and can price the asset choice before purchase, they may demand a different premium or refuse the policy. If the choice is changed afterward and cannot be effectively constrained, the initial price does not automatically repair the incentive. Asset restrictions, collateral, reporting, capital commitments, and intervention rights are possible contractual or supervisory responses.
+
+This is a hidden-action problem on the supplier's side. It differs from a policyholder reducing prevention after obtaining coverage. The same discipline applies: identify the decision-maker, the timing, the feasible deviation, the effect on actual payments, and the response of the other party. A shareholder preference for more risk at a fixed premium is not a theorem that every insurer's optimum has maximal risk once all market responses are included.
+
+\section[Funding a Minimum Guarantee]{A minimum guarantee is a funded additional benefit}
+
+Let $F_T$ be an investment account at maturity and let its guaranteed minimum be $G$. The promised benefit is
+\begin{equation}
+ B_T=\max(F_T,G)=F_T+(G-F_T)^+.
+ \label{eq:minimum-guarantee-put}
+\end{equation}
+The guarantee component pays precisely when the account falls short. If this component is replicable in traded assets, its replication cost is part of the cost of the promised benefit. If it is not replicable, reserving, capital, risk transfer, and a residual exposure must be specified instead.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{Figures/guarantee-floor.pdf}
+\caption[The contingent payment behind a floor]{A guarantee of 100 adds a payment equal to the gap between the investment account and the floor whenever the account is below 100. At 80 the additional payment is 20. The example below prices a hedge for this amount.}
+\label{fig:guarantee-floor}
+\end{figure}
+
+\begin{example}[A completely financed one-period floor]
+\label{ex:guarantee-binomial}
+A traded asset costs $100$ now and pays either $120$ or $80$ at maturity. A safe investment returns $1.02$. Assume frictionless trading, borrowing and short selling at that rate, no intermediate cash demands, and no default of the traded instruments. The account holds one unit of the asset and promises a floor $G=100$.
+
+The extra payoff is zero in the up state and $20$ in the down state. A portfolio with $\Delta=-0.5$ units of the risky asset and a safe maturity payment of $60$ replicates it:
+\[
+ -0.5(120)+60=0,\qquad -0.5(80)+60=20.
+\]
+Its inception cost is
+\begin{equation}
+ -0.5(100)+\frac{60}{1.02}=8.823529.
+ \label{eq:guarantee-binomial-price}
+\end{equation}
+One unit of the account plus this hedge costs $108.823529$ and pays $120$ or $100$. Equivalently, the combined portfolio holds $0.5$ risky units and the safe maturity payment $60$. The minimum has been funded by a state-contingent asset payoff, not created by writing the word guarantee.
+\end{example}
+
+The implied pricing probability of the up state is
+\[
+ q^*=\frac{102-80}{120-80}=0.55,
+\]
+so the put price is $[0.55(0)+0.45(20)]/1.02$. This pricing probability need not equal the physical probability used to forecast returns. If the physical up probability is $0.7$, the expected put payment is $6$, but discounting that expectation gives $5.882353$, below the replication cost. The difference is state valuation, not an unexplained administrative loading.
+
+If the supplier merely collects $100$, buys one risky unit, and promises the floor without more backing, it has only $80$ in the down state against a promised $100$. Actual payment remains $80$. The nominal floor has provided no extra down-state resources. Alternatively, the supplier can contribute or obtain the additional resources needed to hold the replicating portfolio. The source and price of that funding belong in the contract's economics.
+
+\section[The Limits of Guarantee Hedges]{Why real guarantees need more than a one-period hedge}
+
+The example assumes the account cannot be withdrawn before maturity and that the hedge is left intact. Surrender changes the payment date and may require liquidating the hedge. Death benefits can depend jointly on asset performance and mortality. Guaranteed annuity conversion rates depend on rates and survival at a future exercise date. Profit participation can change the liability when investment returns change. Each feature changes the contingent claim to be financed.
+
+Even a well-chosen hedge has limitations if the underlying market is incomplete, transaction costs are material, or trading and collateral are constrained. A long-term promise can outlive liquid instruments used to hedge it. An institution that owns the right terminal payoff can still face intermediate margin calls. Model error can affect the relationship between the traded hedge and the insured population. These are reasons to specify residual risk and capital, not to discard the replication benchmark.
+
+The floor is nominal in the example. It does not ensure a fixed real consumption level under inflation. Nor does an insurer's minimum return guarantee eliminate a policyholder's uncertainty about living expenses, lifespan, or access to care. A theory of guarantees should identify exactly which financial uncertainty the contract removes.
+
+\section{A guarantor has its own balance sheet}
+
+Suppose a protection scheme promises to reimburse a fraction $\gamma$ of each insurer's shortfall, with a policy-specific cap $\bar g_i$. Promised scheme benefits are
+\begin{equation}
+ g_i^{\mathrm{prom}}=\min\{\gamma S_{D,i},\bar g_i\}.
+ \label{eq:protection-scheme-promise}
+\end{equation}
+If its available resources are $A_G$ and equal-ranking scheme claims share proportionally, actual scheme payments are
+\begin{equation}
+ g_i=\beta_G g_i^{\mathrm{prom}},\qquad
+ \beta_G=\min\left\{1,\frac{A_G}{\sum_jg_j^{\mathrm{prom}}}\right\},
+ \label{eq:protection-scheme-recovery}
+\end{equation}
+with $\beta_G=1$ when the denominator is zero. Actual total protection is the primary insurer's payment plus $g_i$. A guarantee on the shortfall is itself a promise that can be underfunded.
+
+For an illustrative shared fund, let two insurer failures each generate a promised scheme payment of $60$, and let the fund have $80$ available. If just one fails, it can pay $60$. If both fail, each receives $40$. The strength of protection depends on joint failures, not just each insurer's individual insolvency probability. Ex post assessments on surviving insurers may be most difficult to collect when common asset or catastrophe losses have weakened the whole sector.
+
+Prefunding, borrowing, assessments, government support, and recovery from failed estates are different sources of $A_G$. Their timing and enforceability matter. An assessment that depletes another insurer's assets can move a loss through the system. A government guarantee shifts exposure to its fiscal and monetary capacity and ultimately to some taxpayers, beneficiaries, or holders of money. It does not make the underlying loss disappear.
+
+Coverage limits also preserve some exposure for claimants. This can affect monitoring and purchasing incentives, while making protection incomplete. A risk-insensitive assessment can subsidize insurers that impose more expected cost on the scheme. Risk-based funding may reduce that subsidy but requires information and an implementable formula. Neither a blanket guarantee nor an unqualified demand for full private discipline resolves all these trade-offs.
+
+\section{Resolution changes the allocation and timing}
+
+Our baseline has one creditor rank and no resolution costs. If administration consumes $C_R\leq A$, distributable primary assets become $A-C_R$. Priority rules determine which claims absorb the reduction. Ring-fencing can protect one pool while limiting transfers to another; a consolidated surplus does not prove that a particular claimant can access it.
+
+Continuing a policy can preserve coverage that a customer could no longer replace after a health deterioration. Cash compensation can meet immediate household needs. Recovery amount, timing, and continuity of coverage are distinct benefits.
+
+Doherty and Schlesinger \cite{dohertyschlesinger1990} analyze purchasing with contract nonperformance. Jaffee and Walden \cite{jaffeewalden2013} make funding and limited liability endogenous. The IAIS December 2023 issues paper surveys policyholder protection schemes \cite{iais2023pps}. The option, recovery, and shared-fund examples here use illustrative parameters.
+
+\section*{Exercises}
+\begin{BookExercises}
+\item\label{ex:default-option} Prove equation~\eqref{eq:default-option-identity} and its valuation counterpart. Why does a fixed-strike put fail to replicate a general random insurance shortfall?
+\item\label{ex:default-frequency} Verify both conditional recovery fractions and expected missing indemnities in the frequency example. What else is needed for a utility comparison?
+\item\label{ex:default-shifting} Under constant state valuation, quantify the payment transfer in Example~\ref{ex:alm-joint} from replacing stable assets by adverse exposure. Which timing assumption makes it risk shifting?
+\item\label{ex:default-floor} Derive the replicating holdings and price in Example~\ref{ex:guarantee-binomial}. Verify the combined guaranteed account in both states and distinguish physical from pricing probabilities.
+\item\label{ex:default-unfunded} The supplier collects only $100$, buys one risky unit, and promises $\max(F_T,100)$. Calculate promised payments, actual payments, and shortfalls. What changes if the guarantee's replication cost is additionally financed?
+\item\label{ex:default-scheme} Verify both outcomes for the $80$ shared fund. Suppose its resources also fall to $50$ whenever both insurers fail. Calculate actual scheme payments and explain the additional dependence.
+\item\label{ex:default-assessment} Why can premium-based assessments misprice guarantee risk? What information could improve them, and how can realized-claim reimbursement distort incentives?
+\end{BookExercises}

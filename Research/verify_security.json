@@ -1,0 +1,250 @@
+{
+  "checks": {
+    "reserve_revaluation_cash_identity": true,
+    "reserve_conditional_mean": true,
+    "quantile_not_subadditive": true,
+    "es_tail_atom": true,
+    "pool_mean_adds": true,
+    "conditional_tail_is_not_es_at_atom": true,
+    "global_buffer_minimum": true,
+    "buffer_tail_and_full_security": true,
+    "buffer_atom_subgradient": true,
+    "default_strict_at_funded_claim": true,
+    "quantile_buffer_target": true,
+    "statewise_resources_stable": true,
+    "common_physical_mean_stable": true,
+    "statewise_resources_adverse": true,
+    "common_physical_mean_adverse": true,
+    "statewise_resources_hedge": true,
+    "common_physical_mean_hedge": true,
+    "adverse_payment_transfer": true,
+    "discount_factor_normalization": true,
+    "claim_covariance_value": true,
+    "different_market_prices": true,
+    "actual_market_resource_identity": true,
+    "duration_dollar_derivative": true,
+    "convexity_dollar_derivative": true,
+    "convexity_improves_-0.01": true,
+    "convexity_improves_0.01": true,
+    "falling_rate_example": true,
+    "parallel_barbell_-0.03": true,
+    "parallel_barbell_-0.01": true,
+    "parallel_barbell_0": true,
+    "parallel_barbell_0.01": true,
+    "parallel_barbell_0.03": true,
+    "nonparallel_deficit": true,
+    "variance_hedge_independent_enumeration": true,
+    "default_put_call_(0, 40)": true,
+    "default_put_call_(20, 40)": true,
+    "default_put_call_(40, 40)": true,
+    "default_put_call_(60, 40)": true,
+    "default_put_call_(0, 0)": true,
+    "loss_conditional_recovery": true,
+    "missing_severity_comparison": true,
+    "put_replication_both_states": true,
+    "put_pricing_weight": true,
+    "guaranteed_total_payoffs": true,
+    "stock_market_pricing": true,
+    "guarantee_market_pricing": true,
+    "physical_expectation_differs": true,
+    "unfunded_floor": true,
+    "guarantee_fund_joint": true,
+    "liquidity_resource_0.8": true,
+    "liquidity_resource_0.5": true,
+    "liquidity_resource_0.6666666666666666": true,
+    "minimum_liquidity_price": true,
+    "surrender_resource_0": true,
+    "surrender_resource_0.05": true,
+    "surrender_resource_0.1111111111111111": true,
+    "surrender_piece_0.1111111111111111": true,
+    "surrender_resource_0.2": true,
+    "surrender_piece_0.2": true,
+    "surrender_resource_0.25": true,
+    "surrender_piece_0.25": true,
+    "surrender_resource_0.5": true,
+    "surrender_piece_0.5": true,
+    "surrender_resource_0.6666666666666666": true,
+    "surrender_piece_0.6666666666666666": true,
+    "current_cash_threshold": true,
+    "remaining_solvency_threshold": true,
+    "all_requests_cash_threshold": true,
+    "run_game_best_responses": true,
+    "treaty_schedules": true,
+    "occurrence_aggregation": true,
+    "stoploss_global_fixed_budget": true,
+    "direct_full_funding": true,
+    "reinsurance_primary_funded_cheap": true,
+    "reinsurance_investor_participation_cheap": true,
+    "reinsurance_consolidation_cheap": true,
+    "reinsurance_primary_funded_equal": true,
+    "reinsurance_investor_participation_equal": true,
+    "reinsurance_consolidation_equal": true,
+    "cheap_backing_premium": true,
+    "equal_cost_no_financing_gain": true,
+    "tail_reinsurance_shortfall": true,
+    "vehicle_resources": true,
+    "vehicle_market_participation": true
+  },
+  "passed": 84,
+  "total": 84,
+  "results": {
+    "chapter13": {
+      "individual_es95": 79.99999999999993,
+      "pooled_es95": 103.2,
+      "incorrect_whole_atom_conditional_mean": 102.04081632653062,
+      "optimal_buffer": 80.0,
+      "planning_cost": 3.6,
+      "expected_missing_payment": 2.0,
+      "zero_default_planning_cost": 5.6000000000000005
+    },
+    "chapter14": {
+      "portfolios": {
+        "stable": {
+          "payments": 46.0,
+          "equity": 54.0,
+          "missing": 0.0
+        },
+        "adverse": {
+          "payments": 37.0,
+          "equity": 63.0,
+          "missing": 9.0
+        },
+        "hedge": {
+          "payments": 46.0,
+          "equity": 54.0,
+          "missing": 0.0
+        }
+      },
+      "claim_market_value": 51.4,
+      "asset_market_values": {
+        "stable": 100.0,
+        "adverse": 91.00000000000001,
+        "hedge": 109.0
+      },
+      "duration": [
+        {
+          "yield_change": -0.01,
+          "exact": 1.7050555953783686,
+          "linear": 2.2,
+          "quadratic": 1.7220000000000002
+        },
+        {
+          "yield_change": 0.01,
+          "exact": 17.338112260147128,
+          "linear": 17.8,
+          "quadratic": 17.322
+        }
+      ],
+      "twist_surplus": -9.226555764098634,
+      "variance_hedge": 1.5
+    },
+    "chapter15": {
+      "put_delta": -0.5,
+      "safe_maturity": 60.0,
+      "put_price": 8.823529411764703,
+      "pricing_up_probability": 0.55,
+      "physical_discounted_put_expectation": 5.88235294117647
+    },
+    "chapter16": {
+      "sales": [
+        {
+          "sale_fraction": 0.8,
+          "sold": 25.0,
+          "final_assets": 75.0,
+          "final_surplus": 5.0
+        },
+        {
+          "sale_fraction": 0.5,
+          "sold": 40.0,
+          "final_assets": 60.0,
+          "final_surplus": -10.0
+        },
+        {
+          "sale_fraction": 0.6666666666666666,
+          "sold": 30.0,
+          "final_assets": 70.0,
+          "final_surplus": 0.0
+        }
+      ],
+      "surrenders": [
+        {
+          "fraction": 0,
+          "sold": 0.0,
+          "assets": 1.1,
+          "liability": 1,
+          "surplus": 0.10000000000000009
+        },
+        {
+          "fraction": 0.05,
+          "sold": 0.0,
+          "assets": 1.055,
+          "liability": 0.95,
+          "surplus": 0.10499999999999998
+        },
+        {
+          "fraction": 0.1111111111111111,
+          "sold": 0.0,
+          "assets": 1.0,
+          "liability": 0.8888888888888888,
+          "surplus": 0.11111111111111116
+        },
+        {
+          "fraction": 0.2,
+          "sold": 0.16000000000000003,
+          "assets": 0.84,
+          "liability": 0.8,
+          "surplus": 0.039999999999999925
+        },
+        {
+          "fraction": 0.25,
+          "sold": 0.25,
+          "assets": 0.75,
+          "liability": 0.75,
+          "surplus": 0.0
+        },
+        {
+          "fraction": 0.5,
+          "sold": 0.7,
+          "assets": 0.30000000000000004,
+          "liability": 0.5,
+          "surplus": -0.19999999999999996
+        },
+        {
+          "fraction": 0.6666666666666666,
+          "sold": 1.0,
+          "assets": 0.0,
+          "liability": 0.33333333333333337,
+          "surplus": -0.33333333333333337
+        }
+      ],
+      "all_run_expected_early_payment": 0.6
+    },
+    "chapter17": {
+      "direct": {
+        "capital": 282.3529411764706,
+        "premium": 17.647058823529413
+      },
+      "cheap_reinsurance": {
+        "reinsurance_quote": 2.5,
+        "primary_capital": 88.23529411764706,
+        "reinsurer_capital": 197.5,
+        "retail_premium": 14.264705882352942,
+        "primary_assets": 100.0,
+        "primary_equity_mean": 90.0,
+        "reinsurer_equity_mean": 198.0
+      },
+      "equal_cost_reinsurance": {
+        "reinsurance_quote": 5.88235294117647,
+        "primary_capital": 88.23529411764706,
+        "reinsurer_capital": 194.11764705882354,
+        "retail_premium": 17.647058823529413,
+        "primary_assets": 100.0,
+        "primary_equity_mean": 90.0,
+        "reinsurer_equity_mean": 198.0
+      },
+      "actual_tail_primary_recovery": 0.6666666666666666,
+      "vehicle_priced_fee_example": 20.0
+    }
+  },
+  "scope": "Constructed examples in Chapters13--17 only; independent numerical checks complement analytical proofs, not a complete-book or regulatory certificate."
+}

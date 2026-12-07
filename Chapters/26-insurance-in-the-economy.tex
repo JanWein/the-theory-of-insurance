@@ -1,0 +1,122 @@
+\chapter{Insurance in the Economy}
+\label{ch:economy}
+
+A household that can withstand a bad harvest may choose a more productive crop. A business expecting a prompt interruption payment may preserve its workforce and resume production. A person protected against medical expenditure may obtain useful treatment sooner. These responses are part of insurance's economic value, alongside the direct benefit of smoother consumption.
+
+They also make evaluation harder. Higher insured output can come with higher physical risk. More claims can reflect better access, weaker prevention, changing prices, or greater exposure. The book's recurring model helps disentangle these effects by keeping resources, decisions, information, and actual performance in the same account.
+
+\section{Conserving transfers while changing welfare}
+
+In a closed economy with a fixed set of resources and no insurance expenses, financial transfers satisfy $\sum_iT_i(s)=0$ in every state. Insurance cannot increase aggregate resources in that fixed state by writing a larger promise. It can increase welfare by reallocating consumption toward people with higher marginal utility.
+
+When insurance changes choices, aggregate output can change. Let activity $a_i$ generate net output $g_i(a_i,s)$ after its direct resource costs. With insurance services using resources $G(s)\geq0$, total consumption satisfies
+\begin{equation}
+ \sum_i c_i(s)=\sum_i w_i+\sum_i g_i(a_i,s)-G(s),
+ \label{eq:economy-resource-account}
+\end{equation}
+including the relevant risk bearers in the accounting boundary. Changing $T_i$ can alter $a_i$, and hence the right-hand side. Prevention, investment, treatment, location, and continuation are channels through which risk allocation affects real resources.
+
+The direction is not automatic. Better protection can support valuable experimentation or encourage excessive exposure when costs are shifted to others. Claims administration and verification use resources while potentially improving incentives and credibility. A welfare calculation needs the utility, output, externality, and financing effects together.
+
+\section[Technology Choice and Insurance]{A productive choice made possible by sharing risk}
+
+\begin{example}[A safe technology and a risky technology]
+An individual has initial wealth $100$ and chooses between two already available production technologies. The safe technology produces $80$. The risky technology produces $200$ or zero with equal probabilities. There is no additional production outlay or consumption before the final date. The individual has log utility of terminal resources.
+
+Without insurance, the safe technology gives $\log180$. The risky technology gives
+\[
+ \tfrac12\log300+\tfrac12\log100=\log\sqrt{30000}.
+\]
+Its certainty-equivalent consumption is approximately $173.205081$, below $180$. The safe technology is chosen although expected risky output is $100$, compared with $80$ for the safe alternative.
+
+Now suppose credible full revenue-loss coverage is available for the risky technology. The bad-state payment is $200$ and its fair premium is $100$, affordable from initial wealth. Terminal consumption is $100-100+200=200$ in the good state and $100-100+200=200$ in the bad state, where the final $200$ is indemnity. The risky technology becomes preferred, and expected output rises by $20$.
+\end{example}
+
+The premium is conditional on the actual specified technology, and the supplier is assumed able to finance its promise. This is a credible, costless risk-sharing benchmark, not a proof that a finite premium-only pool can guarantee every bad outcome. Financing costs, common shocks, basis risk, and unreliable payment can reduce the gain.
+
+The no-early-consumption assumption also matters: all initial cash can be used to pay the premium here. A farmer needing working capital or current food would face another constraint. Likewise, treating the production choice as hidden after purchase would create a new incentive problem. The original comparison specifies which activity is insured and prices it accordingly.
+
+Karlan, Osei, Osei-Akoto, and Udry study experiments with capital and rainfall-index insurance in northern Ghana and find that insurance changes agricultural investment and production choices in that setting \cite{karlan2014}. Their design also highlights basis risk, trust, and experience with payments. Such evidence supports investigating the channel, without establishing that every insurance expansion raises productivity or welfare by the same amount.
+
+\section[Risk Sharing as a Testable Benchmark]{From a sharing rule to an empirical restriction}
+
+Return to a fixed-output economy. Suppose $Y(s)>0$ is aggregate consumption available in state $s$, all participants have log utility, beliefs are common, transfers are unrestricted, and Pareto weights $\omega_i>0$ sum to one. The statewise sharing problem is
+\begin{equation}
+ \max_{\{c_i>0\}}\ \sum_i\omega_i\log c_i,
+ \qquad \sum_i c_i=Y(s).
+ \label{eq:economy-log-sharing}
+\end{equation}
+The first-order conditions $\omega_i/c_i=\lambda(s)$ and the resource constraint give
+\begin{equation}
+ c_i(s)=\omega_iY(s),\qquad
+ \log c_i(s)=\log\omega_i+\log Y(s).
+ \label{eq:economy-sharing-restriction}
+\end{equation}
+Strict concavity establishes the optimum. Holding aggregate resources fixed, an individual's own income realization does not independently determine its consumption. Its transfer offsets the idiosyncratic income difference.
+
+This is a testable restriction only after its assumptions and measurement are translated into data. Household composition, taste changes, persistent bargaining weights, goods prices, labor decisions, measurement error, and unobserved aggregate shocks can matter. A regression coefficient cannot be interpreted as a pure measure of insurance merely because the regression includes income and consumption.
+
+Townsend develops and tests full-insurance restrictions using village data in India \cite{townsend1994}. Formal insurance policies are only one possible implementing institution. Gifts, family networks, contingent credit, asset trades, and other arrangements can also share risk. Finding substantial consumption smoothing therefore does not prove that a private insurance market alone produced it. Rejecting complete sharing likewise does not uniquely identify hidden information, enforcement limits, liquidity, or another particular friction.
+
+For identification, look for variation that changes the mechanism of interest while addressing the alternatives. Random assignment can help isolate a price, subsidy, or information treatment. Eligibility thresholds and policy changes can sometimes provide other comparisons. Spillovers, selective enrollment, supplier responses, and the external validity of the setting remain part of the analysis. The causal question should follow the economic mechanism.
+
+\section{Insurance alongside saving and credit}
+
+Saving moves a person's own resources between dates. Credit can provide resources before income arrives, with a repayment obligation. Insurance reallocates resources across specified states. These instruments can substitute for each other in some decisions while leaving different risks and constraints.
+
+A loan that must be repaid after a disaster may restore current liquidity while worsening later consumption. A repayment rule contingent on that disaster adds insurance. A savings account can finance a loss up to the balance accumulated, but cannot independently promise protection beyond that balance. A credible insurance contract can make an insured borrower safer for a lender, potentially changing access to credit; an assignment of the indemnity may then protect the lender before the household receives cash.
+
+The joint allocation must be evaluated rather than adding the claimed benefits of each product separately. If a business could already borrow costlessly to continue after interruption, the cash-restoration gain from Chapter~\ref{ch:liability} would disappear. If insurance only reimburses the same cost a public program would otherwise pay, private take-up can add less protection than the gross indemnity suggests. If credit and insurance fail in the same aggregate state, their combination can be less robust than separate ordinary-state analyses imply.
+
+Background resources also affect demand. A household may have family support, public benefits, employer coverage, and housing exposure. Its desired contract depends on their state-contingent net value. Observing a small private policy does not establish that total protection is small, and a large private policy does not establish that essential consumption is secure.
+
+\section[Insurers as Investors and Risk Bearers]{The insurer connects both sides of the economy}
+
+Premiums arrive before many claims are settled. The resulting assets finance obligations and can supply funds to other parts of the economy. Long-duration liabilities can support long-duration investments when their cash flows and options are appropriately matched. That capacity is constrained by valuation, liquidity, surrender, collateral, and the distribution of claims.
+
+A large asset portfolio is not a second source of protection to be added to the same premiums without accounting for how the assets were acquired. Premium funds, equity, borrowing, reinsurance, and investment returns have distinct claims on their eventual proceeds. Consolidating the relevant balance sheets eliminates internal receivables and shows which outside resources bear a loss.
+
+Insurers can transmit shocks as well as absorb them. A common asset decline can weaken capital and constrain new coverage. Simultaneous collateral calls or surrender requests can force asset sales. A common disaster can raise underwriting losses while damaging the same investments or tax bases used as backing. These channels were separated in the financial chapters because they have different interventions and observable implications.
+
+The existence of a channel does not prove that every insurer or product is systemically destabilizing. A product without an early withdrawal right differs from one with a valuable liquid surrender option. A well-matched funded promise differs from a leveraged short-term funding strategy. Assess the contractual cash flows and stress behavior before drawing an economy-wide conclusion.
+
+\section[Distribution and Access]{Distribution, access, and the relevant welfare comparison}
+
+Pooling can benefit identical people before losses occur while redistributing toward particular people afterward. Classification, mandates, subsidies, and public benefits can also redistribute between known risk and income groups. These comparisons should be stated at the appropriate information date.
+
+A more accurate risk tariff can improve supplier pricing while making protection unaffordable for people newly identified as expensive. A common premium can preserve transfers while changing selection and incentives. A subsidy can widen access while using tax resources and changing behavior. Economic efficiency, prior insurance against type, affordability, and a chosen distributional objective are related but distinct criteria.
+
+Access depends on more than willingness to pay. Verification, documentation, cash constraints, geographic availability, trust, and the capacity to make a claim can exclude people with valuable protection needs. Digital information can reduce some transaction costs while increasing classification or privacy concerns. Evaluating a reform requires following the people who remain outside as well as the customers recorded on suppliers' books.
+
+No single ownership form or public/private boundary settles these tradeoffs for every risk. Institutions differ in enforcement, information, pooling, governance, and access to resources over time. Their performance should be compared against realistic alternatives with those constraints included on each side.
+
+\section[Measuring Protection]{Premium volume is not the final outcome}
+
+Premiums relative to income or output can describe market activity, but growth in that ratio is not a welfare theorem. It can reflect higher underlying losses, higher prices, larger expenses, more saving bundled into policies, improved protection, or some combination. Public and informal insurance can also lie outside the measured private premium base.
+
+Several more specific measures answer different questions. A coverage gap compares specified exposed losses with contracted benefits. A payment gap compares promises with actual collectible payments. A timing gap concerns whether funds arrive before the consequence they are meant to prevent. A consumption shortfall measures what remains for people after losses, all transfers, and financing obligations. None alone measures the value of every policy.
+
+The difference between economic and insured losses is useful for describing an event, but does not prove that every uninsured unit should optimally be covered. Deductibles can preserve incentives and save administration costs. Some losses can be prevented more cheaply than financed. Some affected people may have other resources. Conversely, a small uncovered loss can be devastating for a household near subsistence. The amount, state, beneficiary, and marginal value all matter.
+
+An evaluation should also include the financial and behavioral counterfactual. Did insurance change exposure or prevention? Would a family, employer, lender, or government otherwise have paid? Was the supplier's promise credible in the relevant joint stress? Did the product enable useful treatment or investment? These questions connect measured outcomes to mechanisms rather than assuming that a larger insurance sector is necessarily better.
+
+\section{Using the common model}
+
+Begin a new insurance problem by defining the people, losses, resources, and dates. Write who pays whom in each state, including suppliers, investors, providers, victims, and public budgets when relevant. Distinguish the event that creates harm from the evidence that triggers a contract.
+
+Then specify what each participant knows and controls. A fixed type, a hidden action, a chosen treatment, an uncertain duration, and a common hazard create different restrictions. Check participation at purchase and renewal, incentives after commitment, and the possibility of exit or selective reporting. Prices must reflect the population and behavior actually induced.
+
+Finally, follow performance. Identify the backing assets, their relationship to claims, the residual bearer, and the availability of cash when required. Value a guarantee as a funded contingent payment. Consolidate risk transfers to avoid creating resources from offsetting receivables. Evaluate utility, real output, and distribution against a stated alternative.
+
+This sequence is the book's common method. The applications required additional ingredients because treatment, survival, third-party harm, and network transmission are substantive features of insurance. They fit within a recurring account of state-contingent resources and feasible promises. Insurance theory explains when that account can support valuable protection, what it costs, and which constraints an institution must satisfy to deliver it.
+
+\section{Exercises}
+\begin{BookExercises}
+\item\label{ex:economy-resources} Reconcile zero-sum financial transfers with gains in expected utility and changes in expected output. Where do insurance service costs enter?
+\item\label{ex:economy-technology} Reproduce the technology-choice example and its certainty equivalents. State the timing, pricing, and backing assumptions required for the insured allocation.
+\item\label{ex:economy-sharing} Derive the proportional log-utility sharing rule. What does it imply about own income holding aggregate resources fixed?
+\item\label{ex:economy-identify} Explain why consumption smoothing does not identify a unique institution and why rejection of full sharing does not identify a unique friction. Design an informative comparison.
+\item\label{ex:economy-credit} Compare saving, fixed-repayment credit, contingent credit, and indemnity in a loss state. Give an example in which another financing instrument removes an apparent insurance benefit.
+\item\label{ex:economy-measure} Distinguish coverage, payment, timing, and consumption gaps. Why is premium growth or a large uninsured-loss figure insufficient for a welfare conclusion?
+\item\label{ex:economy-method} Apply the resource, information, incentive, and performance sequence to one risk of your choice. Identify an additional primitive the application requires.
+\end{BookExercises}

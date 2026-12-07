@@ -1,0 +1,168 @@
+\chapter{Assets and Liabilities Together}
+\label{ch:asset-liability}
+
+A bond can be a relatively stable investment and still be a poor asset for an insurer. If it matures long before the claims, its proceeds must be reinvested at an unknown rate. If it matures after the claims, it may need to be sold at an unfavorable price. If claims rise with inflation while the bond pays a fixed nominal sum, nominal safety does not provide a matching real payment.
+
+Asset--liability management begins with the obligation the assets must support. The objective is not necessarily to make asset returns as stable as possible in isolation. It is to preserve the ability to make the specified payments in the states, currencies, and dates in which they fall due. This chapter extends the finite insurer's resource account to random assets and market valuation.
+
+\section{The joint state determines the shortfall}
+
+Let the insurer invest nonnegative inception resources $K+\Pi-G_0$ in a portfolio with gross payoff $R(s)\geq0$. At settlement,
+\begin{equation}
+ A(s)=(K+\Pi-G_0)R(s),\qquad
+ Z(s)=B(s)-A(s).
+ \label{eq:joint-assets-liabilities}
+\end{equation}
+The contractual shortfall before resolution costs is $Z(s)^+$. Promised claims $B(s)$ can depend on accidents, inflation, survival, interest rates, or contractual options. The asset payoff and liability are functions of the same state. Their marginal distributions alone do not determine the distribution of $Z$.
+
+For square-integrable values,
+\begin{equation}
+ \Var(B-A)=\Var(B)+\Var(A)-2\Cov(A,B).
+ \label{eq:surplus-variance}
+\end{equation}
+Positive covariance between assets and liabilities can reduce mismatch: assets are more valuable when obligations are larger. This is different from wanting a high return precisely when the insurer's shareholders are already rich. A useful hedge must support the liabilities.
+
+Variance is only one possible criterion. A portfolio with a low variance can retain a small but severe default tail. A portfolio with large upside can have a high expected return while performing badly exactly when claims are large. The actual shortfall distribution, recovery rule, and financing constraints remain relevant.
+
+\begin{example}[Equal expected assets, different protection]
+\label{ex:alm-joint}
+There are two states: ordinary, with probability $0.9$, and disaster, with probability $0.1$. Claims are $40$ and $100$. Compare the terminal assets below:
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+ & Ordinary & Disaster & Expected assets\\
+\midrule
+Stable assets &100&100&100\\
+Adverse exposure &110&10&100\\
+Liability hedge &90&190&100\\
+\bottomrule
+\end{tabular}
+\end{center}
+Stable assets and the hedge both pay claims in full. Adverse exposure defaults in the disaster, leaving a shortfall of $90$ there and $9$ in expectation. Expected actual claim payments are only $37$, compared with promised expected claims of $46$. Expected equity residual is $63$ rather than $54$ under stable assets. The extra expected residual is the payment removed from policyholders, not an increase in total expected resources.
+
+This compares terminal distributions with the same physical mean. Equal initial market cost would additionally require a pricing assumption. Under constant state valuation and zero interest they have equal cost; with expensive disaster-state resources the hedge costs more and the adverse exposure costs less. A mean comparison alone does not establish a freely available improvement.
+\end{example}
+
+Equal means are an especially weak test of the quality of a hedge. Even holding both marginal distributions fixed leaves a crucial choice. Let \(A\) be 80 or 120 and \(B\) be 70 or 110, each with equal probability. Pair low assets with low claims and high assets with high claims, and both states have a surplus of 10. Reverse the asset pairing and the surplus is 50 in one state and \(-30\) in the other. The expected surplus is still 10. Default probability rises from zero to one-half, and expected shortfall \(\E[(B-A)^+]\) rises from zero to 15. Figure~\ref{fig:joint-states} holds the marginal bars fixed and changes their pairing.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{Figures/joint-asset-liability-states.pdf}
+\caption[Identical marginal risks, different shortfalls]{Two asset allocations with the same marginal payoffs. Each claims state has probability one-half. The second allocation is short of 30 precisely when claims are high.}
+\label{fig:joint-states}
+\end{figure}
+
+\section{Valuing payments in different states}
+
+Suppose traded state-contingent payoffs admit a positive stochastic discount factor $m(s)$. For any payoff $H$ to which the pricing relation applies,
+\begin{equation}
+ V(H)=\E[mH],\qquad \E m=\frac1{R_f},
+ \label{eq:state-price-valuation}
+\end{equation}
+where $R_f$ is the safe gross return. In a finite-state complete market the state prices determine a unique such valuation. In an incomplete market, many discount factors may price the traded assets; a nontraded insurance liability need not have a unique replication price. Applying one $m$ to it is then an additional valuation assumption, not a consequence of no arbitrage alone.
+
+The useful decomposition is
+\begin{equation}
+ V(B)=\frac{\E B}{R_f}+\Cov(m,B).
+ \label{eq:liability-covariance-price}
+\end{equation}
+A claim that pays when market resources are especially valuable can cost more than discounted expected claims. If a diversifiable loss is independent of the pricing factor, the covariance term is zero under this representation. The distinction concerns the joint state, not whether the contract is called insurance rather than a security.
+
+In Example~\ref{ex:alm-joint}, let $R_f=1$ and discount factors be $0.9$ in the ordinary state and $1.9$ in disaster. Their probability-weighted mean is one. The promised claims then have value
+\[
+ 0.9(0.9)(40)+0.1(1.9)(100)=51.4,
+\]
+above their mean $46$. Asset values for the three rows are $100$, $91$, and $109$. The hedge is valuable in the expensive state. Buying it cannot be evaluated only by its physical expected return.
+
+The market value of a payoff, the premium charged for supplying it, and its utility value to a policyholder are different quantities. Expenses, capital frictions, imperfect competition, and private information can separate the first two. Individual wealth and background risk can separate market price from personal willingness to pay. Asset--liability analysis needs to state which comparison it is making.
+
+\section{Cash-flow matching across time}
+
+For certain cash outflows $F_t$ at dates $t=1,\ldots,T$, a portfolio of default-free instruments paying exactly $F_t$ at each date supplies a direct match. If it is bought at inception, held appropriately, and not depleted for other purposes, future rate changes do not prevent those payments. The market value can change while the cash-flow match remains intact.
+
+This ideal benchmark has limits. Mortality, lapses, claim settlement, inflation, and policyholder options can make the outflow uncertain. Markets may not offer instruments at all required maturities or in the relevant state-contingent form. Some holdings may be pledged to other creditors. Matching a forecast cash flow is not matching every possible cash flow.
+
+Reinvestment risk arises when assets pay before the liability and their proceeds must earn an unknown future return. Sale-price risk arises when an asset must be liquidated before maturity. Both arise from timing mismatch even if the asset issuer never defaults. A policyholder who can surrender early also makes the liability's timing responsive to market conditions.
+
+\section{Duration is a local matching tool}
+
+For positive fixed cash flows and a flat continuously compounded yield $r$, write
+\begin{equation}
+ V(r)=\sum_t F_t e^{-rt},\qquad
+ D=\frac{\sum_t tF_te^{-rt}}{V},\qquad
+ C=\frac{\sum_t t^2F_te^{-rt}}{V}.
+ \label{eq:duration-convexity}
+\end{equation}
+Then $V'=-DV$ and $V''=CV$. These definitions use continuous yields; duration formulas under annual compounding require the corresponding adjustment. For surplus $E=V_A-V_B$, a small parallel shift gives
+\begin{equation}
+ \Delta E\simeq(-D_AV_A+D_BV_B)\Delta r
+ +\tfrac12(C_AV_A-C_BV_B)(\Delta r)^2.
+ \label{eq:surplus-duration}
+\end{equation}
+First-order immunization requires dollar-duration matching, $D_AV_A=D_BV_B$, not merely equal duration numbers when asset and liability values differ. Convexity determines the second-order exposure. Options or state-dependent cash flows require their own effective sensitivities; one cannot hold the payments fixed while claiming to have valued a changing surrender decision.
+
+\begin{example}[Falling rates can erode surplus]
+\label{ex:duration-mismatch}
+At a flat yield of $3$ percent, an insurer has assets worth $110$ paying at year 2 and a liability worth $100$ paying at year 10. Its surplus is $10$. If all yields fall to $2$ percent, while the two promised cash amounts remain fixed, values become
+\[
+ V_A=110e^{0.01(2)}\simeq112.22215,\qquad
+ V_B=100e^{0.01(10)}\simeq110.51709.
+\]
+Surplus falls to about $1.70506$ even though the asset value rises. The first-order approximation gives a surplus change of $(-2\cdot110+10\cdot100)(-0.01)=-7.8$. Convexity explains part of the difference from the exact change. At a yield of $4$ percent, exact surplus is approximately $17.33811$.
+\end{example}
+
+A rising yield is not intrinsically good for every insurer, nor a falling yield bad for every one. The direction depends on the matched dollar sensitivities, credit exposure, policyholder options, and valuation basis. Higher reinvestment yields can benefit future business while market losses strain current resources. These effects occur at different dates and should not be collapsed into one interest-rate story.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{Figures/asset-liability-rates.pdf}
+\caption[Interest rates and the asset--liability gap]{The fixed-cash-flow example at different parallel yields. The gap between asset and liability values is the surplus; their separate movements do not reveal its direction. The vertical scale starts at 80.}
+\label{fig:asset-liability-rates}
+\end{figure}
+
+\section{The limits of an immunized portfolio}
+
+Consider a liability with current value $100$ at year 10. Assets with current values $50$ at year 2 and $50$ at year 18 have equal total value and duration 10. Their convexity is $164$, above the liability's $100$. For a parallel yield shift $\delta$, surplus is exactly
+\begin{equation}
+ 50e^{-2\delta}+50e^{-18\delta}-100e^{-10\delta}
+ =100e^{-10\delta}[\cosh(8\delta)-1]\geq0.
+ \label{eq:barbell-parallel-surplus}
+\end{equation}
+The favorable result is unusually strong because of this simple fixed-cash-flow, flat-curve structure. It is not a general duration theorem for arbitrary large shifts.
+
+If the year 2 and year 18 yields instead rise by one percentage point while the year 10 yield is unchanged, asset value falls to about $90.77344$ and the liability stays at $100$. Dollar duration matched a parallel shift, not this twist. Multiple key-rate sensitivities, scenario cash flows, and option behavior are needed when one scalar yield cannot describe the movement.
+
+Redington \cite{redington1952} is a classical actuarial reference on life-office valuation. The zero-coupon calculations here are independently specified examples. They show both the usefulness and the conditional nature of matching sensitivities.
+
+\section{Hedging the relevant exposure}
+
+Let an existing terminal deficit be $Z_0=B-A_0$ and let a zero-initial-cost hedge pay $xH$. If the stated objective is to minimize deficit variance, an unconstrained interior solution with $\Var(H)>0$ is
+\begin{equation}
+ x^*=\frac{\Cov(Z_0,H)}{\Var(H)},\qquad
+ \Var(Z_0-x^*H)=\Var(Z_0)-\frac{\Cov(Z_0,H)^2}{\Var(H)}.
+ \label{eq:variance-hedge}
+\end{equation}
+The formula follows by differentiating a quadratic. It is not a complete optimal investment policy. A hedge's expected payoff, transaction costs, collateral, trading constraints, and tail performance also matter; variance minimization alone ignores their welfare and funding effects.
+
+Currency matching can protect nominal foreign-currency claims while leaving inflation or claim-volume risk. Inflation-linked assets can support indexed benefits while leaving differences between a price index and actual repair or care costs. Longevity-linked instruments can target aggregate survival risk while leaving differences between the reference population and the insured population. Credit spreads on an asset can rise without a corresponding increase in an insurer's obligation, producing loss even when interest-rate duration is matched. These are forms of basis risk at the balance-sheet level.
+
+Diversifying the asset portfolio is not enough if its losses remain concentrated in the insurer's adverse underwriting states. Purchasing insurance-linked securities on a catastrophe already concentrated in the underwriting book can add, rather than hedge, the relevant exposure. The covariance and shortfall equations provide the test; the asset's category name does not.
+
+\section{Valuation, security, and decision rights}
+
+A consistent economic balance sheet compares assets and liabilities under compatible assumptions. The IAIS December 2024 principles emphasize this consistency for solvency assessment \cite{iais2024principles}. The economic calculation does not eliminate the need for judgment about nontraded risks, liquidity, or unavailable hedges. It makes the assumptions visible.
+
+One caution is especially important when valuing actual risky claims. A deterioration in the insurer's ability to pay can reduce the market value of its liabilities. That arithmetic does not improve the protection of policyholders: their claim is worth less because payment is less reliable. A capital measure intended to preserve promises must not interpret every decline in the value of actual obligations as a productive gain.
+
+Froot \cite{froot2007} studies the joint choice of underwriting, hedging, and capital under financial frictions. The central insurance question is which assets sustain the promised transfers. The next chapter follows those transfers through limited liability and guarantees, where nominal protection and actual protection can diverge sharply.
+
+\section*{Exercises}
+\begin{BookExercises}
+\item\label{ex:alm-table} Verify expected claims, actual payments, shortfalls, and equity residuals for all three portfolios in Example~\ref{ex:alm-joint}. Which quantities change when claims have priority over equity?
+\item\label{ex:alm-state-price} Verify all market values under discount factors $0.9$ and $1.9$. Compute the covariance term in equation~\eqref{eq:liability-covariance-price}. Explain why equal expected asset values do not imply equal initial prices.
+\item\label{ex:alm-duration} Derive equation~\eqref{eq:duration-convexity} and the second-order surplus approximation. Why does equal duration fail to immunize surplus when $V_A\ne V_B$?
+\item\label{ex:alm-rates} Reproduce Example~\ref{ex:duration-mismatch} for both rate shifts. Compute its second-order approximation and compare it with the first-order and exact results.
+\item\label{ex:alm-barbell} Prove equation~\eqref{eq:barbell-parallel-surplus}. Verify the nonparallel loss and identify the assumption under which the favorable parallel-shift result was obtained.
+\item\label{ex:alm-hedge} Derive equation~\eqref{eq:variance-hedge}. If $\Var(Z_0)=25$, $\Var(H)=4$, and $\Cov(Z_0,H)=6$, find the hedge and residual variance. Give two reasons why this need not minimize policyholder default losses.
+\item\label{ex:alm-own-credit} Explain how a fall in the value of an insurer's actual payment obligation can accompany a deterioration in policyholder security. Distinguish it from a reduction in the promised benefit or a genuine reduction in underlying loss.
+\end{BookExercises}

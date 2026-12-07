@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="400" height="202" preserveAspectRatio="xMinYMin meet" viewBox="0 0 400 202" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="400" height="202"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-202)" style="clip-path: url(#clip)">
+		<g transform="">
+			<path d="M 43,55 L 382,55 Z" style="stroke: rgb(86%,90%,89%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="25.991999999999997" y="52.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(31%,39%,39%); stroke:none;" transform="translate(0,104) scale(1,-1)">60</text>
+			<path d="M 43,86 L 382,86 Z" style="stroke: rgb(86%,90%,89%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="25.991999999999997" y="83.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(31%,39%,39%); stroke:none;" transform="translate(0,166) scale(1,-1)">80</text>
+			<path d="M 43,117 L 382,117 Z" style="stroke: rgb(86%,90%,89%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="20.988" y="114.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(31%,39%,39%); stroke:none;" transform="translate(0,228) scale(1,-1)">100</text>
+			<path d="M 43,148 L 382,148 Z" style="stroke: rgb(86%,90%,89%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="20.988" y="145.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(31%,39%,39%); stroke:none;" transform="translate(0,290) scale(1,-1)">120</text>
+			<path d="M 43,179 L 382,179 Z" style="stroke: rgb(86%,90%,89%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="20.988" y="176.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(31%,39%,39%); stroke:none;" transform="translate(0,352) scale(1,-1)">140</text>
+			<path d="M 43,52 L 43,55 Z" style="stroke: rgb(31%,39%,39%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="37.996" y="40" style="font-family: Helvetica; font-size: 9px;fill: rgb(31%,39%,39%); stroke:none;" transform="translate(0,80) scale(1,-1)">60</text>
+			<path d="M 127.75,52 L 127.75,55 Z" style="stroke: rgb(31%,39%,39%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="122.746" y="40" style="font-family: Helvetica; font-size: 9px;fill: rgb(31%,39%,39%); stroke:none;" transform="translate(0,80) scale(1,-1)">80</text>
+			<path d="M 212.5,52 L 212.5,55 Z" style="stroke: rgb(31%,39%,39%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="204.994" y="40" style="font-family: Helvetica; font-size: 9px;fill: rgb(31%,39%,39%); stroke:none;" transform="translate(0,80) scale(1,-1)">100</text>
+			<path d="M 297.25,52 L 297.25,55 Z" style="stroke: rgb(31%,39%,39%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="289.744" y="40" style="font-family: Helvetica; font-size: 9px;fill: rgb(31%,39%,39%); stroke:none;" transform="translate(0,80) scale(1,-1)">120</text>
+			<path d="M 382,52 L 382,55 Z" style="stroke: rgb(31%,39%,39%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="374.494" y="40" style="font-family: Helvetica; font-size: 9px;fill: rgb(31%,39%,39%); stroke:none;" transform="translate(0,80) scale(1,-1)">140</text>
+			<path d="M 43,55 L 382,55 Z" style="stroke: rgb(31%,39%,39%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<path d="M 43,55 L 43,179 Z" style="stroke: rgb(31%,39%,39%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="43" y="189" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(7%,16%,16%); stroke:none;" transform="translate(0,378) scale(1,-1)">Promised benefit</text>
+			<text x="151.2235" y="25" style="font-family: Helvetica; font-size: 9px;fill: rgb(31%,39%,39%); stroke:none;" transform="translate(0,50) scale(1,-1)">Investment account at maturity</text>
+			<polygon points="43 55, 212.5 117, 43 117" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,90%,87%); fill-rule: evenodd;"/>
+			<polyline points="43 55, 382 179" style="stroke: rgb(31%,39%,39%); stroke-linecap: round; stroke-width: 1.9; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polyline points="43 117, 212.5 117, 382 179" style="stroke: rgb(4%,40%,38%); stroke-linecap: round; stroke-width: 1.9; fill: None; fill-rule: evenodd;"/>
+			<path d="M 127.75,86 L 127.75,117 Z" style="stroke: rgb(65%,29%,16%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<circle cx="127.75" cy="117.0" r="3" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(4%,40%,38%); fill-rule: evenodd;"/>
+			<text x="132.75" y="100.05" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(65%,29%,16%); stroke:none;" transform="translate(0,200) scale(1,-1)">Extra 20</text>
+			<path d="M 51,13 L 68,13 Z" style="stroke: rgb(31%,39%,39%); stroke-linecap: butt; stroke-width: 1.7; stroke-dasharray: 5, 3;"/>
+			<text x="73" y="10" style="font-family: Helvetica; font-size: 9px;fill: rgb(31%,39%,39%); stroke:none;" transform="translate(0,20) scale(1,-1)">Account only</text>
+			<path d="M 204,13 L 221,13 Z" style="stroke: rgb(4%,40%,38%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="226" y="10" style="font-family: Helvetica; font-size: 9px;fill: rgb(31%,39%,39%); stroke:none;" transform="translate(0,20) scale(1,-1)">Account with guarantee</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,126 @@
+\chapter[Climate, Cyber, and Pandemics]{Climate, Cyber, and Pandemics}
+\label{ch:common-risks}
+
+A flood can damage many properties in one region. A failure at a shared technology supplier can interrupt businesses across continents. A pandemic can increase medical claims while stopping production and weakening financial markets. These risks differ physically, but they test the same insurance question: which resources remain available when many promises must be honored together?
+
+Large common shocks also change behavior and information. Exposure depends on where people build and how systems are connected. Future probabilities need not resemble historical ones. A contract must identify the loss it covers despite disputed causes and uncertain boundaries. The chapter applies the book's framework to these features rather than assigning a single insurability label to an entire category.
+
+\section{Hazard is not yet a contractual loss}
+
+Write a physical loss schematically as
+\begin{equation}
+ X_i=E_i\,d(H_i,a_i),
+ \label{eq:hazard-exposure-vulnerability}
+\end{equation}
+where $H_i$ is hazard intensity, $E_i$ exposure, and $a_i$ protective adaptation. The damage function $d$ describes vulnerability. Monetary loss further depends on prices and valuation. Contractual indemnity depends on triggers, exclusions, deductibles, limits, and evidence. Actual payment additionally depends on funding and timing.
+
+The same storm intensity can therefore produce different losses as buildings, defenses, settlement patterns, and prices change. Rising claims do not by themselves identify a change in hazard probability. Conversely, unchanged short-run claims do not establish an unchanged future distribution. Exposure and vulnerability are economic choices as well as inputs to a catastrophe model.
+
+Climate introduces nonstationarity: a historical empirical frequency can estimate an average over past conditions rather than the probability relevant to a new contract. Adaptation, emissions, land use, and policy can change future conditions. The fixed-parameter learning benchmark from Chapter~\ref{ch:learning} must then be replaced or qualified by an explicit evolving model.
+
+Long contracts face an additional commitment problem. A promise to renew at a premium unrelated to individual damage can still permit common adjustments as a region becomes more exposed. A fixed price over decades instead transfers some common trend risk to the supplier. The required backing depends on the precise adjustment right and the uncertainty being absorbed.
+
+\section[Common Shocks and Financial Backing]{Geographic spread and the residual tail}
+
+Conditional on a common environment $Z$, many local losses can be approximately independent. Their average variance then has an idiosyncratic part that shrinks with pool size and a common conditional-mean part that remains. The decomposition from Chapter~\ref{ch:pooling-limits} applies without assuming that more policies erase a regional catastrophe.
+
+Geographic diversification can reduce some dependence, but an event footprint, a common construction weakness, or synchronized asset losses can limit that reduction. Reinsurance and capital-market investors expand the set of risk bearers. Their capacity and payment reliability must be assessed in the same catastrophe states, including collateral and recovery delays.
+
+Dependence in the tail matters especially for upper layers. Two portfolios can have similar average claims and ordinary correlation but different probabilities of simultaneous extreme losses. Event-based scenarios should therefore identify the joint physical footprint, contractual aggregation, asset effects, and recovery pattern. A sum of separately favorable marginal stress tests does not establish joint security.
+
+The OECD's analysis of catastrophe financial protection treats financing arrangements and the residual protection gap as linked design problems \cite{oecd2026cat}. The accounting principle remains simple: transferring a claim changes its bearer, whereas prevention can change the underlying loss. A public guarantee can redistribute the residual, but cannot make the common physical damage disappear.
+
+\section{Prices, location, and adaptation}
+
+A risk-related premium can convey the expected cost of an exposed activity. If a property improvement reduces expected insured damage and the tariff recognizes it, the owner can receive part of the benefit through a lower premium. If pricing ignores the improvement, that marginal incentive can weaken, although protection of uninsured property and personal safety may still motivate it.
+
+Location decisions add an external margin. Subsidizing the premium for a new exposed development can encourage additional construction where expected losses are high. An affordability program for existing residents serves a different distributional purpose. It can be designed through explicit transfers, assistance with adaptation, or relocation support rather than hiding the entire risk cost in a common price. Which approach is preferred depends on transition costs, rights, information, and public objectives.
+
+Prevention can also protect neighbors. A flood defense, firebreak, or network security investment may reduce someone else's risk. Even a perfectly risk-related own premium need not reward that external benefit. Coordination and public infrastructure can address it, subject to their own costs and incentive constraints.
+
+\section{A small network with a large covariance}
+
+Cyber losses illustrate dependence generated by connections. Consider two organizations. Direct attacks $A_i$ are independent with probabilities $q_i$. If only one organization is directly attacked, the incident reaches the other with probability $t\in[0,1]$. Transmission draws are independent of direct attacks. With two nodes this defines the complete final outcome; there is no unspecified further cascade.
+
+Let $D_i$ indicate a final infection. Its probability is
+\begin{equation}
+ p_i=q_i+(1-q_i)tq_j,\qquad j\ne i.
+ \label{eq:cyber-marginal-infection}
+\end{equation}
+Both organizations are infected when both are directly attacked, or when exactly one direct attack transmits. Thus
+\begin{equation}
+ \Prob(D_1=D_2=1)
+ =q_1q_2+t\{q_1(1-q_2)+(1-q_1)q_2\}.
+ \label{eq:cyber-joint-infection}
+\end{equation}
+Subtracting $p_1p_2$ gives the covariance of the indicators.
+
+\begin{example}[Connections change the aggregate distribution]
+For $q_1=q_2=0.1$ and $t=0.5$, each final infection probability is $0.145$, while the probability of joint infection is $0.10$. Covariance is $0.10-0.145^2=0.078975$. The variance of total infections is
+\[
+ \Var(D_1+D_2)=2(0.145)(0.855)+2(0.078975)=0.4059.
+\]
+Independent losses with those same marginals would have variance $0.24795$. The expected number of infections alone misses the concentration of joint outcomes.
+\end{example}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{Figures/network-claim-counts.pdf}
+\caption[Joint claim counts in a network]{The two-node example and independent infections with the same $0.145$ marginals. Both have mean count $0.29$. Dependence shifts probability toward no infection and joint infection, raising aggregate variance.}
+\label{fig:network-claim-counts}
+\end{figure}
+
+Setting $t=0$ restores independence. Setting $t=1$ makes both nodes infected whenever either has a direct attack. The example is a constructed transmission model, not an estimate of actual cyber incident probabilities. Shared software or a common cloud outage can generate dependence through another common cause even without this direct transmission mechanism.
+
+\section[Security and External Effects]{Private prevention does not capture every benefit}
+
+Suppose organization $i$ can reduce $q_i$ by security effort. For fixed $q_j$ and $t$,
+\begin{equation}
+ \frac{\partial p_i}{\partial q_i}=1-tq_j,\qquad
+ \frac{\partial p_j}{\partial q_i}=t(1-q_j).
+ \label{eq:cyber-prevention-externality}
+\end{equation}
+With equal loss $L$ per infection, reducing $q_i$ benefits the organization through the first derivative and the other organization through the second. Its own actuarially priced premium can reflect $Lp_i$ while failing to reward the external reduction $Lt(1-q_j)$ per unit reduction in direct-attack probability.
+
+This is distinct from hidden-action moral hazard. If security is observable and fully priced, the external benefit still remains. If the premium is fixed and the organization is fully reimbursed, even its own financial prevention incentive can weaken. Deductibles, monitoring, security services, contractual requirements, and public standards address different combinations of these problems. None is automatically sufficient for efficient security across the network.
+
+The insurer can provide incident response and information as well as money. Faster containment can lower the physical loss and reduce spread. That service benefit requires capacity in a simultaneous incident; promising expert assistance to every customer does not ensure that enough specialists are available after a common outage.
+
+Currat, Perry, and Yong's 2026 study of cyber insurance discusses accumulation from shared digital dependencies, coverage definitions, underwriting, and protection gaps \cite{currat2026}. Such institutional analysis complements the small model by identifying exposures that a portfolio organized only by geography or industry can overlook. The report's discussion is not a calibrated probability law for the example.
+
+\section[Pandemic Losses and Coverage]{A pandemic produces several different claims}
+
+A pandemic can generate death benefits, medical costs, disability, care needs, event cancellation, lost income, and business interruption. Each has a different claimant, trigger, duration, and distribution. The expected scale and common component of one cannot be inferred from another simply because they share an originating event.
+
+For example, a death-benefit book pays specified amounts for insured deaths. Interruption losses can depend on the duration of a restriction, supply-chain effects, demand, and the definition of insured revenue. A broad promise to replace all lost turnover can be much larger than a specified capped death benefit. Conversely, particular health or life portfolios can still face severe unexpected claims and asset stress. No universal harmlessness claim follows for either line.
+
+Schanz and collaborators' investigation distinguishes pandemic business interruption from life and health exposures and emphasizes aggregation constraints \cite{schanz2020}. It is an industry research assessment, not a theorem that every pandemic-related contract is impossible. A bounded payment layer with enough committed resources can be funded. The difficult questions are the size and price of meaningful protection, uncertain losses, available capital, participation, and public support.
+
+Whether a particular past interruption is covered is a contract and legal question. An economic model should not assume that a general product name resolves causation, exclusions, or retroactive claims. Retrospectively adding an unfunded promise changes the liability without adding the assets that an originally priced contract would have required.
+
+\section[Ambiguity and Layered Protection]{Uncertain models and explicitly limited protection}
+
+For emerging risks, participants may disagree about the appropriate probability law. One possible planning rule evaluates a family of candidate distributions $\mathcal P$. If safe assets $A$ must satisfy a quantile standard under every candidate, the requirement is
+\begin{equation}
+ A\geq\sup_{\mathbb P\in\mathcal P}
+ \operatorname{VaR}_{q}^{\mathbb P}(B).
+ \label{eq:robust-capital-example}
+\end{equation}
+This is a specified robust decision criterion, not proof that the worst candidate is the true distribution. A wide model set can require expensive backing or leave no finite amount satisfying the chosen standard. Pricing, participation, and welfare under ambiguity require their own criteria as well.
+
+Scenario analysis can reveal which assumptions drive concentration and where contract limits bind. It cannot turn a small historical sample into certainty about unprecedented events. Relevant scenarios combine claims, assets, collateral, recoveries, liquidity, response services, and fiscal demands rather than varying one component at a time.
+
+A layered arrangement can assign routine retained losses, private indemnity, reinsurance or collateralized tail layers, and an explicitly limited public backstop. The attachment points, limits, funding, and residual uncovered loss must be stated. A contingent public credit line can bridge timing; a subsidy or grant supplies resources from other taxpayers. Those are different instruments.
+
+The central distinction is between reducing damage, sharing damage, and promising more than the funding can deliver. Climate, cyber, and pandemics make that distinction especially visible because both losses and backing can move together. The final chapter considers what these mechanisms imply for the wider economy.
+
+\section{Exercises}
+\begin{BookExercises}
+\item\label{ex:common-hazard} Use the hazard--exposure--vulnerability representation to explain why changing claims do not uniquely identify changing hazard. Add contractual and actual-payment stages.
+\item\label{ex:common-pooling} Explain why geographic spread can reduce some catastrophe risk without eliminating a common tail. Why do marginal stress tests miss some joint failures?
+\item\label{ex:common-location} Distinguish an affordability transfer for an existing resident from subsidizing a new exposed investment. Identify a prevention externality that own-risk pricing omits.
+\item\label{ex:common-network} Enumerate the two-node outcomes, derive both infection formulas, and reproduce the numerical covariance and variance. Check $t=0$ and $t=1$.
+\item\label{ex:common-security} Derive the two prevention derivatives. Explain why observable risk pricing can leave an externality even without hidden-action moral hazard.
+\item\label{ex:common-pandemic} Compare specified mortality cover and broad interruption cover after a pandemic. Why is insurability a contract-and-funding question rather than a label for the whole event?
+\item\label{ex:common-robust} Interpret the robust quantile condition and a layered private/public arrangement. Identify the risk bearer above the last layer and the repayment source of public credit.
+\end{BookExercises}

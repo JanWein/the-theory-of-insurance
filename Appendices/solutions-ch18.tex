@@ -1,0 +1,22 @@
+\section[Chapter 18: Learning]{Chapter 18: Learning, experience rating, and reclassification}
+
+\paragraph{Exercise 18.1.}
+The likelihood of an ordered history with $N_t$ claims is $p^{N_t}(1-p)^{t-N_t}$. Multiplying by the beta prior gives exponents $a+N_t-1$ and $b+t-N_t-1$, hence the stated posterior. Its mean is $(a+N_t)/(a+b+t)$. Splitting the numerator into $a$ and $N_t$ gives weights $(a+b)/(a+b+t)$ on $a/(a+b)$ and $t/(a+b+t)$ on $N_t/t$. At $t=5$, $a=2$, and $b=18$, the credibility weight is $0.2$. Zero claims give mean $0.08$ and expected loss $3.2$; two claims give mean $0.16$ and expected loss $6.4$.
+
+\paragraph{Exercise 18.2.}
+Conditional variance decomposition gives $\E[p(1-p)\mid\mathcal F_t]+v_t$. Since $\E[p^2\mid\mathcal F_t]=v_t+\mu_t^2$, this equals $\mu_t-\mu_t^2$. The mixture for one binary outcome is itself Bernoulli with parameter $\mu_t$; an additional $v_t$ would duplicate a component already included. For two distinct future indicators, conditional independence given $p$ implies $\Cov(D_{t+j},D_{t+k}\mid\mathcal F_t)=\E[p^2\mid\mathcal F_t]-\mu_t^2=v_t$. Adding $m$ variances and $m(m-1)$ ordered covariance terms gives the count variance. In the zero-claim example with $m=10$, it is $0.736+90(0.0736/26)\simeq0.990769231$. The variance of monetary loss is this value times $40^2$.
+
+\paragraph{Exercise 18.3.}
+Write $\overline X_t=m(\theta)+\epsilon_t$ with conditional mean-zero error and conditional variance $s^2(\theta)/t$. Prediction error is $(1-z)[m_0-m(\theta)]+z\epsilon_t$. The cross term vanishes by conditioning on $\theta$, giving $(1-z)^2v+z^2s^2/t$. Its derivative is $-2(1-z)v+2zs^2/t$, so $z=v/(v+s^2/t)$. With $(t,v,s^2)=(4,9,36)$, $z=1/2$. This minimizes mean squared error within the stated linear class. The exact conditional expectation minimizes it over all measurable predictors and need not be linear without further distributional assumptions.
+
+\paragraph{Exercise 18.4.}
+Let $h=a+b+t$. Given the current history, $\Prob(D_{t+1}=1)=\mu_t$ and the next posterior mean is $(h\mu_t+D_{t+1})/(h+1)$. Its conditional expectation is $(h\mu_t+\mu_t)/(h+1)=\mu_t$. Nevertheless it takes two different values with positive probabilities when $0<\mu_t<1$. A premium proportional to it is random. Equality of expected premiums does not equate expected utility with utility at a fixed premium, particularly under concavity and fixed other resources.
+
+\paragraph{Exercise 18.5.}
+The discounted extra premium is $0.95(120)=114$, exceeding the current claim payment $100$, so the stated customer does not report. This comparison assumes renewal, one future increase, and linear monetary evaluation. If reporting depends on claim size and tariff consequences, a zero report does not mean zero accident. Treating reports as all accidents changes both the estimated frequency and the likelihood of each observed history. Identification requires a reporting model or independent accident information, with exposure and switching handled consistently.
+
+\paragraph{Exercise 18.6.}
+High effort changes the probability of the loss state from $p_0$ to $p_1$ and incurs $\psi$. Subtracting low-effort expected utility from high-effort expected utility gives $(p_0-p_1)[u(c_0)-u(c_1)+\beta(V_0-V_1)]-\psi$. Its nonnegativity is the incentive constraint. If a customer can escape a bad renewal term by switching, the actual continuation after a loss includes the best available outside option. A punishment based only on the incumbent's posted tariff can therefore overstate $V_0-V_1$. Contract choice must implement the continuation values used in the effort comparison.
+
+\paragraph{Exercise 18.7.}
+Independent latent $p_i$ create persistence within each individual's sequence but need not create dependence between individuals. A single shared unknown $p$ instead gives covariance across their future losses after conditioning only on observed history; pooling more exposed people does not independently redraw that common parameter. A changing $p_t$ requires a transition or trend model: the fixed-parameter likelihood and its simple exchangeability across periods need not apply. More observations can reduce estimation noise while leaving a biased forecast if the target has changed. Differences in exposure, severity, and reporting can further make histories noncomparable.

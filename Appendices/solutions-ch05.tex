@@ -1,0 +1,32 @@
+\section{Chapter 5: From collective sharing to a fixed promise}
+
+\paragraph{Exercise 5.1.}
+If $B\leq A$, total indemnity is $B$ and equity receives $A-B$, so their sum is $A$. If $B>A$, proportional recovery gives total indemnity $A$ and zero equity. If a real resolution cost $H$ is paid before these distributions, with $0\leq H\leq A$, apply the rule to $A-H$: claimholders and equity together receive $A-H$, and adding the resources used by resolution restores the total $A$. The priority and timing of costs must be specified rather than implicitly ignoring them.
+
+\paragraph{Exercise 5.2.}
+The number of losses is binomial with parameters $10$ and $0.1$. Funds of $40$ cover one claim. Default probability is
+\[
+ 1-0.9^{10}-10(0.1)0.9^9\simeq0.263901071.
+\]
+Total payout is $40\ind_{\{N\geq1\}}$, with expectation $26.052862396$. Expected payout per member is $2.605286240$, and expected equity residual is $40-26.052862396=13.947137604$. Conditional on a member's own loss, default occurs if at least one of the other nine members also has a loss, so its probability is $1-0.9^9\simeq0.612579511$. The own loss already uses up all available funds, which makes the conditional event more likely than the unconditional one. Expected conditional recovery is $26.052862396/40\simeq0.651321560$, a different statistic from either probability.
+
+\paragraph{Exercise 5.3.}
+Maximum promised claims are $400$. Premium funds are $40$, so minimum safe equity is $360$. With assets of $400$, equity is $400-40N$ and its expectation is $400-40=360$. The costless risk-neutral investor receives the required expected return of the initial contribution. This participation calculation assumes committed resources and ignores financing frictions and priced aggregate risk.
+
+\paragraph{Exercise 5.4.}
+The inception expense leaves $A=K+nP-G_0$. Taking expectations in total actual payments plus equity equals $A$, and imposing $\E[V_E]=(1+\kappa)K$, gives $nP=\E[\sum_iY_i]+G_0+\kappa K$. If a claim-date expense $G(N)$ is incurred, the statewise allocation must first account for it and its priority. With enough funds to pay the specified expense and the same investor condition, its expected cost replaces $G_0$ in the identity. If it competes with claims when funds are inadequate, both its actual payment and actual indemnities must be modeled. Promises alone do not add up to available resources in a shortfall state.
+
+\paragraph{Exercise 5.5.}
+With common $b$ and symmetric joint distributions of $(\alpha,D_i)$,
+\[
+ \E\!\left[\sum_iY_i\right]
+ =b\sum_i\E[\alpha D_i]
+ =nb\Prob(D_i=1)\E[\alpha\mid D_i=1].
+\]
+The conditional expectation is defined for $p>0$. Independence of loss indicators is not required. The relevant symmetry is that each member has the same loss probability and the same joint recovery exposure conditional on a loss. If those differ, retain the separate sum over members.
+
+\paragraph{Exercise 5.6.}
+First, insurer performance can be correlated with the policyholder's own loss, income, or other resources. The relevant payment probability is then conditional on need, not an unconditional survival rate. Second, even at the same expected payment, different distributions of recovery can have different expected utility for a risk-averse person. Partial recovery, timing, and state-dependent marginal utility can further distinguish the arrangements. A single unconditional scalar is sufficient only under restrictions that make these distinctions irrelevant.
+
+\paragraph{Exercise 5.7.}
+Conditional on \(N=n\), the sum has mean \(n\mu_J\) and variance \(n\sigma_J^2\). The laws of total expectation and variance then give the two identities. Expected loss costs are \(200/8=25\) and \(150/8=18.75\). A capped payment on one exposure is \(0,50,100\) with probabilities \(3/4,1/8,1/8\). Its mean is \(18.75\) and its second moment is \(1{,}562.5\). Independence gives aggregate variance \(8(1{,}562.5-18.75^2)=9{,}687.5\).

@@ -1,0 +1,181 @@
+\chapter{The Limits of Pooling}
+\label{ch:pooling-limits}
+
+A collective can contain a million contracts and still depend on a single event. The contracts may cover buildings on one floodplain, firms using one software provider, or retirees exposed to the same improvement in longevity. Counting contracts is then a poor measure of diversification. What matters is how many distinct sources of uncertainty remain and who can bear their combined consequences.
+
+This chapter changes one feature of the preceding model: the joint distribution of losses. Transfers are still enforceable, losses are still verifiable, and behavior is still fixed. We ask how the risk of the average loss depends on independence, common shocks, exposure size, and knowledge of the underlying probabilities. The analysis will also distinguish a small probability of an unfavorable outcome from a guarantee that the outcome cannot occur.
+
+\section{What the law of large numbers establishes}
+
+For independent identically distributed losses with mean $\mu$ and finite variance $\sigma^2$, the average loss $\bar X_n$ has mean $\mu$ and variance $\sigma^2/n$. For any fixed $\delta>0$, Chebyshev's inequality gives
+\begin{equation}
+ \Prob(|\bar X_n-\mu|\geq\delta)
+ \leq\frac{\sigma^2}{n\delta^2}.\label{eq:chebyshev-pooling}
+\end{equation}
+The bound follows by noting that $(\bar X_n-\mu)^2$ is at least $\delta^2$ on the event in question, so its expectation is at least $\delta^2$ times that event's probability. As $n$ grows, the upper bound tends to zero. This proves a finite-variance version of the weak law of large numbers.
+
+There are three important qualifications. First, the conclusion concerns a deviation of fixed size $\delta$ per member. It does not say that the total loss becomes constant. Second, convergence in probability is not the absence of an adverse outcome in a finite pool. Third, independence and a stable common distribution are substantive assumptions about the insured exposures. They cannot be manufactured by writing more contracts on the same underlying risk.
+
+If the average loss concentrates near $\mu$, equal-sharing consumption concentrates near $w-\mu$. Under appropriate boundedness or integrability conditions, expected utility also approaches $u(w-\mu)$. With bounded binary losses and continuous utility on $[w-L,w]$, these conditions hold. Convergence of random consumption alone would not justify convergence of expected utility for every unbounded utility or loss specification.
+
+\section{Dependence leaves a common component}
+
+For arbitrary losses with finite second moments,
+\begin{equation}
+ \Var(\bar X_n)=\frac1{n^2}
+ \left[\sum_i\Var(X_i)+2\sum_{i<j}\Cov(X_i,X_j)\right].
+ \label{eq:general-pool-variance}
+\end{equation}
+The variance terms grow linearly in a homogeneous pool. The number of covariance terms grows quadratically. Even modest average positive dependence can therefore dominate the uncertainty of a large collective.
+
+Suppose each loss has variance $\sigma^2$ and every pair has the same correlation $\rho$. For a jointly feasible distribution,
+\begin{equation}
+ \Var(\bar X_n)=\sigma^2\left(\rho+\frac{1-\rho}{n}\right).
+ \label{eq:equicorrelated-pool}
+\end{equation}
+If $\rho>0$ remains fixed, the variance tends to $\rho\sigma^2$, not zero. One can describe the variance as equivalent to an independent pool of size
+\begin{equation}
+ n_{\mathrm{eff}}=\frac{n}{1+(n-1)\rho}.\label{eq:effective-pool-size}
+\end{equation}
+This effective size is a statement about one variance calculation, not a complete measure of solvency or tail behavior.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{Figures/pooling-diversification.pdf}
+\caption[Pool size and common risk]{Illustrative binary losses with probability $0.1$ and severity $40$. Under independence the standard deviation per member approaches zero. Positive common dependence leaves a risk floor. Each curve uses a feasible joint distribution of the kind described in the text.}
+\label{fig:pooling-diversification}
+\end{figure}
+
+\begin{example}[A hundred contracts need not mean a hundred risks]
+For binary losses with $p=0.1$ and $L=40$, individual standard deviation is $12$. With one hundred independent members, the standard deviation of each equal share is $1.2$. If pairwise correlation is $0.1$, the standard deviation is instead approximately $3.962$, and the effective independent size is only about $9.17$. A jointly feasible construction for this example is to make all losses equal to one common Bernoulli draw with probability $0.1$, and otherwise use independent Bernoulli draws, all of marginal probability $0.1$. The construction preserves each member's marginal risk while generating the stated dependence.
+\end{example}
+
+The warning also runs in the other direction. Correlation is a summary of a joint distribution, not its definition. A proposed list of pairwise correlations need not correspond to any feasible joint distribution. And two feasible distributions with the same marginal probabilities and the same pairwise correlations can place different probability on simultaneous extreme losses. Solvency analysis must examine the events that generate large aggregate claims, not merely a covariance matrix.
+
+\section{A model of common shocks}
+
+A common state $Z$ gives dependence an economic interpretation. Conditional on $Z$, let losses be independent and identically distributed, with conditional mean $\mu(Z)$ and conditional variance $v(Z)$. Assume finite second moments. The law of total variance gives
+\begin{equation}
+ \boxed{\Var(\bar X_n)
+ =\frac{\E[v(Z)]}{n}+\Var(\mu(Z)).}
+ \label{eq:conditional-pool-decomposition}
+\end{equation}
+To derive the equation, observe that $\E[\bar X_n\mid Z]=\mu(Z)$ and $\Var(\bar X_n\mid Z)=v(Z)/n$. Taking the expected conditional variance and adding the variance of the conditional mean gives the result.
+
+The first term is uncertainty about who suffers a loss within a given common environment. The second is uncertainty about the environment's effect on everyone's average burden. A larger pool reduces the first. It does not reduce the second. With a fixed realization of $Z$ and appropriate conditional laws of large numbers, a large pool reveals $\mu(Z)$ more accurately; it does not force that conditional mean to equal its unconditional average.
+
+\begin{example}[A good year and a bad year]
+Suppose the loss probability is $0.05$ in a good year and $0.30$ in a bad year. The bad year occurs with probability $0.2$. Conditional on the year type, individual binary losses are independent and $L=40$. The unconditional probability of an individual loss is $0.1$, but
+\[
+ \E[p(Z)(1-p(Z))]=0.08,\qquad \Var(p(Z))=0.01.
+\]
+It follows that
+\[
+ \Var(\bar X_n)=1600\left(\frac{0.08}{n}+0.01\right).
+\]
+The standard deviation tends to $4$. In a very large pool the average loss is near $2$ in a good year and near $12$ in a bad year. Averaging over year types gives an expected loss of $4$, but no amount of within-year membership makes the two environments identical.
+\end{example}
+
+The common factor may be weather, medical-cost inflation, an economy-wide recession, or a technology vulnerability. Its definition matters. Two geographically separated properties may share little local weather risk but remain exposed to the same construction-cost inflation. Two apparently different cyber policies may depend on the same cloud infrastructure. Diversification must be assessed at the level of causal exposure.
+
+\section{Uncertain parameters}
+
+Dependence can also arise from limited knowledge. Suppose an unknown probability $Q$ is drawn once and remains common to the insured population. Conditional on $Q$, loss indicators are independent Bernoulli variables. An analyst has a probability distribution over $Q$. Before learning it,
+\begin{equation}
+ \Cov(D_i,D_j)=\Var(Q)\quad(i\neq j),\label{eq:parameter-covariance}
+\end{equation}
+because $\E[D_iD_j]=\E[Q^2]$ and $\E[D_i]=\E[Q]$. Consequently,
+\begin{equation}
+ \Var\!\left(\frac1n\sum_iD_i\right)
+ =\frac{\E[Q(1-Q)]}{n}+\Var(Q).\label{eq:parameter-uncertainty}
+\end{equation}
+The distribution represents uncertainty in the analyst's prediction. It does not claim that a physically fixed parameter changes every time a policy is issued. A large cross section can help estimate the common probability after losses are observed. Before then, charging a price as if its estimate were exact ignores a shared source of prediction error.
+
+This distinction separates process risk from parameter uncertainty. Process risk is variation in losses at a given probability. Parameter uncertainty is incomplete knowledge of that probability. Model uncertainty is broader: the chosen family of distributions, dependence structure, or causal relationship may be wrong. Structural change adds another problem, because an estimate based on yesterday's environment may not describe tomorrow's losses.
+
+More observations can reduce some kinds of uncertainty. They cannot guarantee that a historical relationship survives a change in climate, technology, law, or behavior. The appropriate response may include stress scenarios, exposure limits, robust pricing, shorter commitments, prevention, or public support. Which response is preferable depends on its costs and on who ultimately bears the uncertainty.
+
+\section{Concentration and unequal exposure sizes}
+
+The number of policies also conceals differences in their size. Suppose independent losses have a common variance $\sigma^2$ and the group bears a weighted average $\sum_i h_iX_i$, where $h_i\geq0$ and $\sum_i h_i=1$. Then
+\begin{equation}
+ \Var\!\left(\sum_i h_iX_i\right)=\sigma^2\sum_i h_i^2.
+ \label{eq:concentration-variance}
+\end{equation}
+Equal weights give $\sum_i h_i^2=1/n$. A large weight on one exposure makes the sum much larger. The associated variance-based effective size is $1/\sum_i h_i^2$.
+
+For example, one exposure with half the total weight and one hundred exposures sharing the other half give $\sum_i h_i^2=0.2525$. The effective independent size is less than four, despite the presence of 101 exposures. Real portfolios also have unequal loss variances and dependence, in which case the corresponding covariance terms must be included. The simple expression identifies the concentration mechanism rather than supplying a universal capital formula.
+
+Unbounded severities raise a further issue. An independent identically distributed loss with a finite mean can satisfy a law of large numbers even when its variance is infinite. In that case the variance formulas in this chapter are unavailable. If the mean itself is not finite, concentration around an ordinary expected loss is not a meaningful pricing argument. These are mathematical diagnostics of the loss model. An actual policy with a finite limit truncates its indemnity, but may leave a substantial uninsured tail with the policyholder or society.
+
+\section{A small failure probability is not a guarantee}
+
+Consider a pool promising to reimburse each binary loss in full. Advance premiums are $P=pL$ per member, and an external buffer $K$ is available at the payment date. At zero interest and without expenses, available funds are
+\[
+ A=npL+K.
+\]
+Total promised claims are $S=L\sum_iD_i$. Suppose the loss indicators are independent and $0<p<1$. Every member can then suffer a loss together with positive probability $p^n$. To rule out any shortfall requires
+\begin{equation}
+ A\geq nL,\qquad K\geq n(1-p)L.\label{eq:zero-default-capital}
+\end{equation}
+The maximum required buffer per member does not vanish as the pool grows. The law of large numbers makes the worst outcome extraordinarily unlikely; it does not remove that outcome from the support of a finite pool.
+
+If instead the design accepts a shortfall probability no greater than $\varepsilon$, the required buffer depends on a quantile. Define
+\[
+ q_{1-\varepsilon}(S)=\inf\{x:\Prob(S\leq x)\geq1-\varepsilon\}.
+\]
+For this simple setup, a sufficient and minimum nonnegative buffer is
+\begin{equation}
+ K_\varepsilon=\max\{0,q_{1-\varepsilon}(S)-npL\}.
+ \label{eq:quantile-capital}
+\end{equation}
+The convention matters for discrete claims: default means $S>A$, so a claim exactly equal to funds is paid in full.
+
+\begin{example}[A hypothetical one-percent criterion]
+For $p=0.1$ and $L=40$, exact binomial probabilities give the following buffers. The criterion is illustrative and is not a recommendation or a statement of any jurisdiction's regulatory standard.
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+Members & Expected total claim & $99\%$ claim quantile & Buffer per member\\
+\midrule
+$1$ & $4$ & $40$ & $36$\\
+$10$ & $40$ & $160$ & $12$\\
+$100$ & $400$ & $720$ & $3.2$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Diversification lowers the required buffer per member under this probability criterion. Requiring absolute certainty would instead require $36$ per member at every size.
+\end{example}
+
+A probability criterion is not a complete welfare criterion. Two arrangements can have the same default probability and different unpaid amounts. They can also fail in states of very different social importance. A shortfall during a common disaster may be especially damaging because household income, collateral, and public resources are simultaneously strained. Later chapters will value actual payouts in the states where they are needed.
+
+\section{Pooling across space and time}
+
+Spatial diversification works when regions have sufficiently different exposures. It may fail when a large-scale event, a common asset price, or a shared supply chain connects them. Moving risk to another region is useful only if the new bearer has a different capacity to absorb the relevant state. A remote counterparty that holds the same vulnerable assets need not add much resilience.
+
+Pooling across time requires more than replacing the index of a person by the index of a year. A collective cannot spend next year's realized surplus today unless someone finances the gap. It can accumulate reserves in good years, borrow against credible future contributions, or obtain capital from another bearer. Each mechanism has a budget and an enforcement problem. Members who can leave after receiving protection may not be willing to finance past deficits later.
+
+A persistent trend also differs from a temporary fluctuation. Reserves can smooth a bad year followed by normal years. They cannot indefinitely fund claims whose expected cost has permanently risen above contributions. Such a mismatch eventually requires higher contributions, lower benefits, improved prevention, new resources, or some combination of these changes. Intergenerational transfers can move the burden; they do not erase it.
+
+\section{The boundary of insurability}
+
+The preceding mechanisms suggest several distinct reasons protection may be difficult to arrange. Risks may be too dependent for the proposed pool. The available capital may be inadequate for the desired promise. Losses may be too hard to measure or verify. Buyers may know more about their risk than sellers. Coverage may weaken prevention. An adequate price may exceed willingness or ability to pay. These are different failures of a proposed arrangement, and each requires a different remedy.
+
+It is therefore more useful to ask which arrangement is feasible than to label a risk insurable or uninsurable in isolation. Limits, deductibles, contingent contributions, reinsurance, outside capital, prevention requirements, and public backstops can change the set of possible contracts. They also leave someone bearing the remaining uncertainty. Public finance, for example, can spread burdens across taxpayers and dates but is itself exposed to aggregate economic conditions.
+
+The common model remains intact. Consumption is initial resources less a loss plus a transfer. What we have learned is that the aggregate constraint and the joint loss distribution impose a boundary on those transfers. The next step is to compare risk sharing with other ways of changing that boundary: saving, reducing the probability of loss, and reducing the loss itself.
+
+\section*{Literature and further reading}
+
+The law of large numbers and concentration bounds are standard probability tools; Moitra's lecture notes provide a direct treatment of the inequalities used here \cite{moitra2024}. The handbook's treatment of dependence and risk measures is a route to more advanced portfolio analysis \cite{dionne2025b}. The OECD distinguishes availability, affordability, and take-up when examining financial protection against catastrophes \cite{oecd2026cat}. The examples and capital calculations in this chapter are hypothetical applications of the stated probability models, not estimates of actual industry requirements.
+
+\section*{Exercises}
+\begin{BookExercises}
+\item\label{ex:ch3-rho} Derive equation~\eqref{eq:equicorrelated-pool}. For $p=0.1$, $L=40$, $n=100$, and $\rho=0.1$, calculate the variance, standard deviation, and effective pool size. Explain why the interpretation of effective size is limited.
+\item\label{ex:ch3-common} Derive equation~\eqref{eq:conditional-pool-decomposition}. In the good-year/bad-year example, calculate the variance for $n=1$, $10$, and $100$. What remains in the limit?
+\item\label{ex:ch3-quantile} Reproduce the one-percent buffer table using exact binomial probabilities. For each pool size, calculate the actual probability of a shortfall at the reported buffer. Explain why it need not equal exactly one percent.
+\item\label{ex:ch3-chebyshev} For an independent pool with $p=0.1$ and $L=40$, use Chebyshev's inequality to give a sufficient size for the probability that average loss differs from $4$ by at least $2$ to be at most one percent. Explain why an exact binomial calculation can require far fewer members.
+\item\label{ex:ch3-concentration} Derive equation~\eqref{eq:concentration-variance}. Compare the effective size of one hundred equal exposures with that of the 101-exposure portfolio described in the text. Which information is missing if losses have different variances?
+\item\label{ex:ch3-feasible-rho} In the common-draw mixture used in the first example, let the common-draw probability be $\rho$. Prove that the marginal loss probability remains $p$ and the pairwise correlation is $\rho$. Why does this construction establish joint feasibility for $0\leq\rho\leq1$?
+\item\label{ex:ch3-guarantee} A finite independent pool is funded with fair expected-loss premiums and promises full reimbursement. Prove equation~\eqref{eq:zero-default-capital}. Would the conclusion change if the joint distribution explicitly ruled out more than half of members suffering a loss? State what feature of the distribution matters.
+\end{BookExercises}

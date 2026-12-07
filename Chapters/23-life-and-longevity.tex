@@ -1,0 +1,155 @@
+\chapter{Life, Longevity, and Retirement}
+\label{ch:life}
+
+Death can remove an income on which other people depend. Survival can require resources for longer than expected. Both are insurance problems, but their loss states point in opposite directions. A life insurer pays when an insured person dies; an annuity supplier continues paying while that person lives.
+
+The common model can handle both by specifying who consumes in each state and when payment occurs. That specification matters. Consumption utility after death cannot be assigned to the deceased as if death were an ordinary repair bill. A payment to beneficiaries instead protects other people or satisfies a bequest objective. An annuity protects the insured person's own consumption conditional on remaining alive.
+
+\section{Protecting a household after death}
+
+Consider a household whose terminal resources are $100$ if an earner survives and $60$ if the earner dies. Death probability is $0.1$. The household values remaining members' consumption with log utility in both states. A credible term policy pays $b$ after death and charges fair premium $P=0.1b$.
+
+Household consumptions are
+\[
+ c_A=100-0.1b,\qquad c_D=60+0.9b.
+\]
+For $0\leq b\leq40$, expected utility is $0.9\log c_A+0.1\log c_D$. Differentiation gives
+\begin{equation}
+ \frac{dU}{db}=0.09\left(\frac1{c_D}-\frac1{c_A}\right).
+ \label{eq:life-household-coverage}
+\end{equation}
+The strictly concave objective is maximized at $b=40$, giving premium $4$ and consumption $96$ in either state. The familiar binary insurance result reappears with a precise interpretation of the beneficiaries.
+
+The resource difference can include lost earnings, additional expenses, existing survivor benefits, and debt obligations. It is not automatically the present value of the deceased person's total future earnings. Surviving family members' needs, income, and preferences can change after death. State-dependent utility, uncertainty about survivor income, policy limits, and expenses alter the simple equalization result.
+
+A person without dependents can still value a death payment through gifts, charitable objectives, or estate obligations. These motives must be represented explicitly. Calling every death payment protection of the insured's own future consumption would mix distinct objectives.
+
+\section{The mortality credit}
+
+Now consider consumption by an individual who survives to the next date with probability $q\in(0,1)$. A safe investment earns gross return $R>0$. A large actuarial pool with credible performance can exchange a contribution $a$ for a survivor payment
+\begin{equation}
+ c_1=\frac{Ra}{q}.
+ \label{eq:one-period-annuity}
+\end{equation}
+The expected payment is $q c_1=Ra$. Those who die receive no payment under this pure survivor contract. Conditional on survival, the payment exceeds the bond payoff $Ra$. The difference is financed by the amounts not paid to those who die, rather than by a higher asset return.
+
+This calculation assumes actuarial pricing without expenses or a risk charge, appropriate pooling, and reliable backing. A finite pool with unexpectedly many survivors needs residual resources or variable payments. Formula~\eqref{eq:one-period-annuity} does not prove that a small pool can guarantee the stated payment solely from its expected number of deaths.
+
+\begin{example}[Annuity saving and current consumption]
+Let initial wealth be $100$, current consumption $c_0$, and annuity contribution $a$, with $c_0+a=100$. There is no bequest utility, no future income, and no need for liquidity before the survivor payment. Expected lifetime utility is
+\begin{equation}
+ \log c_0+\beta q\log\left(\frac{Ra}{q}\right),
+ \qquad \beta>0.
+ \label{eq:annuity-lifetime-choice}
+\end{equation}
+There is no continuation consumption utility in the death state; the model does not evaluate $\log0$ there. Strict concavity gives
+\begin{equation}
+ c_0^*=\frac{100}{1+\beta q},\qquad
+ a^*=\frac{100\beta q}{1+\beta q},\qquad
+ c_1^*=\beta R c_0^*.
+ \label{eq:optimal-annuity-saving}
+\end{equation}
+For $q=0.8$ and $R=\beta=1$, current and survivor consumption are both $55.555556$, while the contribution is $44.444444$.
+\end{example}
+
+Suppose a bond is also available. Replacing one dollar of bond saving by the actuarially fair annuity increases survivor resources from $R$ to $R/q$ and reduces only an unvalued estate after death. Thus all positive future saving is annuitized under these assumptions. It does not follow that all initial wealth is contributed: current consumption remains valuable. Nor does it follow once bequests, loads, liquidity needs, or payment risk are introduced.
+
+Yaari's classic work studies consumption and insurance with an uncertain lifetime \cite{yaari1965}. The two-date calculation isolates the mortality-credit mechanism rather than reproducing the full continuous-time analysis.
+
+\section{Survival probabilities and payment dates}
+
+Let $s_t$ be the probability of surviving from $t-1$ to $t$, conditional on being alive at $t-1$. Cumulative survival from inception is
+\begin{equation}
+ q_t=\prod_{j=1}^{t}s_j,\qquad q_0=1.
+ \label{eq:cumulative-survival}
+\end{equation}
+With a constant safe discount rate $r$, the actuarial present value of a fixed annuity paying $b_t$ at each date the customer is alive is
+\begin{equation}
+ P_{\mathrm{ann}}^{\mathrm{act}}
+ =\sum_{t=1}^{T}\frac{q_tb_t}{(1+r)^t}.
+ \label{eq:annuity-actuarial-pv}
+\end{equation}
+Using the conditional one-year probability $s_t$ in place of $q_t$ would pay for people who did not survive earlier years. A death benefit $d_t$ paid at date $t$ on death during that period instead has actuarial value
+\begin{equation}
+ P_{\mathrm{life}}^{\mathrm{act}}
+ =\sum_{t=1}^{T}\frac{(q_{t-1}-q_t)d_t}{(1+r)^t}.
+ \label{eq:life-actuarial-pv}
+\end{equation}
+Timing at the start, end, or moment of death changes discounting and should be stated.
+
+For conditional survivals $0.9$ and $0.8$, cumulative survivals are $0.9$ and $0.72$. Two survivor payments of $10$ have undiscounted expected value $16.2$. Two possible death-period benefits of $10$ have expected value $10(0.1+0.18)=2.8$. These are actuarial expected values, not universal market prices for systematic longevity or investment risk. Market valuation and financing costs require the additional ingredients from Chapters~\ref{ch:asset-liability} and~\ref{ch:capital-reserves}.
+
+\section[Selection and Longevity]{Longer survival changes the selected cost}
+
+For an annuity supplier, a customer with a higher survival probability is more expensive for the same payment schedule. Private information about health, family longevity, or retirement plans can therefore affect purchase. For a death benefit, the direction of the mortality exposure reverses.
+
+If a one-period survivor benefit is $b$ and customers who buy have mean survival probability $\overline q_S$, their actuarial expected cost is $\overline q_Sb/R$ at inception. The conditional mean must describe purchasers, rather than the general population. A price above a type's own expected payment does not alone establish that the type refuses: risk preferences, mortality credits, other assets, and bequest motives determine demand.
+
+Selection can also occur across contract features. A guarantee of payments to an estate, a deferred starting date, or an increasing payment profile appeals differently to different expected lifetimes. Finkelstein and Poterba's study of a U.K. annuity portfolio finds evidence on several contract dimensions and cautions against using payment size alone to diagnose selection \cite{finkelsteinpoterba2004}. This is setting-specific evidence, not proof that every market has the same selection pattern.
+
+Better longevity measurement can reduce cross-subsidies between observable groups while creating distributional concerns. At a common retirement age, groups with shorter expected lives can receive fewer years of payments from the same contribution. A retirement system may deliberately redistribute resources, but its contribution and benefit rules should make the intended transfers visible. Ex ante insurance and ex post transfers between known types remain distinct evaluations.
+
+\section{Systematic longevity and natural hedging}
+
+Annuity pooling removes part of the uncertainty over which particular people survive. It cannot remove a common revision in how long the entire cohort lives. Let $Q$ be an uncertain common survival parameter and let indicators be conditionally independent given $Q$. For $n$ identical one-period survivor claims of size $b$, the variance per squared member count is
+\begin{equation}
+ \Var\left(\frac{B_n}{n}\right)
+ =b^2\left\{\frac{\E[Q(1-Q)]}{n}+\Var(Q)\right\}.
+ \label{eq:systematic-longevity-variance}
+\end{equation}
+The second term persists as the pool grows. A common improvement in survival raises aggregate annuity obligations, potentially for many future dates. Parameter and trend uncertainty therefore belong in valuation, capital planning, and stress tests.
+
+Some mortality exposures offset. In an ideal one-period arrangement covering exactly the same $n$ people at the same payment date, suppose a benefit $b$ is payable either on death or on survival. Aggregate claims are
+\begin{equation}
+ b\sum_iD_i+b\sum_i(1-D_i)=nb.
+ \label{eq:perfect-mortality-hedge}
+\end{equation}
+This is a perfect hedge of those nominal claims, independent of death dependence. It does not eliminate the personal consequences of death or survival.
+
+Real books seldom match this identity. Life and annuity customers differ in age, health, geography, benefit sizes, and contract duration. Payments can occur at different dates, and behavior responds differently to changing conditions. A mortality hedge is then partial and can carry basis risk. Interest-rate, inflation, counterparty, and liquidity exposures remain even when one mortality sensitivity is reduced.
+
+\section[Retirement Payoffs and Guarantees]{What does a retirement product promise?}
+
+A fixed nominal annuity promises a specified currency payment while alive. It leaves purchasing-power risk. An indexed annuity changes the payment with a stated price index and transfers that inflation exposure to its backing arrangement. A variable product ties benefits to assets or pool experience and leaves some investment or mortality variation with participants.
+
+A payment guarantee for a minimum number of years can preserve benefits for an estate after early death. It also reduces the amount that can be redistributed as mortality credits to long survivors for the same contribution. A cash surrender option creates a different service and a liquidity obligation for the supplier. A deferred annuity transfers later-life longevity risk while leaving the customer to finance earlier retirement.
+
+A minimum investment floor is the funded contingent claim analyzed in Chapter~\ref{ch:guarantees-default}. Its value cannot be inferred solely from the name of the product. The asset strategy, fees, death and survivor benefits, withdrawal rights, renewal or reset terms, and actual supplier security determine the payoff. Bundling saving and insurance can be useful, but it can also obscure which component creates value and which risks remain.
+
+Households likewise hold a portfolio of promises: earnings, housing, family support, public pensions, occupational benefits, and private insurance. A large existing lifelong income can reduce demand for another fixed annuity; uncertain medical or care expenses can increase the value of liquid assets. Explaining demand requires that full portfolio, rather than treating every departure from the pure no-bequest benchmark as a mistake.
+
+\section[Profit Participation and Guarantees]{Who participates in investment gains?}
+
+Consider a maturity account with value \(F\), a nominal floor \(G\), and an agreed fraction \(\alpha\in[0,1]\) of the gain above the floor paid to the customer. One transparent contractual benchmark is
+\[
+ B=G+\alpha(F-G)^+ .
+\]
+This defines the payment rule for the example. Participating policies can also use discretionary distributions, investment-income rules, or booked bonuses that become guaranteed after vesting. EIOPA's product taxonomy separates benefits linked to underlying investments from contracts with participation in discretionary distributions \cite{eiopa2025costs}.
+
+\begin{example}[A floor and shared upside]
+\label{ex:life-participation}
+Set \(G=100\) and \(\alpha=1/2\). Values \(F=80\) and \(F=120\) imply promised payments of 100 and 110. With only assets \(F\) and no additional backing, the low state has an unpaid 20, and the high state leaves an equity residual of 10. The residual in the high state cannot pay for the shortfall in the low state after the outcome is known. A unit-linked maturity benefit of \(F\) would give 80 and 120, while a fully backed floor with all upside gives 100 and 120. Figure~\ref{fig:participating-payoffs} compares the promises.
+\end{example}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{Figures/participating-payoffs.pdf}
+\caption[Floors and participation in investment gains]{A fixed benefit, an investment-linked payment, and a floor with 50 percent participation. The slope shows who receives an additional unit of investment value. Actual payments on promises still depend on backing.}
+\label{fig:participating-payoffs}
+\end{figure}
+
+Across several dates, an insurer can retain part of good experience in a buffer and distribute it later. The beneficiaries of that buffer depend on the rules for bonuses, surrender, and entry by new policyholders. A higher guaranteed amount can tighten the insurer's cash and capital constraints even if a lower discretionary bonus offsets it in average projected benefits. This ties the liability's options and state dependence to the assets and to commitment across cohorts.
+
+Life and longevity make the time dimension unavoidable. Credible protection depends on the state of the household, the dates at which resources are needed, and the survival and asset risks on the supplier's balance sheet. The next chapter changes the recipient again, introducing a third party harmed by an insured activity.
+
+\section{Exercises}
+\begin{BookExercises}
+\item\label{ex:life-household} Derive the household term-life optimum. Explain whose utility is represented and how a state-dependent bequest objective could differ.
+\item\label{ex:life-credit} Derive the one-period mortality credit. Why is it not an increase in the safe asset's return?
+\item\label{ex:life-annuitize} Solve the two-date log-utility problem and prove the bond-dominance argument under the stated assumptions. What is fully annuitized?
+\item\label{ex:life-survival} Derive the annuity and death-benefit actuarial values from conditional survival probabilities. Reproduce the two-period numerical example.
+\item\label{ex:life-selection} Explain why high survival is high risk to an annuity supplier. Why can selection occur across features without a clear relation between size and mortality?
+\item\label{ex:life-systematic} Derive the common-survival variance and the matched mortality hedge. Which mismatches weaken a real hedge?
+\item\label{ex:life-products} Compare fixed nominal, indexed, variable, guaranteed-period, and deferred benefits in terms of actual payoffs and remaining risks.
+\item\label{ex:life-participation-exercise} Verify the promises and actual payments in Example~\ref{ex:life-participation}. Compute the benefit slopes below and above the floor and explain how \(\alpha\) reallocates upside.
+\end{BookExercises}

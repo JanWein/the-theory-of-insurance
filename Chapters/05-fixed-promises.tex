@@ -1,0 +1,166 @@
+\chapter[From Sharing to a Fixed Promise]{From Collective Sharing to a Fixed Promise}
+\label{ch:fixed-promises}
+
+A collective that divides its actual losses can always balance its transfers by changing each member's contribution. A policyholder who pays a fixed premium usually expects something different. The contribution is settled in advance, and the promised indemnity does not normally fall merely because other policyholders also have claims. Someone has taken over the variation that the collective previously passed through to its members.
+
+That change is the defining economic step from a pure sharing rule to a funded promise. It introduces a residual risk bearer and a need for resources at the payment date. This chapter makes the step explicit before treating the insurance contract as a pair of numbers to be optimized. A price based on an expected loss is meaningful only together with an account of who bears the unexpected loss.
+
+\section{The recurring insurance contract}
+
+Keep the binary loss $X_i=LD_i$ and introduce the contract $C=(P,b)$. The policyholder pays $P$ before uncertainty is resolved and is promised indemnity $b$ if $D_i=1$. Initially, $0\leq b\leq L$ and the premium is nonnegative. If the promise is fulfilled, the net transfer and final consumption are
+\begin{equation}
+ T_i=-P+bD_i,\qquad
+ c_i=w-P-LD_i+bD_i.\label{eq:fixed-binary-contract}
+\end{equation}
+Thus $c_0=w-P$ and $c_1=w-P-L+b$. These are the same resources, loss, and transfer as before, with a restricted contractual form. A contract need not promise full reimbursement: $L-b$ is the retained loss.
+
+The contract also needs a timing convention. In the present one-period model, all resources are measured at the payment date, the safe gross return is one, and any premium paid earlier is simply carried forward. The policyholder gives up the premium whether or not a loss occurs. No borrowing, surrender, tax, investment, or reporting decision is hidden in the notation. We will add those decisions when studying them.
+
+For a general monetary loss $x$, a contract specifies a schedule $I(x)$ rather than one binary amount. Consumption becomes $w-P-x+I(x)$ when the schedule is honored. That generalization lets us distinguish deductibles, coinsurance, and limits. It does not by itself explain how claims are verified or funded.
+
+\section{Where the remaining uncertainty goes}
+
+Under equal sharing, a member's consumption is $w-S/n$, where $S$ is total loss. Under a fixed fully honored contract, that member's transfer depends on her own loss and the specified premium. The difference must appear somewhere else in the allocation.
+
+One possibility is a wealthy individual who agrees to pay claims. Another is a company funded by equity investors. A mutual can promise relatively stable contributions and benefits while retaining a buffer owned by its members. A state can commit tax resources. Each arrangement must specify the resources backing the promise and the rights of the people supplying them. A label such as insurer or guarantor does not create resources.
+
+There is a useful ideal benchmark. A risk-neutral external bearer with sufficient committed resources can absorb the pool's residual variation without demanding compensation for risk as such. If there are no expenses, the expected indemnity per binary contract is $pb$, and expected break-even pricing is $P=pb$. This benchmark supports the full-insurance calculation in Chapter~\ref{ch:risk-value}. It assumes that the residual bearer can and will deliver the payment. It is not a consequence of pooling alone.
+
+If the bearer is risk averse, financially constrained, or exposed to the same adverse aggregate state, the cost of backing the promise can be higher. We postpone the valuation of those costs. First we need an accounting identity that holds whether the price is cheap or expensive.
+
+\section{A finite balance sheet}
+
+Suppose an insurer sells $n$ identical contracts and receives equity contribution $K\geq0$. With no expenses and a safe gross investment return of one, the assets available for claims are
+\begin{equation}
+ A=K+nP.\label{eq:fixed-insurer-assets}
+\end{equation}
+Promised aggregate indemnities are
+\begin{equation}
+ B=\sum_{i=1}^n bD_i.\label{eq:fixed-insurer-claims}
+\end{equation}
+Equity absorbs losses before equal-ranking policyholders lose part of their promised payments. For a simple proportional shortfall rule, define
+\begin{equation}
+ \alpha=\begin{cases}\min\{1,A/B\},&B>0,\\1,&B=0,\end{cases}
+ \qquad Y_i=\alpha bD_i.\label{eq:proportional-recovery}
+\end{equation}
+The actual indemnity is $Y_i$, and actual policyholder consumption is
+\begin{equation}
+ \boxed{c_i=w-P-LD_i+Y_i.}\label{eq:actual-fixed-consumption}
+\end{equation}
+We have changed the funding assumption, not the underlying resource identity. The promised amount and the actual transfer must remain separate.
+
+The equity investors receive the residual
+\begin{equation}
+ V_E=(A-B)^+,\qquad x^+=\max\{x,0\}.
+\end{equation}
+Limited liability means that the investors cannot be required to contribute additional resources after their committed assets have been exhausted. Under the assumed ranking and without bankruptcy costs,
+\begin{equation}
+ \sum_iY_i+V_E=A\quad\text{in every state}.\label{eq:insurer-resource-identity}
+\end{equation}
+If claims are below assets, policyholders receive their contractual amounts and investors receive the surplus. If claims exceed assets, investors receive zero and policyholders divide the available amount. Actual institutions may have several creditor classes, separate asset pools, collection delays, and resolution costs. Those features change the allocation rule but cannot remove the resource constraint.
+
+\section{A promised fair premium can conceal a shortfall}
+
+\begin{example}[Ten contracts without outside backing]
+\label{ex:unbacked-ten-contracts}
+Let $n=10$, $p=0.1$, $L=b=40$, and independent loss indicators. Suppose each policyholder pays the expected promised indemnity, $P=4$, and no equity is contributed. Assets are $40$. One claim is paid in full; two simultaneous claims each receive $20$; three each receive $40/3$, and so on.
+
+With $N=\sum_iD_i$, default occurs when $N\geq2$, with probability approximately $0.263901$. Total actual payout is $40$ whenever at least one member has a loss and zero otherwise. Hence
+\[
+ \E\!\left[\sum_iY_i\right]=40(1-0.9^{10})\simeq26.05286.
+\]
+The expected amount paid per contract is approximately $2.60529$, not $4$. Expected equity residual is approximately $13.94714$, even though the initial contribution of equity was zero. This is not a competitive zero-profit policy: quoting expected promised claims as the premium has ignored the value of the shortfall borne by policyholders.
+\end{example}
+
+The example is intentionally weakly funded. Its purpose is to show why the phrase actuarially fair must identify which payment is being valued. A nominal indemnity and an expected actual indemnity are different objects when performance is uncertain. Reducing the price of an unreliable promise does not automatically make it equivalent to a reliable one: the states in which payment is missing matter.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{Figures/promise-performance.pdf}
+\caption[Assets, paid claims, and unpaid promises]{The balance sheet in Example~\ref{ex:unbacked-ten-contracts} has assets of 40 in every state. With two claims, promised payments total 80. The available 40 is divided between the two claimants and equity receives zero.}
+\label{fig:promise-performance}
+\end{figure}
+
+Figure~\ref{fig:promise-performance} shows how the same assets are allocated as the number of claims rises. By symmetry, the example's expected recovery fraction conditional on a particular member having a loss is
+\[
+ \E[\alpha\mid D_i=1]
+ =\frac{\E[\sum_iY_i]}{npb}\simeq0.651322.
+\]
+This calculation weights states in which the member actually needs payment. It is not one minus the unconditional default probability. The member's own loss is part of aggregate claims, so her exposure to default is not an unrelated background event.
+
+\section{Expected pricing and statewise funding}
+
+In the simplest risk-neutral capital benchmark, an investor contributing $K$ requires expected terminal resources at least $K$, since the safe return is one. If competition passes all surplus to policyholders and the participation constraint binds,
+\begin{equation}
+ \E[V_E]=K.
+\end{equation}
+Taking expectations in equation~\eqref{eq:insurer-resource-identity} gives
+\begin{equation}
+ \boxed{nP=\E\!\left[\sum_iY_i\right].}\label{eq:actual-claims-break-even}
+\end{equation}
+This is an expected-value participation condition, not a sufficient statewise funding condition. In particular, if $K=0$ and all payments can be zero, the equation can describe a worthless zero-premium arrangement. The household's expected utility and the promised service still have to be considered.
+
+If all promises are fully honored, $Y_i=bD_i$ and the equation reduces to $P=pb$. For the independent binary pool, full honoring in every possible state requires $K+nP\geq nb$. With fair premiums, the minimum such buffer is $K=n(1-p)b$, as Chapter~\ref{ch:pooling-limits} established. Costless risk-neutral capital can make this large commitment compatible with fair premiums, because the investors' expected residual exactly returns their contribution. In a real institution, committing that capital can have costs that this benchmark intentionally excludes.
+
+Three restrictions therefore have distinct meanings. Statewise feasibility determines what resources can be paid. Investor participation determines whether the residual bearer is willing to supply those resources. Policyholder participation determines whether the protection is worth its price. A model that checks only one of the three has not yet established a viable insurance exchange.
+
+\section{Expenses and the cost of supplying security}
+
+Suppose real operating expenses $G_0$ are paid at inception after premiums and capital are collected. With the safe return still one, available assets become $A=K+nP-G_0$, assumed nonnegative. If the expected investor residual equals the original contribution $K$, the identity yields
+\begin{equation}
+ nP=\E\!\left[\sum_iY_i\right]+G_0.\label{eq:claims-and-expenses}
+\end{equation}
+Expenses use resources. They include verifying coverage, administering records, and arranging payments, not only selling the contract. Some are approximately proportional to claims; others are fixed per policy, per reported claim, or per portfolio. Their shape matters for optimal contract design.
+
+If a specified financing friction requires additional expected compensation $\kappa K$ for internally committed capital, investor participation becomes $\E[V_E]=(1+\kappa)K$ at a binding constraint. Then
+\begin{equation}
+ nP=\E\!\left[\sum_iY_i\right]+G_0+\kappa K.
+ \label{eq:basic-capital-loading}
+\end{equation}
+Here $\kappa$ is an assumed wedge caused by a financing or institutional friction. It is not a risk premium that risk-neutral investors demand merely because a residual is variable. A later model with priced aggregate risk will value state-contingent investor payoffs differently. Maintaining that distinction prevents an accounting identity from becoming an unsupported theory of capital costs.
+
+\section[Frequency, Severity, and Loss Cost]{From claim frequency to the loss cost}
+
+In the binary benchmark, expected promised claims per exposure are \(pb\). A motor book, for example, contains many exposure periods and claims of several sizes. Let the random count of insured events be \(N\) and let \(J_j\) be the promised payment on event \(j\) after the deductible and limit. Aggregate promised claims are \(B=\sum_{j=1}^N J_j\). With independent identically distributed payments that are independent of \(N\), write \(\mu_J=\E[J_j]\) and \(\sigma_J^2=\Var(J_j)\). Conditioning on \(N\) gives
+\begin{align}
+ \E[B]&=\E[N]\mu_J,\\
+ \Var(B)&=\E[N]\sigma_J^2+\Var(N)\mu_J^2.
+ \label{eq:frequency-severity}
+\end{align}
+The first variance component reflects uncertainty about payment size given the count. The second reflects uncertainty about the count itself. For \(m\) comparable exposure periods, \(\E[B]/m\) is the expected loss cost per exposure. Expenses, financing and pricing margins enter separately. Werner and Modlin \cite{wernermodlin2016} give practical definitions and estimation choices for these quantities.
+
+\begin{example}[A limit changes loss cost and volatility]
+\label{ex:compound-loss}
+Take eight independent exposures, each with a one-quarter probability of an event. Conditional on an event, loss is 50 or 150 with equal probability, independently across events. Then \(\E[N]=2\) and \(\Var(N)=1.5\). Full indemnity gives \(\mu_J=100\) and \(\sigma_J^2=2{,}500\), so aggregate claims have mean \(200\) and variance \(20{,}000\). A per-event limit of 100 gives \(\mu_J=75\) and \(\sigma_J^2=625\). Mean claims fall to \(150\) and variance to \(9{,}687.5\). The expected event count stays at two. The limit leaves 50 with the policyholder in the larger-loss event.
+\end{example}
+
+Reported claim frequency can change if the deductible increases, even when the frequency of physical events stays fixed. The analyst must use the same event definition in both factors or account for zero payments explicitly. A common storm can increase both counts and severities. Conditioning on weather or another common state can help model this dependence, and the variance of the conditional mean must then be included as in Chapter~\ref{ch:pooling-limits}. A mean loss cost by itself gives no financing plan for the tail.
+
+\section{What the balance sheet does not yet explain}
+
+Our assets have a safe return, all claims are settled at one date, and claimholders have one ranking. A guarantee of performance can be evaluated within those restrictions. The model does not yet contain a guarantee of investment return, a long-lived policy reserve, or a right to surrender early. Each of these changes the timing or state dependence of $A$ and $B$.
+
+For example, calling a valued liability a reserve does not mean that an equally large pile of cash is available on demand. A reserve is an assessment of an obligation; assets are the resources backing obligations; equity is the residual stake and buffer. Their valuation, liquidity, and legal accessibility require separate attention. We will use the two-sided balance sheet repeatedly rather than identify any of these quantities with another by terminology.
+
+Nor does nominal full reimbursement ensure complete economic restoration. A payment may arrive late, cover only a defined category of loss, or lose purchasing power. A promise can be fully honored as written and still leave a significant exposure. Contract design first specifies what is promised; funding determines whether that specified promise is fulfilled.
+
+\section{The contract-design benchmark}
+
+For the next chapter, we temporarily set aside performance risk and return to a credible risk-neutral supplier. We do so explicitly: the supplier can finance its promised payouts, claims are verifiable, loss behavior is fixed, and the price rule is specified. Under those conditions, the remaining question is how a given cost of coverage should be distributed across the policyholder's possible losses.
+
+Once that question is solved, the restrictions can be relaxed in a controlled order. Costly verification changes which claims are worth paying. Hidden behavior changes which consumption allocations can sustain prevention. Limited information changes who buys which contract. Finite capital and risky assets change actual performance. The same contract will be evaluated against all of these conditions rather than being assumed effective simply because it has been written down.
+
+\section*{Literature and further reading}
+
+The insurance-demand benchmark connects to the classical purchasing literature \cite{mossin1968}. Jaffee and Walden explicitly incorporate limited liability and costly internal capital into insurance-contract design \cite{jaffeewalden2013}. The balance-sheet specialization and ten-contract example here are constructed to clarify resource accounting; they are not a claim that the cited paper uses the same discrete pool. Its broader contract and capital problem returns in the chapters on financing security and guarantees.
+
+\section*{Exercises}
+\begin{BookExercises}
+\item\label{ex:ch5-accounting} Prove equation~\eqref{eq:insurer-resource-identity} separately for $B\leq A$ and $B>A$. How would a real resolution cost paid from available assets change the total amount available to claimholders and equity?
+\item\label{ex:ch5-unbacked} Reproduce every number in Example~\ref{ex:unbacked-ten-contracts}. Calculate also the probability of default conditional on your own loss. Why is that probability larger than the unconditional probability?
+\item\label{ex:ch5-safe-capital} For the same ten contracts, find the minimum equity that guarantees full payment when the premium is $4$. Calculate the expected equity residual and verify investor participation under costless risk-neutral capital.
+\item\label{ex:ch5-expenses} Derive equation~\eqref{eq:basic-capital-loading} from the statewise resource identity. Explain why the premium uses expected actual payments. Identify what would change if expenses were paid at the claim date and depended on the number of claims.
+\item\label{ex:ch5-conditional} For any symmetric pool of binary contracts with proportional recovery, prove the identity $\E[\sum_iY_i]=npb\E[\alpha\mid D_i=1]$. State which symmetry assumptions are needed.
+\item\label{ex:ch5-reliability} Compare a promise of $40$ that always pays with a promise of $40$ that pays only in some loss states. Describe two reasons why multiplying the second promise by a single unconditional survival probability can misstate its value to a policyholder.
+\item\label{ex:compound-loss-cost} Derive equation~\eqref{eq:frequency-severity} by conditioning on the count. In Example~\ref{ex:compound-loss}, calculate the two loss costs per exposure and verify the capped variance by treating each exposure as a single random payment.
+\end{BookExercises}

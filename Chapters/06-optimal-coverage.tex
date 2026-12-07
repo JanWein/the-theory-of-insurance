@@ -1,0 +1,169 @@
+\chapter{How Much Protection?}
+\label{ch:optimal-coverage}
+
+A household may reasonably leave a small repair uninsured while paying to protect itself against a large loss. The distinction cannot be explained by risk aversion alone. If every unit of loss could be transferred at its expected cost, and payment were certain, a risk-averse household would want full protection against the monetary loss. To explain partial coverage, we must identify a cost or a constraint and then ask which exposure should remain.
+
+This chapter introduces a specified price of credible coverage. Information is complete, losses are verifiable, and behavior is fixed. The supplier can finance all contractual payments. These assumptions allow us to isolate contract design from default and incentives. We begin with the binary contract and then add several possible loss sizes, which makes the shape of the indemnity meaningful.
+
+\section{The costless benchmark}
+
+For loss $L$ with probability $p$, the contract $(P,b)$ gives $c_0=w-P$ and $c_1=w-P-L+b$. A credible risk-neutral supplier without expenses offers $P=pb$. The policyholder chooses
+\begin{equation}
+ \max_{0\leq b\leq L}
+ (1-p)u(w-pb)+pu(w-pb-L+b).\label{eq:binary-fair-coverage}
+\end{equation}
+Expected consumption is $w-pL$ at every coverage level. Changing $b$ changes its dispersion. At $b=L$, both consumptions are equal to this mean.
+
+\begin{proposition}[Full credible coverage at a fair price]
+\label{prop:fair-full-coverage}
+For strictly increasing, strictly concave utility and $0<p<1$, the unique optimum in equation~\eqref{eq:binary-fair-coverage} is $b=L$, provided all indicated consumptions are admissible.
+\end{proposition}
+
+\begin{proof}
+Every feasible contract has the same expected consumption. Full coverage makes consumption constant. Strict Jensen inequality makes it preferable to every $b<L$, which leaves two different outcomes with positive probabilities.
+\end{proof}
+
+The proposition does not rely on a very large pool by itself. Credibility of the supplier is an assumption, whose funding was specified in the preceding chapter. Nor does it apply unchanged to nonmonetary consequences or state-dependent utility. It is the clean reference against which the cost of partial insurance can be measured.
+
+\section{A price above expected indemnity}
+
+Let the premium be $P=qb$, where $q$ is a constant unit price. For now $p\leq q<1$. The expected-utility derivative is
+\begin{equation}
+ \frac{dU}{db}
+ =-q(1-p)u'(c_0)+p(1-q)u'(c_1).
+ \label{eq:loaded-coverage-derivative}
+\end{equation}
+An interior optimum satisfies
+\begin{equation}
+ \boxed{\frac{u'(c_1)}{u'(c_0)}
+ =\frac{q(1-p)}{p(1-q)}.}\label{eq:coverage-marginal-values}
+\end{equation}
+The marginal unit costs $q$ in the no-loss state and improves consumption by $1-q$ in the loss state. The condition values those changes using their probabilities and marginal utilities. When $q>p$, the right side exceeds one, so an interior optimum has $c_1<c_0$ and $b<L$.
+
+Strict concavity gives a strictly concave objective in $b$, since at least one state consumption changes with coverage. If the derivative at zero is nonpositive, no coverage is optimal. If it is positive and $q>p$, the derivative at full coverage is $(p-q)u'(w-qL)<0$, so a unique interior optimum exists. At $q\geq1$, a positive purchase reduces no-loss consumption and cannot improve loss-state consumption; zero coverage is optimal under the stated contract restriction.
+
+A proportional expense loading $\lambda\geq0$ gives $P=(1+\lambda)pb$, so $q=(1+\lambda)p$. This identifies one possible source of a unit price. A capital cost, a market-power markup, or a subsidy would require a different explanation. The price rule is an input to this chapter, not an unrestricted claim about how market premiums are determined.
+
+\begin{example}[A closed-form demand for binary coverage]
+For exponential utility $u(c)=-e^{-ac}$, $a>0$, equation~\eqref{eq:coverage-marginal-values} uses $c_0-c_1=L-b$ and yields
+\begin{equation}
+ b^*=\left[L-\frac1a\log\frac{q(1-p)}{p(1-q)}\right]_0^L,
+ \qquad [x]_0^L=\min\{L,\max\{0,x\}\}.
+ \label{eq:cara-binary-coverage}
+\end{equation}
+The formula applies for $0<q<1$, with corner solutions handled by the brackets. Under the assumed constant absolute risk aversion, wealth does not affect the preferred coverage when all choices remain feasible. That property is a feature of the utility specification, not a general insurance-demand law.
+\end{example}
+
+\section{Why two states cannot identify contract shape}
+
+A single positive loss size makes several different policies observationally identical within the model. A deductible $d$ pays $L-d$ when the loss occurs. A proportional policy with coverage fraction $\gamma=(L-d)/L$ pays the same amount. A policy limit $L-d$ also pays the same amount. If the only possible losses are zero and $L$, the model cannot tell these forms apart.
+
+Let the monetary loss now be a random variable $X$ on $[0,\bar x]$, with $w$ large enough for the relevant consumption domain. A contract is $(P,I)$ with indemnity schedule
+\begin{equation}
+ 0\leq I(x)\leq x,\qquad
+ c(x)=w-P-x+I(x).\label{eq:general-indemnity}
+\end{equation}
+The upper bound excludes overindemnification in this loss-based benchmark. Parametric contracts will later be allowed to pay according to a signal rather than the measured loss, so their feasible set will be different.
+
+A straight deductible pays $I(x)=(x-d)^+$. Proportional coinsurance pays $I(x)=\gamma x$, with $0\leq\gamma\leq1$. A deductible with an indemnity limit $M$ pays $\min\{(x-d)^+,M\}$. A franchise deductible pays zero below a threshold but can reimburse a larger amount once the threshold is crossed. These distinctions concern the whole schedule, not merely its payment at one selected loss.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{Figures/contract-shapes.pdf}
+\caption[Deductibles, proportional cover, and limits]{Illustrative indemnity schedules: a deductible of $10$, proportional coverage of $70\%$, and a deductible of $10$ with an indemnity limit of $30$. The schedules answer different design choices; the figure does not assert that all three are optimal under the same assumptions.}
+\label{fig:contract-shapes}
+\end{figure}
+
+\section{A deductible from a constrained budget}
+
+Assume the price of indemnities is
+\begin{equation}
+ P=(1+\lambda)\E[I(X)],\qquad\lambda\geq0.
+ \label{eq:linear-indemnity-loading}
+\end{equation}
+All indemnities are paid. There are no claim-specific fixed costs, incentives to change or report losses, noninsurable background risks, or priced aggregate states. To see the contract's shape, first fix a feasible premium $P$. The indemnity budget is then $\E[I(X)]=P/(1+\lambda)$.
+
+\begin{proposition}[Straight-deductible structure]
+\label{prop:straight-deductible}
+With differentiable, increasing, strictly concave utility, credible indemnities, the bounds in equation~\eqref{eq:general-indemnity}, and the linear price rule, an optimal schedule at a fixed feasible premium can be chosen as
+\begin{equation}
+ I_d(x)=(x-d)^+\label{eq:deductible-schedule}
+\end{equation}
+for a deductible $d$ that meets the indemnity budget. The optimal overall contract chooses its premium from this family, including no coverage as a possible corner.
+\end{proposition}
+
+\begin{proof}
+Let $\eta>0$ be a multiplier on the indemnity budget. At each loss $x$, maximize
+\[
+ u(w-P-x+I)-\eta(1+\lambda)I
+\]
+over $0\leq I\leq x$. At an interior payment, marginal utility equals $\eta(1+\lambda)$, so final consumption is the same at every loss where the payment is interior. Write that level as $w-P-d$. If $x\leq d$, even zero indemnity gives at least that consumption, and the optimum is $I=0$. If $x>d$, the payment $x-d$ attains the level and satisfies the bounds. Concavity makes this pointwise maximizer globally optimal for the fixed budget. A deductible meeting the budget exists by continuity of $\E[(X-d)^+]$ as $d$ ranges from $\bar x$ to zero. At a degenerate end budget use the corresponding endpoint. Maximizing over feasible premiums then preserves the family.
+\end{proof}
+
+The mechanism is a comparison of marginal benefits. Spending scarce indemnity resources on a small loss improves an outcome in which consumption is already relatively high. Moving that payment toward a larger loss improves an outcome with higher marginal utility. The adjustment continues until consumption above the deductible is equalized or a constraint binds.
+
+The proof uses the same marginal-utility logic as efficient sharing in Chapter~\ref{ch:risk-sharing}. It applies here across a person's loss states, with a stated cost of moving resources between them. A positive expense loading can make it worthwhile to leave small losses with the policyholder; risk aversion determines how valuable protection of the remaining exposure is.
+
+\section{A three-loss example}
+
+\begin{example}[Allocating an insurance budget]
+\label{ex:three-loss-deductible}
+Let wealth be $100$, exponential risk-aversion coefficient $a=0.03$, and possible losses $0$, $20$, and $60$ with probabilities $0.8$, $0.15$, and $0.05$. Expected loss is $6$. Let $\lambda=0.25$ in the linear price rule.
+
+For $0\leq d\leq20$, expected indemnity is $6-0.2d$ and the premium is $7.5-0.25d$. Retained loss is zero when there is no loss and $d$ at either positive loss. The exponential-utility objective is equivalent to minimizing
+\[
+ e^{0.03P(d)}[0.8+0.2e^{0.03d}].
+\]
+Its interior condition gives $e^{0.03d}=4/3$, so $d\simeq9.58940$. The corresponding premium is approximately $5.10265$, and expected indemnity is approximately $4.08212$. Both positive-loss states leave the same consumption, approximately $85.30795$, while no-loss consumption is approximately $94.89735$. Checking the remaining interval $20\leq d\leq60$ and the endpoints confirms the global choice for these hypothetical parameters.
+\end{example}
+
+The example shows the tradeoff in resource units. The household pays more than expected indemnity, yet protects itself against a loss of $60$ that would otherwise leave consumption at $40$. It does not purchase a separate layer of coverage for every small loss. A proportional policy with the same expected indemnity has the same premium under the price rule, but distributes that indemnity budget differently. The deductible proposition establishes why it cannot improve on the chosen schedule at that fixed premium.
+
+\section{Other costs give other schedules}
+
+The straight deductible is not a universal optimal insurance form. Suppose settling indemnity $I$ costs $g(I)$ and the price rule is $P=\E[I+g(I)]$. At an interior payment the fixed-premium condition becomes
+\begin{equation}
+ u'(c(x))=\eta[1+g'(I(x))].\label{eq:convex-settlement-foc}
+\end{equation}
+If $g''>0$, larger payments have higher marginal resource costs. Equalizing consumption would no longer equalize benefit per unit of cost.
+
+At a differentiable interior portion of a schedule, let $a(c)=-u''(c)/u'(c)>0$. Differentiating the logarithm of equation~\eqref{eq:convex-settlement-foc} yields
+\begin{equation}
+ I'(x)=\frac{a(c(x))}{a(c(x))+g''(I(x))/(1+g'(I(x)))}.
+ \label{eq:coinsurance-convex-costs}
+\end{equation}
+For nonnegative cost curvature and positive marginal cost, this slope lies between zero and one. Coinsurance can therefore arise even without private information or moral hazard. The statement concerns an interior portion; deductible regions and bounds require their own conditions.
+
+A fixed charge for each positive claim is a different cost again. It changes whether a claim should be paid at all and can create a jump in an unconstrained optimal payment schedule. We examine that case with verification in the next chapter. A fixed entry fee per policy can instead eliminate a purchase entirely even when some marginal coverage would be useful at a constant unit price.
+
+Risk aversion of the supplier, aggregate risk prices, background exposure, and capital constraints also alter the marginal comparison. They can justify sharing large losses rather than reimbursing them fully. An upper limit needs such an additional restriction or tradeoff: it is not the implication of the simple constant-cost, risk-neutral-supplier model, which prioritizes protection against large losses.
+
+\section{When full consumption equalization is not the objective}
+
+If utility differs between the loss and no-loss states, expected utility is $(1-p)u_0(c_0)+pu_1(c_1)$. An interior binary choice at $P=qb$ satisfies
+\begin{equation}
+ p(1-q)u_1'(c_1)=q(1-p)u_0'(c_0).\label{eq:state-dependent-coverage}
+\end{equation}
+Even at $q=p$, the condition equalizes marginal utilities, not necessarily consumption. A health state can change the usefulness of resources as well as impose expenses. An insurance product may also pay dependents rather than the person whose death triggers the claim. Those applications require the appropriate state or household objective.
+
+The same caution applies to policy comparisons. A lower deductible is not always more valuable than a higher limit. Their effects depend on the distribution of losses, the price difference, remaining exposures, and payment reliability. Under a stable stated model these comparisons can be computed. Without those ingredients, ordering products by a single feature can mislead.
+
+\section{What an observed contract reveals}
+
+An observed deductible is compatible with several mechanisms. It may conserve a budget of costly indemnities, reduce claim-processing costs, sustain prevention, separate privately informed types, or reflect a regulatory or administrative restriction. Observing the deductible alone does not identify which explanation is active.
+
+Our sequence makes the explanations testable in principle. In this chapter, loss behavior is fixed and claims cost a constant amount per indemnity unit. In the next, verification and the set of contractible events change. Later, incentives and information change. A persuasive explanation connects variation in the relevant friction to variation in contract design, rather than naming a familiar contract and declaring its purpose obvious.
+
+\section*{Literature and further reading}
+
+Mossin is a foundational reference for insurance purchasing \cite{mossin1968}. Raviv's work develops optimal insurance design with explicit attention to insurer preferences and costs \cite{raviv1979}. The straight-deductible proof above is a direct derivation for the restricted price rule and feasible set used here. The cost-curvature calculation illustrates why extending those assumptions can change the schedule. The more demanding questions about incentives and indemnity shape are developed in the moral-hazard literature \cite{parrawinter2023}.
+
+\section*{Exercises}
+\begin{BookExercises}
+\item\label{ex:ch6-binary} Derive equation~\eqref{eq:loaded-coverage-derivative} and the zero-coverage condition. Prove that $q\geq1$ makes zero coverage optimal under $0\leq b\leq L$.
+\item\label{ex:ch6-cara} Derive equation~\eqref{eq:cara-binary-coverage}. For $p=0.1$, $L=40$, $a=0.03$, and $q=0.125$, calculate preferred coverage and premium. Explain the role of the upper and lower bounds.
+\item\label{ex:ch6-budget} Explain the fixed-premium step in Proposition~\ref{prop:straight-deductible}. Why is a pointwise maximization valid after introducing the multiplier, and why is an outer premium choice still required?
+\item\label{ex:ch6-three} Reproduce Example~\ref{ex:three-loss-deductible}, including the global comparison over $0\leq d\leq60$. Find the proportional policy with the same expected indemnity and compare its expected utility with the deductible's.
+\item\label{ex:ch6-convex} Derive equation~\eqref{eq:coinsurance-convex-costs}. If $g(I)=hI^2/2$ with $h>0$, explain why the marginal indemnity is below one on an interior insured region. Why does this calculation not settle the deductible boundary?
+\item\label{ex:ch6-state} Let $u_0(c)=\log c$ and $u_1(c)=2\log c$. At an actuarially fair binary price, derive the consumption relation at an interior optimum. Explain how the restriction $b\leq L$ can prevent that relation from being attained.
+\end{BookExercises}

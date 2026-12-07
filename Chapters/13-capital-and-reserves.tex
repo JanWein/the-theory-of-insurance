@@ -1,0 +1,179 @@
+\chapter[Reserves, Equity, and Security]{Reserves, Equity, and the Cost of Security}
+\label{ch:capital-reserves}
+
+A large pool makes some claims more predictable. It does not make the insurer's obligations equal to their forecast in every year. Someone must finance claims above forecast, revisions to earlier estimates, and losses on assets. Capital provides a buffer between those changes and the payments policyholders receive.
+
+Before deciding how large that buffer should be, we need to distinguish a liability estimate from the resources available to meet it. A reserve is on the liability side of a balance sheet. Cash, bonds, and other investments are on the asset side. Equity is the residual claim on the difference. Counting a reserve as an additional pot of money would count the same funding twice.
+
+\section{Three balance-sheet quantities}
+
+At a valuation date $t$, write asset value $V_A(t)$, the value assigned to insurance obligations $V_B(t)$, and economic surplus
+\begin{equation}
+ E_t=V_A(t)-V_B(t).
+ \label{eq:economic-surplus}
+\end{equation}
+The valuation basis must be stated. A discounted best estimate, a market-consistent value with a risk adjustment, and an accounting carrying amount need not coincide. The symbol $E_t$ is a residual under the chosen basis; it is not automatically the regulatory amount eligible to meet every capital requirement.
+
+The contributed equity $K$ in Chapter~\ref{ch:fixed-promises} is a cash contribution at inception. It is not the same object as the subsequent surplus $E_t$. Claims, expenses, investment returns, revised assumptions, and distributions to owners can change surplus after the contribution has been made. An insurer can receive a new capital contribution and invest it in assets that are unsuitable for its liabilities. A large historical contribution does not prove that the present promise is secure.
+
+For example, assets worth $120$ and a liability estimate of $100$ give surplus $20$. Increasing the liability estimate to $110$ reduces surplus to $10$ without moving any cash. Paying a previously reserved claim of $10$, with no new information or expense, reduces assets and liabilities by the same amount and leaves surplus unchanged. The payment still requires an asset that can be turned into cash on time.
+
+The IFRS Foundation's overview of IFRS~17 distinguishes fulfilment cash flows and unearned profit in measuring groups of insurance contracts \cite{ifrs17overview}. This illustrates why an accounting liability is more than a label for money held aside. Our economic examples do not reproduce the standard's full measurement rules or determine capital eligibility.
+
+\section{Forecasting obligations and revising reserves}
+
+Claims can be reported late, settled over several years, and revised as evidence arrives. In a simple undiscounted model with fixed ultimate aggregate claims $B$ and cumulative payments $C_t$, the best-estimate outstanding reserve under information $\mathcal F_t$ is
+\begin{equation}
+ R_t=\E[B-C_t\mid\mathcal F_t].
+ \label{eq:outstanding-reserve}
+\end{equation}
+Here $C_t$ is known at date $t$. Reported-but-unsettled claims and incurred-but-not-yet-reported claims both belong in the future payment forecast. A claim's absence from the reported count does not imply the insured event has not happened.
+
+Under a correct fixed probability model, $C_t+R_t=\E[B\mid\mathcal F_t]$ is a martingale: its conditional expected future value equals its present value. This does not make reserve changes zero. New medical evidence, legal decisions, repair costs, or claim reports can produce substantial revisions. Discounting, future expenses, new business, and changes of probability model would require an expanded equation.
+
+The familiar development triangle organizes cumulative or incremental claims by accident period and reporting delay. A development factor inferred from earlier cohorts can forecast later cohorts only under assumptions about their comparability. Changes in inflation, reporting practice, benefits, case mix, or litigation can break those assumptions. Reserve risk includes both random future development under a model and uncertainty about whether its parameters and structure remain appropriate. The common-factor and parameter-risk arguments in Chapter~\ref{ch:pooling-limits} apply here too.
+
+Increasing a reserve can make a weak balance sheet more visible; it does not create the cash needed to repair it. Conversely, lowering a booked reserve can raise reported surplus while leaving the underlying future cash outflows unchanged. The economic analysis must follow the obligations and their funding, not only the reported number.
+
+\section[The Claims Development Triangle]{Estimating unpaid claims from a development triangle}
+
+Group claims by accident cohort and record cumulative payments at development ages \(d=1,2,3\) years. At a common valuation date the youngest cohort has only one observation. Figure~\ref{fig:claims-triangle} shows an illustrative portfolio in which age three is assumed fully developed. Let \(C_{a,d}\) denote cumulative paid claims for cohort \(a\) at age \(d\). For each pair of ages, use only cohorts observed at both ages to estimate a volume-weighted development factor,
+\[
+ f_d=\frac{\sum_{a\ \mathrm{matched}} C_{a,d+1}}
+           {\sum_{a\ \mathrm{matched}} C_{a,d}}.
+\]
+This is the elementary paid chain-ladder calculation. Friedland \cite{friedland2010} develops this and other unpaid-claim estimation methods with different data and assumptions.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{Figures/claims-triangle.pdf}
+\caption[From a paid triangle to an unpaid estimate]{Observed cumulative payments and projected development at the same valuation date. The paid figures observed at the latest age of each cohort are 72, 75, and 60. The projections imply unpaid amounts of 0, 15, and 48.}
+\label{fig:claims-triangle}
+\end{figure}
+
+Here \(f_1=(60+75)/(40+50)=1.5\) and \(f_2=72/60=1.2\). The middle cohort's projected ultimate is \(75(1.2)=90\), and the youngest cohort's is \(60(1.5)(1.2)=108\). The unpaid estimate is \((90-75)+(108-60)=63\). The blank observations describe future development, so they cannot be treated as zero payments.
+
+Suppose the youngest cohort reaches age two with cumulative paid claims of 99 instead of 90. Hold the age-two-to-three factor fixed. The projected ultimate rises to 118.8 and the remaining estimate falls to 19.8. The insurer paid 39 in the interval while the reserve fell by only 28.2, so the estimate of incurred claims increased by 10.8. Observing a falling reserve alone would miss this adverse development.
+
+If a later cohort pays faster than earlier ones, multiplication by the old factors can mistake accelerated settlement for an increase in ultimate cost. An alternative is to add to observed payments an estimate of the unpaid fraction of a prior ultimate amount. At age one, the estimated paid fraction here is \(1/(1.5\cdot 1.2)=5/9\). A prior ultimate of 100 gives an unpaid estimate of \(100(4/9)\simeq44.44\) under that approach. This reduces sensitivity to early individual claims at the cost of reliance on the prior and the development pattern. Neither estimate provides a tail or a capital requirement without more assumptions.
+
+\section[Capital Targets and Claim Distributions]{A capital target is a statement about a loss distribution}
+
+Return to one settlement date, a safe gross return of one, no expenses, committed equity $K$, and total premiums $\Pi=nP$. Assets are $A=K+\Pi$ and promised aggregate claims are $B\geq0$. A probability target
+\begin{equation}
+ \Prob(B>K+\Pi)\leq1-q
+ \label{eq:capital-probability-target}
+\end{equation}
+is met by
+\begin{equation}
+ K\geq\max\{0,\operatorname{VaR}_q(B)-\Pi\},\qquad
+ \operatorname{VaR}_q(B)=\inf\{x:\Prob(B\leq x)\geq q\}.
+ \label{eq:capital-var-bound}
+\end{equation}
+We use default to mean claims strictly exceed available assets; equality pays all claims. This convention matters when the distribution has atoms. The confidence level, horizon, premiums already available, and distribution of claims all enter the calculation. A capital percentage quoted without these ingredients is incomplete.
+
+The target controls a probability, not the size of the shortfall. Two portfolios can have the same default probability and very different losses for policyholders when default occurs. It also depends on the specified model: a well-computed quantile of a misspecified catastrophe distribution is not an empirically verified guarantee.
+
+\section{Why one quantile can mislead}
+
+\begin{example}[A quantile that overlooks two small tail risks]
+\label{ex:var-nonsubadditive}
+Let $X_1,X_2$ be independent losses, each equal to $100$ with probability $0.04$ and zero otherwise. For either one, $\operatorname{VaR}_{0.95}(X_j)=0$. But
+\[
+ \Prob(X_1+X_2=0)=0.96^2=0.9216,
+\]
+so $\operatorname{VaR}_{0.95}(X_1+X_2)=100$. Adding two zero quantile requirements does not control their sum. The combined loss is not intrinsically made more dangerous by pooling: the selected quantile has hidden each separate rare loss below its cutoff.
+\end{example}
+
+For an integrable loss $Z$, expected shortfall can instead be defined by
+\begin{equation}
+ \operatorname{ES}_q(Z)=\inf_{a\in\mathbb R}
+ \left\{a+\frac{\E[(Z-a)^+]}{1-q}\right\},\qquad0<q<1.
+ \label{eq:expected-shortfall}
+\end{equation}
+The minimizing threshold is a $q$-quantile, with the appropriate interval of minimizers if the distribution has gaps. Differentiating where there is no atom gives $1-\Prob(Z>a)/(1-q)=0$. At an atom, the one-sided derivatives put the desired upper-tail mass partly at the threshold. Thus expected shortfall averages exactly the upper $1-q$ probability mass, including a fraction of any boundary atom. It is generally not $\E[Z\mid Z\geq\operatorname{VaR}_q(Z)]$ for a discrete distribution.
+
+In Example~\ref{ex:var-nonsubadditive}, each separate expected shortfall is $80$. For the sum, the worst five percent contains all of the $0.0016$ probability at $200$ and $0.0484$ probability at $100$, giving
+\[
+ \operatorname{ES}_{0.95}(X_1+X_2)
+ =\frac{0.0016(200)+0.0484(100)}{0.05}=103.2<160.
+\]
+The measure recognizes tail severity and gives a diversification benefit in this example.
+
+More generally, expected shortfall is monotone, positively homogeneous, cash additive in the loss convention, and subadditive on integrable positions. These properties do not require independent losses. For example, subadditivity follows by evaluating the expression for $X+Y$ at $a+b$ and using
+\[
+ (X+Y-a-b)^+\leq(X-a)^++(Y-b)^+,
+\]
+then minimizing over separate thresholds. This is a property of the measure, not a proof that every corporate merger creates usable diversification. Legal separation, trapped assets, transaction costs, and dependence still matter.
+
+Artzner and coauthors \cite{artzner1999} develop the coherent-risk-measure framework. Our loss-positive convention reverses the cash sign used for a net-worth position. Neither coherence nor a particular tail statistic selects society's desired degree of policyholder security by itself.
+
+\section{The cost of financing security}
+
+An extra unit of contributed equity is not normally a unit permanently consumed. If it is not needed for claims, it remains in the insurer and belongs to the residual claimant. The cost of holding capital therefore requires an explicit friction or a market valuation of the risks it bears.
+
+In the risk-neutral benchmark of Chapter~\ref{ch:fixed-promises}, let owners require $\E V_E=(1+\kappa)K$, where $\kappa K$ is an assumed excess financing cost. Taking expectations of the statewise resource account gives
+\begin{equation}
+ \Pi=\E\!\left[\sum_iY_i\right]+G_0+\kappa K.
+ \label{eq:capital-price-identity}
+\end{equation}
+Expenses $G_0$ and the financing wedge are distinct. If a promise is fully funded, actual payments equal promised claims; otherwise the first term is smaller. One cannot price the nominal benefit as if it were delivered and then ignore the shortfall.
+
+The wedge can summarize taxes, issuance frictions, or agency costs in a deliberately reduced model. It should not be called a compensation for risk borne by risk-neutral investors without an additional argument. With priced aggregate investment risk, state prices replace this simple expected-return participation condition; Chapter~\ref{ch:asset-liability} develops that extension.
+
+\section{An explicit trade-off, with limits}
+
+To isolate the security choice, assume integrable claims $B$, hold a base funding amount $a_0$ fixed, and let an additional buffer $K$ cost $\kappa K$. Suppose a planning objective assigns monetary penalty $\lambda>0$ per unit of aggregate shortfall:
+\begin{equation}
+ C(K)=\kappa K+\lambda\E[(B-a_0-K)^+],\qquad K\geq0.
+ \label{eq:capital-planning-objective}
+\end{equation}
+This is a reduced planning calculation. It is not the full policyholder-utility optimum with endogenous premiums, nor a complete model of bankruptcy costs. It makes the valuation of security explicit rather than hiding it in an unexplained capital ratio.
+
+For a continuous claim distribution and an interior optimum,
+\begin{equation}
+ C'(K)=\kappa-\lambda\Prob(B>a_0+K)=0.
+ \label{eq:capital-marginal-condition}
+\end{equation}
+The marginal buffer saves one unit of shortfall in states where it is exhausted. For discrete losses, an interior optimum instead satisfies
+\begin{equation}
+ \Prob(B>a_0+K)\leq\frac\kappa\lambda
+                  \leq\Prob(B\geq a_0+K).
+ \label{eq:capital-atom-condition}
+\end{equation}
+The objective is convex, so these conditions together with the lower-bound condition characterize its global minimum. If $\kappa\geq\lambda$, adding a buffer cannot be worthwhile in this particular objective.
+
+\begin{example}[Finite security can be the preferred choice]
+\label{ex:capital-buffer}
+Let claims be $0$, $100$, and $300$ with probabilities $0.9$, $0.09$, and $0.01$. Set $a_0=20$, $\kappa=0.02$, and $\lambda=1$. The optimum is $K=80$. The objective falls from $C(0)=10$ to $C(80)=1.6+2=3.6$, then rises as more capital covers only the one-percent tail. Eliminating all shortfall requires $K=280$ and costs $5.6$.
+
+At the preferred buffer, default probability is one percent and the expected aggregate missing payment is $2$. Positive default is optimal for the stated finite penalty and financing cost. It is not an assertion that one percent is an appropriate regulatory target, or that default is optimal in every insurance model.
+\end{example}
+
+Changing a contract, obtaining reinsurance, or altering assets can change this entire trade-off. Jaffee and Walden \cite{jaffeewalden2013} jointly analyze contract design and costly internal funding under limited liability. Their funding variable and cost convention differ from our contributed equity $K$; the models should not be identified by relabeling one symbol. Froot \cite{froot2007} connects underwriting, capital, and risk-management decisions in a model with financial frictions.
+
+\section[Capital Across Entities]{Which entity can use the capital?}
+
+A group can have assets in one legal entity while claims fall due in another. Let two entities have nonnegative assets $A_1,A_2$ and claims $B_1,B_2$. With separate backing and no transfers, aggregate payment is $\min(A_1,B_1)+\min(A_2,B_2)$. If resources can instead move freely and costlessly to pay the combined claims, the maximum total payment is $\min(A_1+A_2,B_1+B_2)$. The latter is at least as large: the separate payment is bounded by both total assets and total claims.
+
+For example, assets $(80,80)$ and claims $(100,20)$ produce separate payments $(80,20)$, total $100$. Transferring $20$ from the second entity permits full payment of $120$. Total resources remain $160$; equity falls from $60$ to $40$ because policyholders receive the extra $20$. Transferability changes the allocation of existing resources, not their amount.
+
+Actual access depends on enforceable rights, transfer costs, restrictions, and payment dates. Capital reported at group level need not be usable by every subsidiary. Counting the same support as available to several entities at once can overstate security when they need it together. A group guarantee creates a contingent obligation for the supporting entity and belongs in its own stress account. Whether such transfers benefit particular investors and policyholders also depends on the promises and prices agreed in advance.
+
+\section[Capital and Protection]{Using capital without mistaking it for protection}
+
+Capital allocated to a line depends on its contribution to the joint portfolio's tail, not only its expected claims. Equal-mean lines can require different incremental funding when one pays in the existing portfolio's worst states and the other diversifies them. Allocations therefore need a stated rule and a joint distribution.
+
+The December 2024 IAIS principles discuss valuation and capital within a total balance-sheet approach \cite{iais2024principles}. The economic reason is already visible in our small model: security depends jointly on obligations, their valuation, assets, and the loss-absorbing rights of capital providers. The next chapter makes the asset side random and shows why a safe-looking investment can be a poor match for an insurer's promises.
+
+\section*{Exercises}
+\begin{BookExercises}
+\item\label{ex:capital-reserve} An insurer has assets $120$ and reserved obligations $100$. Trace surplus after a revision to $110$, then payment of a correctly reserved claim of $10$. Explain which operation needs cash and why a reserve is not an additional asset.
+\item\label{ex:capital-martingale} Prove the martingale statement for $C_t+R_t$ under equation~\eqref{eq:outstanding-reserve}. State why a systematic reporting change can invalidate a forecast based on old development factors without contradicting that mathematical statement.
+\item\label{ex:capital-var} Verify all probabilities and quantiles in Example~\ref{ex:var-nonsubadditive}. Does its failure of subadditivity imply that pooling increases the expected sum of claims?
+\item\label{ex:capital-es} Calculate the three expected shortfalls in the same example using equation~\eqref{eq:expected-shortfall}. Explain the boundary atom and prove the subadditivity inequality for general integrable losses.
+\item\label{ex:capital-optimum} Solve Example~\ref{ex:capital-buffer} by examining every linear segment of $C(K)$. Report default probability, expected funding shortfall, and the value of zero-default funding.
+\item\label{ex:capital-cost} Derive equation~\eqref{eq:capital-price-identity} from investor participation and the resource identity, including inception expenses. Explain why adding $K$ itself to expected claims would generally be the wrong premium calculation.
+\item\label{ex:capital-marginal} Compare the capital impacts of equal-mean lines that pay in existing severe-loss or quiet states. What joint information does an expected-claims allocation omit?
+\item\label{ex:capital-triangle} Reproduce the factors and unpaid amounts in Figure~\ref{fig:claims-triangle}. Trace the youngest cohort from its age-one observation to the age-two revision. How can its reserve fall while its estimated ultimate cost rises?
+\end{BookExercises}

@@ -1,0 +1,134 @@
+\chapter[Reinsurance and Risk Transfer]{Reinsurance and Capital-Market Risk Transfer}
+\label{ch:reinsurance}
+
+A primary insurer can pass part of its claims to another risk bearer. The reinsurer may diversify the exposure across locations or lines, supply specialist information, or finance it at a different cost. Investors can also commit collateral to a catastrophe bond or another insurance-linked instrument. These arrangements expand the set of people whose resources can absorb a loss.
+
+They do not eliminate the underlying loss. Their value depends on how the transferred exposure fits the recipient's portfolio, how much the recipient charges, and whether payment arrives when needed. This chapter follows the resources through the transfer rather than treating a reinsurance receivable as automatically equivalent to cash.
+
+\section{The ceded promise and the actual recovery}
+
+There are two ways to place a large risk with several providers. In direct co-insurance, several insurers contract for specified shares of the customer's loss. The actual payment can depend on the backing and legal obligations of each. In the reinsurance benchmark below, the customer has a claim on the primary insurer, and the primary insurer has a separate recovery claim. If a reinsurer itself transfers part of that exposure, the further contract is called retrocession. Each link adds its own dates, triggers, and counterparty resources. A second contract cannot create a recovery in a state in which its own obligation is unfunded.
+
+Let $B$ be the primary insurer's gross promised claims, with $\E B<\infty$. It buys a treaty with ceded benefit $J(B)$ and pays premium $Q_R$ at inception. For now, $0\leq J(B)\leq B$, assets earn a safe gross return of one, and there are no other expenses. Assume $K+\Pi\geq Q_R$, so funded assets remain nonnegative. The primary insurer's assets before recovery are
+\begin{equation}
+ A_P=K+\Pi-Q_R.
+ \label{eq:reinsured-primary-assets}
+\end{equation}
+If the reinsurer pays only a fraction $\gamma_R$ of the ceded promise, actual recovery is $Z_R=\gamma_RJ(B)$ and primary policyholders receive
+\begin{equation}
+ Y=\min\{B,A_P+Z_R\}.
+ \label{eq:reinsured-actual-payment}
+\end{equation}
+The primary claim has not become smaller merely because a reinsurer promised reimbursement. A fully collectible and timely recovery permits the equivalent net-claim calculation with $B-J(B)$. An unreliable or delayed recovery does not.
+
+The reinsurer has its own assets, obligations, and residual claimants. If several ceded claims compete for its assets, their joint amount determines recovery. A ceded premium is an outflow for the primary insurer and an inflow for the reinsurer; adding both institutions' balance sheets must cancel it. The external resources backing the arrangement are the combined funds committed by policyholders and capital providers, with appropriate deductions for costs. A receivable is not an extra unfinanced resource.
+
+\section[Treaties and Transferred Losses]{Different treaties transfer different states}
+
+A quota-share treaty cedes a fixed fraction $\omega$ of every eligible claim: $J(B)=\omega B$. An aggregate stop-loss treaty cedes claims above a retention $d$: $J(B)=(B-d)^+$. A layer with limit $M$ pays
+\begin{equation}
+ J(B)=\min\{(B-d)^+,M\}.
+ \label{eq:reinsurance-layer}
+\end{equation}
+The attachment point determines when recovery begins, and the limit determines when the ceded layer is exhausted. Beyond the limit, the primary insurer's exposure rises again. Calling a treaty excess-of-loss is not enough to determine the resulting tail.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{Figures/reinsurance-treaties.pdf}
+\caption[Payments in different reinsurance layers]{Three constructed ceded-payment schedules. The aggregate loss triggering a treaty and the exhaustion of its limit both affect retained exposure.}
+\label{fig:reinsurance-treaties}
+\end{figure}
+
+The unit of aggregation matters. Suppose a per-occurrence treaty pays above $30$ for each event. Two events causing $20$ each generate no payment, whereas one event causing $40$ generates $10$. An aggregate treaty attaching at $30$ pays $10$ in either case if both events fall within the covered period. Identical total annual claims do not imply identical treaty recovery.
+
+Per-risk limits, event definitions, annual aggregates, exclusions, and reinstatements similarly change the payoff. A reinstatement can restore a used layer, sometimes for an additional premium, but the availability and funding of later protection must be specified. A sequence of events is not automatically covered by a single-event limit multiplied by the number of events.
+
+\section{Why upper layers can be valuable}
+
+For a fixed expected ceded payment, transferring high losses can reduce a convex cost of retained losses more than transferring routine claims. To state this precisely, let $H(r)$ be a differentiable, increasing, strictly convex function of retained loss $r\geq0$. It can represent a reduced expected cost of financing or distress. It is not automatically the utility function of shareholders or a complete social cost.
+
+Suppose recovery is credible, all loss amounts are verifiable, and the reinsurance price depends only on expected recovery. At a fixed feasible ceded budget $m=\E J(B)$, minimize
+\begin{equation}
+ \E H(B-J(B)),\qquad0\leq J(B)\leq B.
+ \label{eq:convex-retention-problem}
+\end{equation}
+For multiplier $\eta$, statewise minimization of $H(B-J)+\eta J$ gives $H'(B-J)=\eta$ at an interior allocation. Thus retained losses are capped at a common $d\geq0$ and
+\begin{equation}
+ J(B)=(B-d)^+.
+ \label{eq:stoploss-retention}
+\end{equation}
+The budget determines $d$; $m=0$ and $m=\E B$ give the corresponding boundary cases. Convexity establishes the global optimum by pointwise minimization. A fixed price based only on $m$ is the same across the compared schedules, so it does not change this allocation argument. Choosing how much $m$ to buy remains another problem.
+
+The result resembles the deductible argument in Chapter~\ref{ch:optimal-coverage}: resources are most valuable where the retained burden is high. Its limits matter just as much. State-dependent reinsurance prices, counterparty failure, limits, unobservable loss control, and costly verification can alter the optimum. If the primary firm has no nonlinear financing, distress, or customer-performance cost and its owners are unconstrained risk-neutral investors, transferring a fair idiosyncratic gamble need not create value at all.
+
+\section{A fully funded capital comparison}
+
+\begin{example}[Cheaper protection needs a source of cheaper backing]
+\label{ex:reinsurance-capital}
+Consider aggregate claims $B=0,100,300$ with probabilities $0.9,0.09,0.01$. Expected claims are $12$. Require full payment in all three states, use safe gross return one, and let primary equity require $\E V_E=(1+\kappa)K$ with $\kappa=0.02$. No other expenses are present.
+
+Without reinsurance, minimum full funding is $K+\Pi=300$. Investor participation and actual full payments give $\Pi=12+0.02K$. Solving gives
+\[
+ K\simeq282.352941,\qquad \Pi\simeq17.647059.
+\]
+Now suppose a credible reinsurer offers $J(B)=(B-100)^+$ for $Q_R=2.5$. Expected recovery is $2$ and maximum recovery $200$. The primary's maximum retained claim is $100$, so
+\begin{align*}
+ K+\Pi-2.5&=100,\\
+ \Pi&=12-2+2.5+0.02K.
+\end{align*}
+Consequently $K\simeq88.235294$ and $\Pi\simeq14.264706$. The retail premium is lower, but the ceded layer still needs funding somewhere.
+
+A reinsurer whose only liability is this layer can fully back it with assets $200$, comprising its premium $2.5$ and capital $197.5$. Expected equity is $198$. The quoted premium is consistent with an excess capital rate of only $0.5/197.5\simeq0.002532$. It assumes cheaper backing than the primary insurer's rate, rather than producing security without resources.
+\end{example}
+
+This example deliberately makes every contribution visible. It does not assert that a real reinsurer can quote those terms or that policyholders will buy at the calculated retail premium. A price consistent with supplier funding still needs to satisfy buyer participation.
+
+If the reinsurer instead has the same capital friction $0.02$, its competitive premium solves
+\[
+ Q_R=2+0.02(200-Q_R),\qquad Q_R\simeq5.882353.
+\]
+The primary's required capital remains $88.235294$, but its premium becomes $17.647059$, exactly the direct-insurance premium. Splitting this single exposure across two equally costly, fully funded institutions has created no aggregate financing gain. More realistic gains need diversification, different financing costs, information or service advantages, or a change in the required security allocation. Additional administration can make the split costly instead.
+
+\section{Counterparty risk and the wrong-way state}
+
+Recovery is most useful when gross claims strain primary assets. If the reinsurer is exposed to the same catastrophe through many cedants, its payment capacity can be lowest in precisely those states. This is wrong-way counterparty dependence. An unconditional average recovery rate can then overstate the protection of the primary's severe tail.
+
+For instance, in Example~\ref{ex:reinsurance-capital}, the fully funded primary holds $100$ before recovery. In the $B=300$ state it needs the entire $200$ ceded payment. If actual recovery there is only $100$, primary policyholders receive $200$ and lose $100$. An excellent average recovery statistic dominated by ordinary periods would not repair that state. Its probability is only one percent, but it is the reason the layer was purchased.
+
+Diversifying reinsurers can reduce exposure to one counterparty if their failures are not driven by the same state and if the treaties allocate recovery as expected. Collateral can reduce nonpayment risk if it is segregated, available, and valuable when needed. Neither the number of counterparties nor the word collateral guarantees those conditions. Credit quality, concentration, legal access, and settlement timing enter the actual payment equation.
+
+\section{Collateralized capital-market transfer}
+
+A simplified one-period catastrophe vehicle can collect investor capital $M$ and a sponsor fee $Q_R$, invest safely with gross return one, and commit a trigger-based payment $J_T\leq M$ to the sponsor. At maturity, resources are allocated as
+\begin{equation}
+ \text{sponsor recovery}=J_T,\qquad
+ \text{investor payment}=M+Q_R-J_T.
+ \label{eq:collateralized-transfer}
+\end{equation}
+They sum to the funded amount $M+Q_R$ in every state. Ignoring expenses and extra financing frictions, investor participation under $\E m=1$ requires $Q_R=\E[mJ_T]$. With constant state valuation this reduces to expected recovery. If investors bear an additional specified cost of committing collateral, it must also be financed.
+
+The vehicle makes the loss bearer's contribution explicit. A qualifying event reduces the investor's payoff; it does not cause the catastrophe loss to vanish. Segregated safe collateral can reduce exposure to a reinsurer's wider balance sheet, while trigger verification, collateral custody, legal enforceability, and settlement delay remain important. Risky collateral would require replacing the certain funded amount by its actual state-dependent value.
+
+An indemnity trigger tracks the sponsor's eligible actual losses but requires loss verification and can interact with underwriting and claims incentives. An industry-loss or physical-event trigger can be easier to observe without matching the sponsor's loss perfectly. The resulting basis risk is the same economic problem introduced in Chapter~\ref{ch:verification}, now applied to an insurer's portfolio. A payout can fail to arrive when that portfolio is badly hit, or arrive when it is not.
+
+The NAIC's insurance-linked-securities overview describes catastrophe bonds and other structures \cite{naicils}. We use it for institutional terminology, not for current issuance totals, investment recommendations, or a uniform regulatory treatment. The funded vehicle above is intentionally simpler than a multiyear bond with coupons, expenses, collateral earnings, and detailed trigger provisions.
+
+\section[Behavior and Market Capacity]{Transfer can change behavior and market capacity}
+
+If the primary retains only a small fraction of each claim, it may have weaker incentives to select risks carefully, prevent losses, or control settlement costs. The hidden-action logic of Chapter~\ref{ch:moral-hazard} applies to the insurer--reinsurer relationship too. Experience-based treaty prices, retained layers, audits, and claims-control rights can preserve incentives, at the cost of incomplete protection or administration. Reinsurance can also supply expertise that improves those decisions; its net effect is not determined by the ceded percentage alone.
+
+Across institutions, diversification needs to be assessed using final economic exposures. A primary insurer, its reinsurer, a retrocessionaire, and an investor can all be affected by the same disaster. Multiple transfers do not imply multiple independent risk absorbers. After large losses, depleted capital and revised risk beliefs can change renewal prices and the supply of protection. Short-term risk transfer does not automatically guarantee affordable renewal.
+
+Borch \cite{borch1962} is a foundational reference for efficient sharing across insurers, and Froot \cite{froot2007} connects risk transfer with underwriting and financing decisions. Our capital example shows why the conditions creating a gain must be specified. The next part introduces time and institutions more fully: learning about risks, committing to future terms, organizing markets, and supplying public protection.
+
+\section*{Exercises}
+\begin{BookExercises}
+\item\label{ex:reinsurer-resources} Derive equation~\eqref{eq:reinsured-actual-payment}. Explain why a ceded promise can be replaced by a net claim only under the stated collectibility and timing conditions.
+\item\label{ex:reinsurer-treaties} For aggregate losses $50,150,300$, compare a half quota share, unlimited stop loss attaching at $100$, and a $100$ layer attaching at $100$. Calculate retained losses and explain what happens above a layer's limit.
+\item\label{ex:reinsurer-occurrence} Verify the two-event and one-event example. Explain why an annual aggregate, an occurrence definition, and reinstatement terms are needed to determine multievent protection.
+\item\label{ex:reinsurer-optimal} Prove the fixed-budget stop-loss result in equation~\eqref{eq:stoploss-retention}. Explain why it does not choose the total reinsurance budget or survive every form of counterparty risk.
+\item\label{ex:reinsurer-capital} Reproduce every funding amount and premium in Example~\ref{ex:reinsurance-capital}. Verify each institution's expected equity participation and statewise ability to pay.
+\item\label{ex:reinsurer-same-cost} Recalculate the example when both institutions have capital friction $0.02$. Show that the retail premium and combined capital equal those under direct full funding. Which assumptions would need to change for reinsurance to create a financing gain?
+\item\label{ex:reinsurer-shortfall} If the tail-state recovery is only $100$, calculate actual primary payments, expected aggregate shortfall, and the conditional recovery given the $300$ event. Explain why averaging recovery over states with no ceded claim can mislead.
+\item\label{ex:reinsurer-vehicle} Verify the resource and pricing identities for the collateralized vehicle. Give one basis-risk example and one collateral-risk example, distinguishing them from the underlying catastrophe loss borne by investors.
+\end{BookExercises}

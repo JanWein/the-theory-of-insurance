@@ -1,0 +1,56 @@
+{
+  "edition": "Revised edition, December 2026",
+  "scope": "Eight independent calculation suites for worked examples, choices, identities and boundary conditions. Model prose and proofs have separate editorial review.",
+  "suites": [
+    {
+      "file": "verify_applications.py",
+      "passed": 85,
+      "total": 85,
+      "script_sha256": "a1feb0c79fdc8d4995773f7b98121187a0fbea4b116bb3f726227d8f4f055de4"
+    },
+    {
+      "file": "verify_contracts.py",
+      "passed": 39,
+      "total": 39,
+      "script_sha256": "d4383ad6cb831f61a53071957f6ae56213a054900fd5fb21edf3a7b6b1364170"
+    },
+    {
+      "file": "verify_foundations.py",
+      "passed": 131,
+      "total": 131,
+      "script_sha256": "c53ddb7336e38e1395ad61e47d1ac4668425916d847895d64c0ecf5d6892afe3"
+    },
+    {
+      "file": "verify_information.py",
+      "passed": 42,
+      "total": 42,
+      "script_sha256": "b7a12a3bdd096c051e5d458deca349259e4e6cba44950ed243dc1db72fb68570"
+    },
+    {
+      "file": "verify_institutions.py",
+      "passed": 81,
+      "total": 81,
+      "script_sha256": "a715a0b37df58f24003cb52cabb8b9dd11a02f4ebfc3a7051d24c6905c15ac09"
+    },
+    {
+      "file": "verify_prevention.py",
+      "passed": 11,
+      "total": 11,
+      "script_sha256": "f16c4de087260f07302ea2b6b51b62792c7ec49443b6fe2030389f8fae7e650f"
+    },
+    {
+      "file": "verify_revision.py",
+      "passed": 30,
+      "total": 30,
+      "script_sha256": "3bf6f195efc64cfd55add4bd92a967143abcc5a2032f76dba1b2b3ceed57f5f9"
+    },
+    {
+      "file": "verify_security.py",
+      "passed": 84,
+      "total": 84,
+      "script_sha256": "1efdc6999e090ccf0c0ef8b3ac69c53adc36276f734df2e68c94d7598790ab5c"
+    }
+  ],
+  "passed": 503,
+  "total": 503
+}

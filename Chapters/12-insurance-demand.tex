@@ -1,0 +1,128 @@
+\chapter[Trust, Complexity, and Affordability]{Trust, Complexity, and Affordability}
+\label{ch:insurance-demand}
+
+A person can face a serious risk and still decline insurance. The premium may arrive when cash is scarce, the policy may be difficult to understand, or the buyer may doubt that a valid claim will be paid. Existing family support or public protection may already cover part of the loss. Some people may misjudge their risk; others may correctly perceive that the contract fits it poorly.
+
+These explanations have different implications. Cutting the price addresses one obstacle. Reliable settlement addresses another. A subsidy for an unsuitable product can increase purchases without improving protection. To understand demand, we therefore extend the consumption model to describe beliefs, payment timing, the outside option, and the decision itself.
+
+\section{The policy the customer thinks she is buying}
+
+In the binary model, suppose the buyer perceives loss probability $\widehat p$ and believes a valid loss payment $b$ will arrive with conditional probability $\widehat t$. If it does not arrive, the indemnity is zero. These are subjective probabilities. Her evaluated utility is
+\begin{equation}
+ \widehat U(P,b)=(1-\widehat p)u(w-P)
+ +\widehat p\{\widehat t\,u(w-P-L+b)
+                  +(1-\widehat t)u(w-P-L)\}.
+ \label{eq:subjective-trust-utility}
+\end{equation}
+The probability $\widehat t$ is conditional on a loss, so no independence between the loss and payment failure is presumed. There are no additional states or ambiguity preferences in this simple specification. A recovery fraction or state-dependent settlement could be modeled with a richer conditional distribution.
+
+The supplier's expected cost uses the actual loss and payment process, not automatically these beliefs. If it is fully reliable and actual loss probability is $p$, its fair no-expense premium is $pb$. If actual payment occurs with conditional probability $t<1$, expected payment is $ptb$, while the policyholder bears the shortfall. Merely charging for this reduced expected payment does not restore the value of credible coverage in bad states.
+
+Belief correction is therefore different from making a weak promise sound stronger. When $\widehat t$ understates actual reliability, credible evidence can improve decisions. When it correctly reflects a settlement problem, an improvement in the underlying process is needed. The model describes both possibilities without assuming which is empirically relevant.
+
+\begin{example}[A fair premium can require substantial trust]
+\label{ex:trust-threshold}
+Take $w=100$, $L=b=40$, $p=\widehat p=0.1$, $u(c)=\sqrt c$, and a fully reliable supplier charging $P=4$. Uninsured utility is approximately $9.774597$. Buying is preferred if
+\[
+ 0.9\sqrt{96}+0.1\{\widehat t\sqrt{96}
+                       +(1-\widehat t)\sqrt{56}\}
+ \geq0.9\sqrt{100}+0.1\sqrt{60}.
+\]
+Solving gives $\widehat t\gtrsim0.899067$. Even a moderate perceived chance of nonpayment can eliminate the gain from this fair policy. This is a calculation about the buyer's beliefs, not evidence that real customers use this threshold or that the supplier actually defaults.
+\end{example}
+
+\section{Timing and affordability}
+
+The one-period model subtracts a premium and a loss from the same resource stock. It cannot represent a household that needs insurance for a future crop but cannot pay before planting. To add the missing margin, consider
+\begin{align}
+ c_0&=y_0+d-z-P,\label{eq:demand-current-budget}\\
+ c_1&=y_1+g(z)-(1+r)d-LD+bD,\label{eq:demand-future-budget}\\
+ V(P,b)&=\max_{z\geq0,\,0\leq d\leq\bar d}
+ \{u_0(c_0)+\beta\E u_1(c_1)\},\label{eq:demand-financing}
+\end{align}
+subject to admissible consumption, including $c_0\geq\underline c_0$. Here $z$ is a productive current outlay, $g(z)$ its future return, $d$ borrowing, and $r$ its interest rate. Loss probability is fixed. The insurer's premium schedule must reflect its own funding horizon; a coefficient $q$ in $P=qb$ is treated as given, not assumed equal to an undiscounted probability at every interest rate.
+
+Even with $z=0$, a necessary condition to purchase is
+\begin{equation}
+ P\leq y_0+\bar d-\underline c_0.
+ \label{eq:premium-cash-bound}
+\end{equation}
+A household with $y_0=3$, no borrowing, and required current consumption $1$ cannot pay a premium of $4$, whatever its future insurance benefit. High need is not equivalent to current ability to pay.
+
+When choices are interior and the current consumption floor is slack, the envelope derivatives give, along $P=qb$,
+\begin{equation}
+ \frac{dV(qb,b)}{db}
+ =\beta\E[D u_1'(c_1)]-q u_0'(c_0).
+ \label{eq:intertemporal-coverage-margin}
+\end{equation}
+The benefit is future marginal utility in loss states; the cost is current marginal utility times the premium increase. At an interior investment choice,
+\[
+ u_0'(c_0)=\beta g'(z)\E u_1'(c_1).
+\]
+Funding a premium can therefore displace a valuable productive opportunity. Risk aversion alone does not determine the size of insurance demand. At binding constraints, one must use the appropriate constrained problem rather than impose these interior equalities.
+
+Premium instalments, payment after harvest, or a credit-linked policy can relax the current budget. They also create financing costs and potentially nonpayment risk. If the remaining premium is deducted from the claim only when a loss occurs, the contract has changed its state-contingent net benefit. If it is owed in all states, collection and enforcement matter. Calling either arrangement simply ``the same policy with easier payment'' can hide the relevant budget.
+
+\section[Existing Protection and Outside Options]{The outside option includes existing protection}
+
+Suppose a household expects a transfer $H(D)$ from relatives, public support, or an employer. Its consumption without a new policy is $w-LD+H(D)$. The value of new coverage must be measured relative to this position, not relative to an artificially unprotected person. If $H(1)>H(0)$ and is credible, some of the loss is already insured.
+
+The transfer may itself respond to private coverage. For example, means-tested aid or family support can decrease when an indemnity is received. In that case the marginal consumption benefit of an extra unit of private payment can be below one. This can reduce private demand without showing that the household undervalues protection. It may also shift costs between public and private payers.
+
+Informal protection has limits. Relatives in the same region may suffer the same disaster; an employer may fail in a recession; public disaster relief may be uncertain. The common-shock analysis in Chapter~\ref{ch:pooling-limits} applies to these suppliers as well. A promised fallback is valuable to the extent that it is available in the states in which the household needs it. Correlated failure of both formal and informal support calls for a joint model, not an unconditional expected transfer.
+
+\section{Complexity and costly choice}
+
+Let $U_j$ be the evaluated utility of policy $j$ and let $j=0$ denote an available default, including remaining uninsured. If understanding the menu costs $h$ in utility units, a simple attention problem compares the expected gain from informed choice with $h$. If the best policy is not known before inspecting the menu, that gain is
+\begin{equation}
+ \E\left[\max_j U_j-U_0\right].
+ \label{eq:attention-gain}
+\end{equation}
+Inspection is worthwhile if this expectation exceeds $h$. The expectation is over what inspection will reveal, and the default must be feasible without paying the inspection cost. Actual decisions can depart from this rational-cost benchmark, but it already shows why a complicated comparison may be avoided even when one policy would be beneficial after it is understood.
+
+Simplification can reduce $h$, change the available product, or change which benefits are salient. These effects should not be confused. A shorter contract may exclude an important event. A standardized disclosure may make the same contract easier to compare. An automatic enrolment rule changes the default and may require an opt-out decision. Welfare depends on the underlying coverage and the people affected, as well as on the cost of choosing.
+
+One should also distinguish a real search cost from a mistake. Paying time to compare policies uses a scarce resource. Falsely believing an exclusion is covered changes evaluated utility without improving actual consumption. A welfare calculation based solely on observed choices needs assumptions about which of these mechanisms is present.
+
+\section{Deductibles as a diagnostic, not a verdict}
+
+The demand for small deductibles can be informative about preferences and beliefs. Consider two otherwise identical policies covering a large loss, differing only in retained losses $d_H>d_L$ and in an extra premium $\Delta P$ for the lower deductible. Suppose there is one loss probability $p$, the event always exceeds $d_H$, both policies pay credibly, and consumption has CARA utility with coefficient $a>0$. The maximum acceptable extra premium is
+\begin{equation}
+ \Delta P^*(a)=\frac1a\log\left(
+ \frac{1-p+p e^{a d_H}}{1-p+p e^{a d_L}}\right).
+ \label{eq:deductible-upgrade-value}
+\end{equation}
+As $a\downarrow0$, this tends to $p(d_H-d_L)$, the expected extra payment. Greater curvature can justify a higher premium, but the size of the required curvature can be checked against other choices.
+
+For example, let $p=0.04$, $d_H=1000$, $d_L=500$, and $\Delta P=100$. Expected extra indemnity is only $20$. Equation~\eqref{eq:deductible-upgrade-value} translates the purchase into a restriction on $a$ if this model is the correct one. It does not prove a mistake by itself. A cash constraint after a loss, background risk, different claim probabilities, nonfinancial distress, or incorrect beliefs can all alter the inference. The question is whether a common model can explain the decision and its implications elsewhere.
+
+Sydnor \cite{sydnor2010} uses deductible choices in a particular home-insurance dataset to examine the tension between observed purchases and standard risk-aversion calibrations. That study motivates testing an interpretation rather than labeling all low deductibles irrational. Our numbers above are constructed and are not estimates from that dataset.
+
+Beliefs and decision weights are two possible explanations for a high valuation. A person may believe the loss probability exceeds \(0.04\), or she may report \(0.04\) and still give the loss outcome disproportionate weight in the purchase. In a binary illustration with linear value for money and a normalized loss decision weight \(\omega\), the upgrade is valued at \(500\omega\). A weight of \(0.2\) would make the quoted price acceptable, even if expected additional claims remain \(20\). This reduced example shows why purchase data alone cannot determine whether beliefs, weighting, or utility curvature generated the willingness to pay. It does not impose a probability-weighting rule for several outcomes.
+
+\section{Inertia and the membership feedback}
+
+A buyer may retain an existing plan because changing requires paperwork, risks interruption, or is simply overlooked. At fixed prices, removing a decision obstacle can make her better off. But if it changes who enters each plan, the next premiums can change too. The selected-average-cost equation in Chapter~\ref{ch:adverse-selection} must be recalculated.
+
+For example, if healthier members become better informed about the advantage of a cheap, narrow plan, a more comprehensive plan can lose low-cost contributors. Its price can rise for the members who need it most. This possibility is not a general argument for preserving confusion. It is an argument for evaluating decision support together with risk adjustment, subsidies, and plan pricing.
+
+Handel \cite{handel2013} studies this interaction in one employer-sponsored US health-insurance setting, using an active-choice change and subsequent default choices to estimate inertia and simulate its interaction with selection. The resulting welfare comparisons depend on the modeled price response and population. A result about improving choices at fixed prices should not be substituted for an equilibrium comparison, or vice versa.
+
+\section{Evidence on nonprice demand barriers}
+
+Cole and coauthors \cite{cole2013} study rainfall-index insurance in two Indian states using randomized variations in prices and marketing. Their interventions support a role for price and nonprice barriers; the liquidity interpretation of cash rewards is explicitly qualified because other channels can contribute. A short education intervention did not significantly raise demand in their setting. The evidence supports distinguishing trust, liquidity, attention, and product understanding rather than presuming any single intervention solves low take-up.
+
+Three limits matter when moving from such evidence to a new product. First, an index contract has basis risk, so it is not the same object as verified full-loss insurance. Second, an endorsement or a cash reward is an intervention whose causal effect may include several mechanisms. Third, willingness to purchase does not by itself measure welfare: beliefs, financing costs, and the actual joint distribution of losses and payments matter. Experiments identify the effect of their treatment in their setting; interpreting a mechanism requires further evidence.
+
+Demand is consequently an outcome of protection, credibility, access, and choice. It is also an input into the insurer's costs. The next part develops the institution behind the promise: reserves, capital, assets, liquidity, guarantees, and risk transfer. These determine whether the consumption support a policy advertises can actually arrive.
+
+\section*{Exercises}
+\begin{BookExercises}
+\item\label{ex:demand-trust} Derive and verify the trust threshold in Example~\ref{ex:trust-threshold}. Explain the difference between subjective nonpayment and actual nonpayment for both pricing and welfare.
+\item\label{ex:demand-cash} Derive equation~\eqref{eq:premium-cash-bound}. Recalculate the maximum affordable premium when $y_0=3$, $\bar d=2$, and $\underline c_0=1$. Explain why meeting this bound does not establish optimal purchase.
+\item\label{ex:demand-envelope} Derive equation~\eqref{eq:intertemporal-coverage-margin} using the envelope theorem. State the timing, credibility, and interiority assumptions needed for the displayed derivatives.
+\item\label{ex:demand-deductible} Derive equation~\eqref{eq:deductible-upgrade-value}. For the stated numerical upgrade, find the smallest positive CARA coefficient that makes an extra premium of $100$ acceptable. Compare with the risk-neutral value.
+\item\label{ex:demand-learning} A buyer models conditional valid-claim payment probability $t$ with a beta prior having parameters $a_0,b_0>0$. She observes $n$ independently settled, valid claims, of which $s$ are paid. Derive her posterior mean. Why does observing a year without a loss not provide the same evidence about claim reliability?
+\item\label{ex:demand-choice} Explain how a lower comparison cost can improve an individual's choice at fixed prices while changing another person's future premium adversely. Which additional model ingredients are needed to calculate the overall welfare effect?
+\item\label{ex:demand-existing} In a binary-loss model, public aid pays a fraction $\rho$ of the loss remaining after private indemnity, $H=\rho(L-b)D$. Find the marginal consumption benefit of increasing $b$ in the loss state. Explain how the conclusion depends on the aid being credible and on its stated response to coverage.
+\end{BookExercises}

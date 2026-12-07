@@ -1,0 +1,146 @@
+\chapter[Verifiable Losses and Payments]{Verifiable Losses and Contractible Payments}
+\label{ch:verification}
+
+A household knows that something has gone wrong. An insurer must decide what happened, whether it is covered, and how much is payable. The household's experience and the event that an enforceable contract can use are not necessarily the same thing. A damaged item may have no reliable prior valuation. A medical condition may require expert judgment. A weather station may record rainfall that differs from conditions at a particular farm.
+
+These are not minor details added after contract design. They determine which transfers the contract can implement. This chapter changes the information and verification assumptions while keeping the basic resource model. We distinguish a privately observed loss, a costly inspection that establishes it, and an external signal that is easy to observe but only imperfectly connected to need.
+
+\section{Observation, verification, and reporting}
+
+A fact is observed by a person if she learns it. It is contractible if the institution enforcing the agreement can use sufficiently reliable evidence of it at an acceptable cost. Two parties can both have suspicions without possessing evidence on which a payment can be enforced. Conversely, a public index can be easily contractible even if it is not a good measure of an individual's damage.
+
+Let the true loss be $X$ and the reported loss be $r$. If the contract pays $I(r)$, actual consumption is
+\begin{equation}
+ c=w-P-X+I(r).\label{eq:reported-claim-consumption}
+\end{equation}
+Writing $I(X)$ in an optimization problem silently assumes that the true loss can be established. Writing $I(r)$ makes the reporting decision visible. The next question is whether the rule gives the person an incentive to submit the report the contract is supposed to use.
+
+\begin{proposition}[A report-only limitation]
+\label{prop:report-only}
+Suppose any report is available after every loss, reporting is costless, utility is strictly increasing in final consumption, and there is no audit, sanction, or other informative event. A report-only indemnity that is truthful after every loss must be constant over reports. If additionally $I(0)=0$, it must be zero everywhere.
+\end{proposition}
+
+\begin{proof}
+At true loss $x$, truthfulness requires $I(x)\geq I(r)$ for every report $r$, because the other terms in equation~\eqref{eq:reported-claim-consumption} are fixed and utility is increasing. Apply the same requirement at true loss $r$ to obtain $I(r)\geq I(x)$. Every report must therefore have the same payment. The normalization at zero then makes that payment zero.
+\end{proof}
+
+The result is intentionally stark. It does not say that all practical reporting is fraudulent. It says that a mechanism cannot use a report as if it were the true loss while giving every type an unqualified financial reward for increasing that report. Evidence, reputational costs, restricted messages, inspections, sanctions, or independent signals can all change the problem. A useful model states which of these makes the proposed contract work.
+
+\section{Costly verification changes coverage}
+
+Suppose a valid positive payment requires verification at real cost $k>0$. For this section, verification establishes the true loss and reporting manipulation is excluded by an enforceable procedure. A credible risk-neutral supplier's resource cost is
+\begin{equation}
+ P=\E[I(X)]+k\Prob(I(X)>0).\label{eq:fixed-claim-cost}
+\end{equation}
+There is a cost for opening and validating a positive claim, even when its payment is small. This differs from a constant percentage loading on indemnity. It can be inefficient to operate the procedure for every small loss.
+
+The pointwise comparison clarifies why the form of the contract can change. Fix a premium $P$ and a positive multiplier $\eta$ on expected cost. At a loss $x$, zero payment contributes $u(w-P-x)$ to the objective. A positive payment contributes
+\[
+ u(w-P-x+I)-\eta(I+k).
+\]
+If the best positive payment is interior, it sets $u'(w-P-x+I)=\eta$. Write its consumption target as $w-P-d$, with $d\geq0$. The positive-payment candidate is $I=x-d$ for $x>d$.
+
+The candidate is selected only when
+\begin{equation}
+ \Delta(x)=u(w-P-d)-u(w-P-x)-\eta(x-d+k)\geq0.
+ \label{eq:fixed-cost-payment-gain}
+\end{equation}
+At $x=d$, this gain is $-\eta k<0$. For $x>d$, strict concavity and $u'(w-P-d)=\eta$ imply
+\[
+ \Delta'(x)=u'(w-P-x)-\eta>0.
+\]
+If a crossing exists within the loss support, the payment region therefore starts at a threshold $t>d$. The candidate schedule jumps from zero to $t-d$ when the threshold is crossed, and pays $x-d$ thereafter. This is a fixed-premium pointwise characterization, conditional on the multiplier and the stated assumptions; the budget and the outer premium choice still have to be satisfied. If no crossing occurs, no positive claim is worthwhile under that comparison.
+
+The jump exposes another mechanism. A person able to exaggerate a loss just above $t$ could receive a discrete increase in payment. If losses can be manipulated or reports are not fully verifiable, a contract may need additional restrictions, such as a nondecreasing retained loss, or a costly audit mechanism. A schedule that is optimal under truthful, verifiable claims need not survive the introduction of strategic reporting. The distinction prevents fixed claim costs and moral hazard from being treated as interchangeable explanations for a straight deductible.
+
+\section{An elementary audit incentive}
+
+Consider a person who has no loss and would receive no indemnity by telling the truth. She can submit a false claim paying $b$. With probability $q_a$, an audit detects the false report with certainty, denies the claim, and imposes an enforceable monetary sanction $F$. Otherwise the claim is paid. Let $c=w-P$ be her resources before this decision, with $c-F$ in the utility domain.
+
+The false claim is deterred if
+\begin{equation}
+ (1-q_a)u(c+b)+q_a u(c-F)\leq u(c).
+ \label{eq:audit-deterrence}
+\end{equation}
+Thus a sufficient and minimum audit probability for weak deterrence is
+\begin{equation}
+ q_a\geq
+ \frac{u(c+b)-u(c)}{u(c+b)-u(c-F)}.\label{eq:audit-threshold}
+\end{equation}
+With risk-neutral utility, the threshold is $b/(b+F)$. For a false payment of $10$ and sanction $20$, it is $1/3$. With logarithmic utility and $c=100$, the threshold is approximately $0.29929$. The risky prospect of a sanction changes the utility comparison. These are hypothetical mechanism calculations, not a description of permissible sanctions in any legal system.
+
+The calculation identifies a deterrence condition, not an optimal complete insurance arrangement. Audits use resources, sanctions must be enforceable, real claims can be mistakenly rejected, and punishments can be bounded by a person's resources or institutional rules. If detection is imperfect, the probabilities and consequences in equation~\eqref{eq:audit-deterrence} must be changed. One cannot obtain costless verification merely by writing an arbitrarily large fine into the model.
+
+Commitment also matters. Suppose an insurer promises to audit at the deterrence threshold and everyone consequently tells the truth. Once reports arrive, an audit that detects no fraud only costs resources. If the insurer can abandon its promise and policyholders anticipate that abandonment, the proposed deterrence may fail. A credible protocol, external audit, repeated relationship, or explicit equilibrium with some fraud can address the problem. Saying that a threat would deter behavior is not the same as showing that the threat will be carried out.
+
+\section{Paying on an index}
+
+A different response is to use an external observable signal $Z$. A parametric contract pays $I(Z)$ when a recorded event crosses a specified threshold. It may settle rapidly and avoid a costly investigation of every individual's loss. Its limitation is basis risk: the payment and the actual financial need do not coincide in every state.
+
+For a binary signal, let $Z=1$ trigger payment $b$. The contract is
+\begin{equation}
+ c=w-P-LD+bZ.\label{eq:index-consumption}
+\end{equation}
+It can pay when $D=0$ and fail to pay when $D=1$. The loss-based restriction $I(x)\leq x$ is therefore not imposed on this different contractual object. The supplier is again assumed credibly funded. With a fair expected-value price, $P=qb$, where $q=\Prob(Z=1)$.
+
+The expected-utility derivative at zero coverage is
+\begin{equation}
+ \left.\frac{dU}{db}\right|_{b=0}
+ =\E[u'(w-LD)(Z-q)]
+ =\Cov(u'(w-LD),Z).\label{eq:index-marginal-value}
+\end{equation}
+A useful trigger tends to pay when marginal utility is high. This is the same resource-allocation principle as before, now constrained by the available signal. A trigger independent of the loss provides no such benefit. At a fair price its addition is a mean-zero independent gamble; concavity makes zero purchase optimal in this restricted linear contract family, with strictness under nondegeneracy and strict concavity.
+
+\begin{example}[An imperfect but useful trigger]
+\label{ex:index-trigger}
+Let $w=100$, $L=40$, $p=0.1$, and $u(c)=\sqrt c$. The trigger occurs with probability $0.8$ conditional on a loss and $0.05$ conditional on no loss. The four state probabilities are
+\begin{center}
+\begin{tabular}{lcc}
+\toprule
+ & Trigger & No trigger\\
+\midrule
+Loss & $0.08$ & $0.02$\\
+No loss & $0.045$ & $0.855$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Thus $q=0.125$ and the fair premium is $0.125b$. Maximizing over $0\leq b\leq40$ gives $b\simeq26.855$ and premium approximately $3.357$. Expected utility is approximately $9.78689$, above the no-coverage value $9.77460$. Buying the maximum $40$ trigger payment gives lower expected utility, approximately $9.78443$. These values are obtained directly from the four states and are illustrative.
+\end{example}
+
+The trigger is useful but cannot reproduce full loss insurance. Raising $b$ improves consumption when a loss is recorded by the index, but also raises the premium paid in the missed-loss state and transfers resources to some no-loss states. The missed-loss state can therefore become financially worse as more index coverage is bought. A large nominal payout is not a sufficient measure of protection.
+
+\section{Choosing the information behind a payment}
+
+Index quality is not exhausted by a correlation coefficient. A common trend can produce high correlation while leaving a dangerous local shortfall. A trigger can work well for most farms but systematically miss a particular soil or irrigation condition. The time of payment can also matter: a fast imperfect payment may prevent a costly interruption that a slower, more accurate payment would not prevent.
+
+An institution choosing a signal should compare the value of its payments in need states, the cost of collecting and verifying information, the delay of settlement, and incentives to influence the measurement. A rainfall index based on an independent station can limit a farmer's ability to manipulate the trigger. An index based on a company's own accounting measure may create different incentives. Data provenance and governance are therefore part of the contract.
+
+A richer signal can expand the available set of contracts when it can be ignored without cost. That is a statement about feasibility in a fixed information environment. It does not imply that public release of every new personal characteristic improves insurance welfare: such release can change prices, selection, and future access. The classification chapter will treat that different information experiment.
+
+Evidence must also be interpreted at the correct level. Cole and coauthors study rainfall-index insurance in rural India, with experiments concerning price and nonprice barriers to adoption \cite{cole2013}. That setting illustrates how a measurable trigger can avoid an individual damage assessment while leaving questions about trust, liquidity, understanding, and fit to need. It does not supply a universal estimate of basis risk or a universal ranking of index and indemnity products.
+
+\section[Claims Settlement and Protection]{Claims settlement is part of credible protection}
+
+Verification is a two-sided problem. A customer can exaggerate a claim, but an insurer can also delay or reject a valid claim when enforcement is weak. A contract that is profitable only because valid claims will not be paid is economically different from one that screens invalid claims accurately. Actual indemnity must reflect both behaviors.
+
+In the common model, write actual payment as $Y(X,r,Z,a,s)$, where $r$ is the report, $Z$ is available evidence, $a$ is the verification or settlement action, and $s$ contains the supplier's financial state. The larger notation does not require every chapter to solve every decision simultaneously. It identifies which argument is held fixed and which is being studied. This chapter changed the information and settlement arguments; the balance-sheet chapters will change the funding argument.
+
+Settlement procedures also have distributional effects. Documentation burdens can exclude people whose losses are genuine but difficult to establish. A rapid standard payment can trade precision for access and speed. A dispute process can improve reliability but consume resources. Evaluating these arrangements requires both the gains from better targeting and the costs of making targeting possible.
+
+Financial backing also needs an operational route to the claimant. Failed payment infrastructure, inaccessible records, or insufficient processing capacity can delay a valid payment even when assets are adequate. A common incident can impair those services for many customers together. Actual protection therefore includes the ability to administer and deliver the funded promise, as well as willingness to settle and financial solvency.
+
+The next chapter changes a further assumption. Even when losses can be verified perfectly, they need not be exogenous. The coverage and the settlement procedure can affect how much effort people devote to avoiding losses and how much they spend after a loss occurs.
+
+\section*{Literature and further reading}
+
+Townsend develops an explicit contracting framework in which verification is costly \cite{townsend1979}. The report-only proposition, fixed-claim-cost comparison, and binary audit calculation above isolate distinct restrictions rather than reproducing that paper's full equilibrium model. The rainfall-insurance application draws on the original study by Cole and coauthors \cite{cole2013}. The broader insurance-incentive literature distinguishes ex ante prevention from decisions and reporting after a loss \cite{parrawinter2023}.
+
+\section*{Exercises}
+\begin{BookExercises}
+\item\label{ex:ch7-reports} Prove Proposition~\ref{prop:report-only}. Which step fails if presenting a larger report requires verifiable documentation that is unavailable after some true losses?
+\item\label{ex:ch7-fixed-cost} Derive equation~\eqref{eq:fixed-cost-payment-gain} and its derivative for $x>d$. Explain why a positive payment jump can arise and why this does not establish that the schedule survives strategic loss inflation.
+\item\label{ex:ch7-audit} Derive equation~\eqref{eq:audit-threshold}. Verify the risk-neutral and logarithmic numerical thresholds. What happens when $F=0$ and there is no other consequence of an unsuccessful false claim?
+\item\label{ex:ch7-index} Reproduce Example~\ref{ex:index-trigger} by writing its four consumption levels and expected utility. Find the optimum by the first-order condition or a sufficiently fine numerical search.
+\item\label{ex:ch7-independent} Derive equation~\eqref{eq:index-marginal-value}. Prove that a nondegenerate trigger independent of the loss cannot improve expected utility at a fair price under the stated linear payment rule and concave utility.
+\item\label{ex:ch7-commitment} Explain the commitment problem in a promise to audit claims after fraud has supposedly been completely deterred. Give one institutional change that can make auditing credible, and identify the additional resource cost or incentive condition it introduces.
+\end{BookExercises}

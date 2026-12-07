@@ -1,0 +1,149 @@
+\chapter{Health and Long-Term Care}
+\label{ch:health}
+
+A damaged object can sometimes be replaced by paying its market value. An illness presents a different problem. Treatment may change the outcome, the patient may need advice about which treatment to obtain, and money may have a different value when health is poor. Insurance influences access to care as well as the financial burden of paying for it.
+
+Health and care therefore require an extension of the common model. The expenditure is partly a decision, the service has an effect that belongs in utility, and more than two parties choose what happens. This chapter introduces those ingredients while keeping the financing visible.
+
+\section{Health states and financial protection}
+
+Let illness occur with probability $p$. Without illness, utility is $u_H(c_H)$. With illness and treatment $m$, utility is $u_S(c_S,m)$. Treatment costs $km$, where $k>0$ is its resource price. A fully informed, costlessly funded allocation with a fixed chosen $m$ and actuarial expected resources satisfies
+\begin{equation}
+ (1-p)c_H+pc_S=w-pkm.
+ \label{eq:health-resource-budget}
+\end{equation}
+The model assumes credible backing for these payments, as in the earlier full-performance benchmarks. The expected budget alone would not ensure that a finite, underfunded supplier performs in every state.
+
+An interior efficient transfer equates marginal utilities of money:
+\begin{equation}
+ u_H'(c_H)=\frac{\partial u_S(c_S,m)}{\partial c_S}.
+ \label{eq:health-state-marginal-utilities}
+\end{equation}
+Equal consumption follows only with the appropriate common marginal-utility functions. Illness can increase the need for purchased assistance or reduce the ability to enjoy other consumption. Neither effect is represented merely by increasing a fixed monetary loss. Nonfinancial suffering can also remain after every medical bill is paid.
+
+The treatment condition, when $m$ is contractible and interior, is
+\begin{equation}
+ \frac{\partial u_S(c_S,m)}{\partial m}=k\lambda,
+ \label{eq:efficient-medical-treatment}
+\end{equation}
+where $\lambda$ is the common marginal utility of resources. Treatment's health benefit must be compared with its resource cost in utility units. Paying a bill is a transfer to a provider; producing the service uses labor, equipment, and other resources. The two sides of that transaction must not both be counted as net social gains.
+
+Arrow's analysis of medical care emphasizes the institutional importance of uncertainty and information in this setting \cite{arrow1963}. The model here identifies a specific reason why the fixed-loss contract needs new primitives: care changes utility and is chosen after coverage is arranged.
+
+\section{Who chooses treatment?}
+
+For a transparent specialization, use $u_H(c)=\log c$ and $u_S(c,m)=\log c+h(m)$, where $h$ is increasing over the relevant range and concave. Let $q\in[0,1]$ be the patient's coinsurance share. The insurer pays $(1-q)km$ in illness, and the premium is $P$. An informed patient taking the already paid premium as fixed chooses
+\[
+ \max_m\ \log(w-P-qkm)+h(m).
+\]
+An interior choice satisfies
+\begin{equation}
+ h'(m)=\frac{qk}{w-P-qkm}.
+ \label{eq:patient-medical-choice}
+\end{equation}
+The patient's marginal price is $qk$. The resource price remains $k$. With full reimbursement, the patient's direct monetary marginal cost is zero, although pain, time, and treatment burdens could add other costs to $h$.
+
+The supplier's expected payment is $p(1-q)km$, so its actuarial premium must use the treatment actually induced:
+\begin{equation}
+ P=p(1-q)k\,m(P,q).
+ \label{eq:medical-induced-budget}
+\end{equation}
+The patient takes $P$ fixed when choosing care, but an analyst comparing contracts cannot keep the premium fixed while changing all customers' treatment. This distinction is the same incentive-pricing discipline used for prevention.
+
+\begin{example}[Full reimbursement and contractible care]
+Let $w=100$, $p=0.1$, $k=1$, and $m\in[0,20]$, with
+\[
+ h(m)=0.08m-0.002m^2.
+\]
+Under full reimbursement with patient choice, $h$ is maximized at $m=20$. The premium is $2$, both financial consumptions are $98$, and expected utility is
+\[
+ W_{\mathrm{free}}=\log98+0.1h(20)\simeq4.66496748.
+\]
+If treatment can instead be specified and enforced, efficient financial sharing gives consumption $100-0.1m$ in both states. The remaining problem is
+\begin{equation}
+ \max_{0\leq m\leq20}\ \log(100-0.1m)+0.1h(m).
+ \label{eq:medical-first-best}
+\end{equation}
+Its strictly concave objective has the unique solution
+\[
+ 0.08-0.004m=\frac1{100-0.1m},\qquad
+ m^*\simeq17.455586.
+\]
+Consumption is about $98.254441$ and utility $4.66626565$. The additional treatment under unrestricted full reimbursement has positive health benefit, but its final units cost more resources than that benefit justifies in this benchmark.
+\end{example}
+
+The example does not show that low utilization is always desirable, that an insurer knows the right treatment, or that coinsurance implements the first best. Coinsurance restores a marginal price while exposing sick patients to expenditure risk. A treatment protocol can avoid that particular price-risk tradeoff only if useful care can be identified and enforced without additional error or cost. Heterogeneous conditions, patient knowledge, provider expertise, and uncertain treatment response complicate that task.
+
+The RAND experiment provides classic evidence that medical utilization responds to cost sharing \cite{manning1987}. A utilization response alone does not measure the net health benefit of the services forgone. That welfare question requires information about outcomes, patient resources, and the treatment margin affected.
+
+\section{Providers and prices}
+
+Patients often delegate decisions because providers know more about diagnosis and treatment. Replacing the patient in equation~\eqref{eq:patient-medical-choice} with a perfectly informed representative would assume away the resulting agency problem.
+
+For example, suppose a provider receives fee $f(m)$, incurs cost $C(m)$, and values patient health with weight $\eta\geq0$. A stated reduced objective is
+\begin{equation}
+ f(m)-C(m)+\eta h(m).
+ \label{eq:provider-objective}
+\end{equation}
+The interior condition is $f'(m)-C'(m)+\eta h'(m)=0$. A payment per service, a fixed payment per patient, and an outcome-related payment create different marginal incentives. This illustration does not assert that every provider maximizes measured profit or that health benefit is perfectly measurable.
+
+Paying for each service can encourage activity and access while rewarding unnecessary volume at some margins. A fixed prospective payment can encourage cost control while rewarding avoidance of costly patients or reductions in unmeasured quality. Audits, quality measures, professional norms, competition, and patient choice change those incentives. An efficient reimbursement rule must account for both what is measured and what is omitted.
+
+Insurance also affects bargaining over $k$. If a provider can increase prices when more customers are insured, part of an expanded benefit can become provider income rather than additional care. Conversely, organized purchasing can negotiate lower prices or coordinate services. A model that fixes $k$ usefully isolates utilization, but cannot settle the price and capacity consequences of wider coverage.
+
+\section[Selection and Access]{Selection, risk adjustment, and chronic conditions}
+
+Health risks persist. A diagnosis can raise expected expenditure over many years, creating the reclassification problem from Chapters~\ref{ch:learning} and~\ref{ch:long-term}. A policy that covers this year's bill but permits exclusion next year leaves that longer risk uninsured.
+
+When a common premium is required, suppliers may prefer customers with low predicted costs. Risk adjustment attempts to compensate plans for differences in enrolled risk. If a plan receives premium $P$ and transfer $r_i$ for customer $i$, its expected margin before other costs is
+\[
+ P+r_i-\E[X_i\mid\text{information and coverage}].
+\]
+Better matching of transfers to expected costs can reduce selection incentives. Imperfect measures leave incentives to attract profitable types, classify diagnoses strategically, or reduce services used by expensive patients. Reimbursement of realized costs weakens some selection incentives but can weaken cost control. The transfer formula and its funding must therefore be part of the model.
+
+Access also depends on cash, information, and service availability. A customer may have nominal coverage and still face an unaffordable deductible, a distant provider, or a long wait. Demand for insurance, access to treatment, and health outcomes are related but distinct quantities. Counting enrollment alone can miss failures at the next stage.
+
+\section{Care as a service and a duration risk}
+
+Long-term care often finances help with daily activities rather than a short treatment restoring health. Let a care episode last $T$ periods with service cost $k_t$ while care is needed. Its undiscounted expenditure is $\sum_{t=1}^{T}k_t$, with a corresponding discounted value when dates matter. Uncertain duration, inflation, severity, and informal family support all affect the exposure.
+
+A fixed daily benefit leaves risk when service prices rise. A fixed lifetime limit can be exhausted by a long episode. An indemnity tied to verified service purchases differs from cash paid after an assessed disability state. The latter can finance family care but introduces assessment and use questions. A family member's unpaid work has an opportunity cost even when no insurer receives an invoice.
+
+Care need can coincide with lower marginal utility from some consumption and greater value of preserving resources for a spouse or heirs. A bequest motive is therefore not interchangeable with direct consumption in the care state. Provider quality, eligibility assessment, and the customer's ability to manage claims can become particularly important after impairment.
+
+\section[Public and Private Care Coverage]{A public floor can change private demand}
+
+\begin{example}[Private payments replacing public support]
+An individual has wealth $100$ and faces care expenditure $60$ with probability $0.2$. A credible private policy pays $I\in[0,60]$ in care and charges fair premium $0.2I$. In care only, a public program tops up post-private-payment consumption to $50$:
+\begin{equation}
+ G(I)=\max\{50-[100-0.2I-60+I],0\}.
+ \label{eq:care-public-floor}
+\end{equation}
+Without private coverage, the program pays $10$ in care. With $0\leq I\leq12.5$, care consumption remains $50$, while healthy consumption falls from $100$ to $100-0.2I$. Small private policies are strictly unattractive under increasing utility: they reduce public support without improving care-state consumption.
+
+This local effect does not establish that no private policy is worth buying. Full coverage costs $12$, eliminates public payments, and leaves consumption $88$ in both states. With log utility, $\log88\simeq4.47733681$ exceeds public-only utility $0.8\log100+0.2\log50\simeq4.46654075$. In this example a large purchase overcomes the region in which small purchases are unattractive.
+\end{example}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{Figures/care-consumption-floor.pdf}
+\caption[Private coverage and a public floor]{The constructed care example. Below private indemnity $12.5$, a private payment replaces public support while care-state consumption stays at $50$. Larger coverage can eventually improve on public-only expected utility.}
+\label{fig:care-consumption-floor}
+\end{figure}
+
+The program is deliberately stylized. It is not a description of a jurisdiction's eligibility rules. Taxpayers finance expected aid of $2$ without private coverage; those resources are an external transfer to this individual's account. Changes in public support must be included in a social evaluation rather than treated as disappearing costs.
+
+Brown and Finkelstein analyze how means-tested public care coverage and private benefits interact in the United States \cite{brownfinkelstein2008}. Their institutional and quantitative analysis is richer than this illustration. The mechanism is that a private payment can partly replace a payment the public program would otherwise make, reducing the buyer's incremental protection even at an actuarially fair price.
+
+Health and care bring the book's constraints together. Coverage can protect consumption and enable useful services, but treatment, provider behavior, persistent risk, capacity, and other benefits determine what it achieves. The next chapter follows uncertainty over survival itself.
+
+\section{Exercises}
+\begin{BookExercises}
+\item\label{ex:health-state} Derive the efficient marginal-utility and treatment conditions. Why need equal marginal utilities not imply equal consumption?
+\item\label{ex:health-choice} Derive the patient's coinsurance condition and the induced premium budget. Which choice takes the premium fixed?
+\item\label{ex:health-optimum} Solve the numerical treatment example and prove global optimality in the contractible-care benchmark. Explain the difference from unrestricted full reimbursement.
+\item\label{ex:health-provider} Derive the provider condition for the stated objective. Compare marginal incentives under per-service and fixed payments, allowing unmeasured quality.
+\item\label{ex:health-adjustment} Explain how risk adjustment can reduce selection and create new measurement incentives. Why is reimbursement of all realized costs a different instrument?
+\item\label{ex:health-floor} Derive the $12.5$ threshold in the care example. Compare small coverage, public-only coverage, and full private coverage, including expected public expenditure.
+\item\label{ex:health-duration} Explain which risks remain under a fixed daily benefit, a lifetime monetary cap, and cash coverage triggered by assessed care need.
+\end{BookExercises}

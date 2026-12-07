@@ -1,0 +1,118 @@
+{
+  "checks": {
+    "reservation_low": true,
+    "reservation_high": true,
+    "pool_rejects_low": true,
+    "high_only_participation": true,
+    "full_product_no_profitable_undercut": true,
+    "ranked_cost_integral": true,
+    "ranked_equilibrium": true,
+    "ranked_surplus": true,
+    "ranked_no_profitable_undercut": true,
+    "subsidy_budget_and_choice": true,
+    "full_subsidy_boundary": true,
+    "repricing_contraction": true,
+    "high_ic_binding": true,
+    "low_ic_and_participation": true,
+    "high_participation": true,
+    "assigned_budgets": true,
+    "largest_feasible_low_contract": true,
+    "single_crossing": true,
+    "pooling_deviation": true,
+    "profitable_joint_entry": true,
+    "joint_entry_cutoff": true,
+    "advantageous_demand": true,
+    "cara_reservation_0.05": true,
+    "cara_reservation_0.25": true,
+    "classification_jensen": true,
+    "posterior_martingale": true,
+    "refinement_utility": true,
+    "posterior_variance_identity": true,
+    "solidarity_balances": true,
+    "test_resource_gain": true,
+    "unequal_predictive_values": true,
+    "privacy_indifference": true,
+    "trust_indifference": true,
+    "trust_ordering": true,
+    "cash_bounds": true,
+    "optimized_envelope": true,
+    "upgrade_threshold": true,
+    "upgrade_integral": true,
+    "upgrade_expected_utility": true,
+    "upgrade_small_risk": true,
+    "beta_posterior_mean": true,
+    "aid_marginal_value": true
+  },
+  "passed": 42,
+  "total": 42,
+  "results": {
+    "chapter9": {
+      "low_reservation": 2.241331642205921,
+      "high_reservation": 10.952624903444374,
+      "full_pool_claims": 4.4,
+      "equilibrium_quantity": 0.5,
+      "equilibrium_price": 10,
+      "efficient_quantity": 1,
+      "lost_money_surplus": 1,
+      "subsidy_point": {
+        "quantity": 0.6,
+        "supplier_price": 9.6,
+        "buyer_price": 9.2,
+        "expenditure": 0.24
+      }
+    },
+    "chapter10": {
+      "low_benefit": 6.592766645050418,
+      "low_premium": 0.3296383322525209,
+      "low_consumption": [
+        99.67036166774749,
+        66.2631283127979
+      ],
+      "low_utilities": [
+        4.581456620165898,
+        4.499809670330265,
+        4.579628904799792
+      ],
+      "high_utilities": [
+        4.499809670330266,
+        4.499809670330265,
+        4.477463780046594
+      ],
+      "critical_high_share_for_full_entry": 0.04293260742790217,
+      "entry_utility": 4.5821062463895395,
+      "advantageous_reservations": [
+        13.028876164457037,
+        10.150997399574038
+      ]
+    },
+    "chapter11": {
+      "prior_utility": 4.564348191467836,
+      "classified_utility": 4.5641311304702885,
+      "classified_ce": 95.97916440561468,
+      "refined_utility": 4.563980444272559,
+      "posterior_variance": [
+        0.004200000000000001,
+        0.0024999999999999996,
+        0.0017000000000000001
+      ],
+      "test_gain": 0.15000000000000002,
+      "predictive_values": [
+        0.29629629629629634,
+        0.6666666666666666
+      ]
+    },
+    "chapter12": {
+      "trust_threshold": 0.8990674164279502,
+      "uninsured_utility": 9.774596669241483,
+      "envelope_test": {
+        "optimal_investment": 0.5491717032204377,
+        "finite_difference": -0.01751915995829023,
+        "analytic_envelope": -0.01751915995884325
+      },
+      "deductible_upgrade_aversion": 0.0023435935982267144,
+      "risk_neutral_upgrade": 20,
+      "posterior_example_mean": 0.5833333333333334
+    }
+  },
+  "scope": "Constructed examples in Chapters 9--12 only; numerical checks complement independent proofs and do not certify full-book completion."
+}

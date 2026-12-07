@@ -1,0 +1,136 @@
+\chapter[Markets and Organization]{Competition, Ownership, and Distribution}
+\label{ch:markets}
+
+Two contracts with the same premium need not deliver the same insurance. They can differ in exclusions, settlement effort, counterparty security, advice, renewal rights, and the ownership of unused funds. Competition takes place over this entire promise, although a price comparison often displays only one number.
+
+Market structure also changes who receives the gains from risk sharing. A supplier with market power can charge for the customer's willingness to escape risk. A mutual can return unused resources to its members, leaving them exposed to aggregate claims through the refund. An intermediary can improve matching while introducing a further incentive problem. The same loss and consumption model can describe each arrangement if its transfers and residual rights are made explicit.
+
+\section{Market power and the amount of coverage}
+
+Consider a single customer with known loss probability $p\in(0,1)$, loss $L>0$, and utility $u(c)=-\exp(-ac)$, where $a>0$. A credible contract pays $b\in[0,L]$ after a loss and charges premium $P$. There is no hidden action, asymmetric information, default, or variable claim-handling expense. The supplier is risk neutral and has a fixed service cost $k\geq0$ if a policy is sold. There is no capital friction.
+
+For residual loss $x$, define $M(x)=1-p+p\exp(ax)$. Expected utility with coverage is $-\exp[-a(w-P)]M(L-b)$. Equating it to uninsured utility gives the maximum acceptable premium
+\begin{equation}
+ v(b)=\frac{1}{a}\{\log M(L)-\log M(L-b)\}.
+ \label{eq:monopoly-reservation-premium}
+\end{equation}
+The absence of $w$ follows from the chosen constant-absolute-risk-aversion utility. It is not a general independence of insurance demand from wealth.
+
+A monopolist able to make a take-it-or-leave-it offer charges $v(b)$, with purchase at indifference or a limiting discount. Profit is $v(b)-pb-k$. Its derivative with respect to coverage is
+\begin{equation}
+ v'(b)-p
+ =\frac{p\exp(a(L-b))}{1-p+p\exp(a(L-b))}-p\geq0,
+ \label{eq:monopoly-coverage-derivative}
+\end{equation}
+strictly positive for $b<L$. Conditional on offering a policy, full coverage maximizes profit. The monopolist extracts the surplus through the premium rather than leaving inefficient residual risk.
+
+\begin{proposition}[Market power need not reduce coverage]
+Under the stated homogeneous, observable-risk, credible-payment assumptions, a take-it-or-leave-it monopolist offers full coverage if the customer's full-coverage risk premium covers the fixed service cost. Its price equals the full reservation premium. With free entry and the same technology, the break-even full-coverage price is $pL+k$ when trade is viable.
+\end{proposition}
+
+The result follows from inequality~\eqref{eq:monopoly-coverage-derivative} and the participation condition $v(L)\geq pL+k$. With competitive pricing $P=pb+k$, expected utility conditional on buying is also maximized by full coverage: the marginal transfer is actuarially fair and removes the remaining consumption gap. A positive fixed cost can prevent trade but does not add a marginal loading to each unit of indemnity.
+
+For $p=0.1$, $L=40$, and $a=0.03$, the full reservation premium is
+\[
+ v(40)=\frac{\log(0.9+0.1e^{1.2})}{0.03}\simeq6.954945.
+\]
+Expected claims are $4$. With $k=0$, a competitive supplier charges $4$ and the monopolist can obtain almost $6.954945$, offering the same full indemnity. The available margin before service cost is about $2.954945$. If the fixed service cost exceeds that amount, neither arrangement can offer a mutually acceptable full policy in this benchmark.
+
+Heterogeneous private types, costly marginal payments, effort incentives, limited capital, differentiated products, and restrictions on price discrimination can change the coverage result. The example establishes a diagnostic discipline: a claim that market power necessarily causes low coverage needs an additional mechanism.
+
+\section[Scale and Financial Capacity]{Scale economies and financial capacity}
+
+Large organizations can spread fixed costs. For $n$ identical policies, suppose full payments are credible and expected aggregate claims are $npb$. Let $F$ be an aggregate fixed operating cost, $k$ a cost per policy, and $K$ capital carrying an explicit expected financing wedge $\kappa K$. The break-even premium per policy is then
+\begin{equation}
+ P=pb+k+\frac{F}{n}+\frac{\kappa K}{n}.
+ \label{eq:scale-break-even}
+\end{equation}
+This is the expected-budget identity from Chapter~\ref{ch:fixed-promises} under its funding and participation assumptions. It is not a universal formula for an observed premium. If claims are not fully paid, expected actual payments replace promised claims, and quality must be valued too.
+
+Increasing $n$ reduces $F/n$. Its effect on $K/n$ depends on dependence and the security standard. Independent idiosyncratic fluctuations can diversify under a specified probability-of-shortfall rule. A common shock can leave required backing per policy substantial. A worst-case zero-default requirement can also prevent the familiar square-root reduction even for independent losses with full support. Organizational scale and diversification are therefore distinct sources of lower cost.
+
+Entry may be difficult when a supplier needs expertise, an installed claims network, or capital before collecting enough premiums to spread $F$. Concentration can arise alongside real economies. That observation does not establish that a concentrated market's prices or service are efficient. Assessing competition requires comparing costs, security, access, and rents at the relevant product and geographic level.
+
+A simplified capacity condition illustrates one channel for changing supply. If a regulator permits default probability at most $1-q$ for aggregate claims $B_n$, safe assets and no other costs imply a requirement of the form
+\begin{equation}
+ \overline K+\Pi\geq\operatorname{VaR}_q(B_n),
+ \label{eq:market-capacity-condition}
+\end{equation}
+where $\overline K$ is available capital and $\Pi$ collected premiums. A capital loss can make an unchanged portfolio and unchanged premium violate the condition. Raising capital, changing coverage, reducing exposures, buying reinsurance, or changing premiums are possible responses. A complete underwriting-cycle theory must also explain capital replenishment, expectations, demand, entry, and adjustment delays. The static inequality alone does not establish a cycle.
+
+\section{Who owns the residual?}
+
+The ownership form determines who receives the remainder after claims and who can be asked for more resources. It does not determine the physical distribution of losses.
+
+Consider a stylized mutual of $n$ identical members. Each pays $P$, there are no expenses or outside shareholders, and assets $A=nP$ earn a safe gross return of one. Let $B=\sum_iX_i$ and promise full indemnity. With equal-ranking claims, actual payments are $Y_i=\alpha X_i$, where $\alpha=\min\{1,A/B\}$ when $B>0$. A surplus is refunded equally, $R=(A-B)^+/n$. Member consumption is
+\begin{equation}
+ c_i=w-P-X_i+Y_i+R.
+ \label{eq:mutual-member-consumption}
+\end{equation}
+If the initial contribution is large enough that $A\geq B$ in every state, this reduces to
+\begin{equation}
+ c_i=w-\frac{B}{n}.
+ \label{eq:mutual-equal-sharing}
+\end{equation}
+For bounded losses $X_i\leq L$, a contribution $P=L$ is sufficient, although it ties up considerable resources. Full nominal indemnity plus a variable refund reproduces equal sharing of aggregate losses. The members retain aggregate risk through the refund.
+
+If assets can be exhausted, the refund vanishes and individual uncompensated losses remain. Additional assessments would change that allocation but require explicit rights, capacity, and participation assumptions. A mutual cannot be assumed to have unlimited collectible member wealth merely because its members are also owners.
+
+With a stock insurer, outside capital providers own the residual and absorb the first reduction in funded equity before limited liability shifts losses to policyholders. This can move risk away from customers, at a price. A mutual can also accumulate retained surplus or use permitted outside financing; a stock company can offer participating products. Legal labels alone therefore do not identify the ultimate risk bearers.
+
+A captive owned by an insured firm or group can organize retention, prevention, claims data, and access to external reinsurance. Premiums and claims transferred within the same consolidated group cancel from its total financial account. Extra protection for the group then requires an outside risk bearer, different financing access, or a real service improvement. The internal policy can still alter which unit has usable cash and which obligations have been committed; those rights must be distinguished from diversification outside the group.
+
+Hansmann's comparison of mutual and stock insurers is a classic reference on organizational form \cite{hansmann1985}. The statewise example here makes one limited point: returning the residual to policyholders changes the insurance allocation, even if the stated indemnity is identical.
+
+\section{Governance and the changing membership}
+
+Residual ownership creates governance questions. Managers may prefer growth, organizational survival, or private benefits over the objectives of those supplying funds. Shareholders can have incentives to increase asset risk after premiums have been collected. Members of a mutual can disagree over distributions, retained security, and the treatment of new entrants. Monitoring itself is costly.
+
+Intergenerational membership makes the allocation less transparent. Existing members may have financed a surplus that later members help use. A large distribution today reduces backing for tomorrow's obligations. Charging new members only current expected claims can give them access to accumulated protection without paying for it. Conversely, an entry charge can compensate existing contributors but deter beneficial participation. The relevant comparison tracks assets, liabilities, rights, and entry dates.
+
+These are extensions of the common resource constraint. Specify which constituency chooses investments and distributions, which claims it values, and what contractual restrictions apply. A theorem about shareholder incentives cannot automatically be applied to a member-controlled organization, and democratic ownership does not remove disagreements among members.
+
+\section[Distribution and Advice]{Distribution supplies information and creates incentives}
+
+An intermediary can identify exposures, compare exclusions, assess financial strength, assemble layers, negotiate placement, and help with claims. These services can reduce the cost of finding an appropriate risk bearer. An online comparison can perform part of the same task while omitting other dimensions. Cummins and Doherty analyze these functions and intermediary compensation, particularly in commercial property--casualty markets \cite{cumminsdoherty2006}.
+
+Compensation also affects advice. A minimal illustration compares two policies. Let $U_j$ be customer utility and $f_j$ the commission paid to an adviser for policy $j$. Suppose, as an explicit reduced objective, the adviser values $f_j+\eta U_j$ with $\eta>0$. It recommends policy $2$ over policy $1$ when
+\begin{equation}
+ f_2-f_1\geq\eta(U_1-U_2).
+ \label{eq:adviser-choice}
+\end{equation}
+The coefficient converts the customer's utility into the units of the adviser's objective. This constructed preference is not an empirical estimate or a universal description of advisers. It demonstrates how a fee difference can offset a customer-value difference. Reputation, repeat business, professional duties, and enforcement can change the objective and the result.
+
+A commission can also pay for real search or screening. A payment related to portfolio performance can reward useful risk selection while encouraging avoidance of expensive clients. The existence of a commission does not establish harm; the absence of an explicit commission does not establish costless unbiased advice. Compare the total price, service produced, available alternatives, and incentives at the margin.
+
+Distribution can affect selection. An employer or association may reduce acquisition costs and assemble a group before individuals learn their own risks. It may also exclude people outside employment, tie coverage to a job, or leave members exposed when they switch groups. A group boundary is an economic and institutional part of the pool, rather than a neutral packaging decision.
+
+\section[Underwriting and Investment Results]{Separating underwriting from investment results}
+
+For a simplified non-life book, measure premiums earned for coverage supplied in the period, capture claims incurred in the same period on a consistent net or gross basis, and allocate underwriting expenses. With undiscounted reserves on that basis, incurred claims are cash claim payments plus the change in outstanding claims reserves. This calculation includes development of earlier cohorts when measuring calendar-period results. A ratio useful for tracking underwriting is
+\[
+ \text{combined ratio}
+ =\frac{\text{incurred claims}+\text{underwriting expenses}}
+        {\text{earned premiums}} .
+\]
+In this convention, a ratio above one indicates an underwriting loss. Published ratios can use different expense categories and premium denominators. Comparing insurers or years requires checking their definitions first \cite{wernermodlin2016}.
+
+Suppose earned premiums are 100, paid claims are 60, outstanding reserves rise from 30 to 50, and underwriting expenses are 25. Incurred claims are 80, so the combined ratio is \(105\%\) and the underwriting loss is 5. Investment income of 8 leaves a positive total of 3 before other items. If adverse reserve development raises the ending estimate to 60, the ratio rises to \(115\%\) and the result becomes a loss of 7 without any change in current claim payments. A return on the investment portfolio can improve the total result while adding risk to the assets that back the underwriting book. Neither the combined ratio nor the total result describes the timing of cash or the severity of potential shortfalls.
+
+\section[Comparing Organizations]{Comparing organizations through actual protection}
+
+A useful comparison asks how each organization performs in ordinary states, stressed states, and renewal states. Who supplies capital? Who receives the residual? Who chooses claim settlement and investment risk? Who can leave, and on what terms? What information reaches a buyer before purchase?
+
+These questions connect market structure to the earlier chapters without requiring a separate theory for every legal form. Prices allocate the gains from sharing, ownership allocates the residual, and distribution affects information and access. Public policy adds another set of instruments and another set of funding constraints.
+
+\section{Exercises}
+\begin{BookExercises}
+\item\label{ex:markets-reservation} Derive $v(b)$ for constant absolute risk aversion. Explain why wealth disappears from this expression.
+\item\label{ex:markets-monopoly} Prove the full-coverage monopoly result. Calculate the full reservation premium and maximum fixed service cost for the numerical example.
+\item\label{ex:markets-scale} Derive equation~\eqref{eq:scale-break-even}. Explain why lower fixed cost per policy does not prove that common-risk capital per policy vanishes.
+\item\label{ex:markets-mutual} Derive member consumption under the fully backed mutual. For two members with losses $(0,40)$, $P=40$, and $w=100$, calculate refunds and consumptions.
+\item\label{ex:markets-default} Repeat the previous state with $P=10$ and no assessments. Identify who bears the exhausted-fund loss.
+\item\label{ex:markets-advice} Derive the adviser choice condition. Explain both a service benefit and an incentive concern associated with intermediary compensation.
+\item\label{ex:markets-cycle} Explain what the capital-capacity inequality can establish and what additional mechanisms a theory of underwriting cycles requires.
+\item\label{ex:markets-combined} Decompose the underwriting result and the result including investment income in the combined-ratio example. Explain why using paid instead of incurred claims would misread the reserve revision.
+\end{BookExercises}

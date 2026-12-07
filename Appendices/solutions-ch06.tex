@@ -1,0 +1,21 @@
+\section{Chapter 6: How much protection?}
+
+\paragraph{Exercise 6.1.}
+Since $dc_0/db=-q$ and $dc_1/db=1-q$, differentiation gives $-q(1-p)u'(c_0)+p(1-q)u'(c_1)$. At zero coverage, its nonpositive sign is the no-purchase condition for the concave objective. If $q\geq1$, no-loss consumption strictly falls with positive coverage and loss-state consumption weakly falls. With $0<p<1$ and increasing utility, every feasible positive purchase is worse than zero.
+
+\paragraph{Exercise 6.2.}
+Exponential utility has $u'(c_1)/u'(c_0)=e^{a(c_0-c_1)}=e^{a(L-b)}$. Equating it to $q(1-p)/[p(1-q)]$ gives the stated interior formula, clipped to $[0,L]$. The numerical result is $b\simeq31.622852391$ and $P\simeq3.952856549$. A negative unconstrained formula means that even the first unit of coverage is not worthwhile; a value above $L$ would be limited by the prohibition of overindemnification. For the stated positive loading, the solution is interior.
+
+\paragraph{Exercise 6.3.}
+At a fixed premium, initial resources after the premium are fixed and the indemnity budget is a single expected-value restriction. Its multiplier makes the Lagrangian separable across losses, allowing the best payment to be selected at each loss. Concavity makes that pointwise choice sufficient when its schedule meets the budget. The multiplier does not choose how much the household spends on insurance. Comparing the resulting feasible schedules across premiums is a separate outer optimization, including the zero-purchase alternative.
+
+\paragraph{Exercise 6.4.}
+For $d\in[0,20]$, minimizing $e^{0.03(7.5-0.25d)}[0.8+0.2e^{0.03d}]$ gives $e^{0.03d}=4/3$, hence $d\simeq9.589402415$. The log derivative is increasing through zero. For $d\in[20,60]$, premium is $0.0625(60-d)$ and the corresponding bracket is $0.8+0.15e^{0.6}+0.05e^{0.03d}$. Its log derivative is positive at $20$ and increasing thereafter, so that interval supplies no better point. Endpoint comparisons are consistent with the interior minimum.
+
+Expected indemnity is approximately $4.08212$. Multiplying it by $1.25$ gives a premium of approximately $5.10265$. The proportional fraction with the same expected indemnity is $\gamma\simeq0.680353253$. Expected utility is approximately $-0.061890908$ for the deductible and $-0.062119185$ for proportional insurance. The less negative value is preferable. Comparing utility numbers is legitimate here because the same person's same utility function is used for both policies.
+
+\paragraph{Exercise 6.5.}
+Log differentiation of $u'(c)=\eta[1+g'(I)]$ with $c'=I'-1$ gives $a(c)(1-I')=[g''/(1+g')]I'$. Solving gives the stated slope. For $g(I)=hI^2/2$, the additional term is $h/(1+hI)>0$, so $0<I'<1$ on a positive interior insured region. At the boundary $I=0$, a one-sided inequality, not this equality, determines whether payment should begin. Feasible payment bounds and the premium budget also remain necessary.
+
+\paragraph{Exercise 6.6.}
+At $q=p$, an interior optimum requires $u_1'(c_1)=u_0'(c_0)$, so $2/c_1=1/c_0$ and $c_1=2c_0$. But $b\leq L$ implies $c_1\leq c_0$. The desired relation cannot be attained with positive consumption in this restricted policy family. The fair-price utility derivative is positive throughout the family, so full financial indemnity is the upper-bound optimum. It does not equalize the two state-dependent marginal utilities.

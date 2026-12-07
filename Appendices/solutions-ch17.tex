@@ -1,0 +1,29 @@
+\section[Chapter 17: Reinsurance]{Chapter 17: Reinsurance and capital-market risk transfer}
+
+\paragraph{Exercise 17.1.}
+After the ceded premium, primary assets are $A_P=K+\Pi-Q_R\geq0$. Adding actual recovery gives available resources $A_P+Z_R$. With the stated single rank, no extra costs and claims $B$, actual payment is their minimum. Only if the recovery equals $J(B)$ and is usable at the primary payment date can funding be analyzed as $A_P$ against retained claims $B-J(B)$. A credit-impaired recovery leaves a larger net burden; a delayed recovery creates a separate cash constraint even if its ultimate value is secure. The ceded premium cancels on consolidation with the reinsurer rather than creating aggregate resources.
+
+\paragraph{Exercise 17.2.}
+For gross losses $(50,150,300)$, half quota share pays $(25,75,150)$ and leaves $(25,75,150)$. Unlimited stop loss above $100$ pays $(0,50,200)$ and leaves $(50,100,100)$. A $100$ layer above $100$ pays $(0,50,100)$ and leaves $(50,100,200)$. The limited layer stops paying additional units once gross loss exceeds $200$, so the primary's retained exposure then grows again. The compared schedules do not necessarily have the same price or expected recovery.
+
+\paragraph{Exercise 17.3.}
+Two distinct $20$ events each fall below a $30$ occurrence attachment and produce zero recovery. One $40$ event produces $10$. An aggregate $30$ attachment instead sees total loss $40$ in either case and pays $10$, subject to its other terms. An annual cap can exhaust across several events, and reinstatement can restore a used layer under specified conditions and premiums. Without the aggregation period, event definition, limits and reinstatement rules, a list of total losses does not determine the ceded payoff.
+
+\paragraph{Exercise 17.4.}
+At a feasible fixed mean ceded benefit, use multiplier $\eta$ and minimize $H(B-J)+\eta J$ state by state over $0\leq J\leq B$. Strict convexity gives $H'(B-J)=\eta$ when interior. Let $d$ solve $H'(d)=\eta$; enforcing the bounds gives $J=0$ for $B\leq d$ and $J=B-d$ above it. The expected-budget condition determines $d$, with boundary cases of no or complete cession. Pointwise minimization plus the common mean makes the integrated comparison global. Choosing the mean budget requires valuing the premium and remaining financing cost. If recoveries fail in tail states, the true retained loss is $B-\gamma_RJ$, so the original pointwise condition no longer describes the same problem.
+
+\paragraph{Exercise 17.5.}
+Without reinsurance, $\E B=12$ and full funding requires $K+\Pi=300$. Investor participation implies $\Pi=12+0.02K$, yielding $K=288/1.02\simeq282.352941176$ and $\Pi\simeq17.647058824$. Terminal equity is $(300,200,0)$ and has expectation $288=1.02K$; all three claim amounts are funded.
+
+With the quoted treaty, recovery is $(0,0,200)$ with mean $2$. Retained claims are $(0,100,100)$. Equations $K+\Pi-2.5=100$ and $\Pi=12.5+0.02K$ give $K=90/1.02\simeq88.235294118$ and $\Pi\simeq14.264705882$. Before recovery assets are $100$; after recovery they are $(100,100,300)$. Equity is $(100,0,0)$, expectation $90=1.02K$. Primary payments equal $(0,100,300)$ in every state.
+
+The reinsurer has capital $197.5$ plus premium $2.5$, total assets $200$, sufficient for its maximum promise. Equity is $(200,200,0)$, expectation $198$. The implied excess rate is $(198-197.5)/197.5\simeq0.002531646$. On consolidation, the two institutions hold $300$; the ceded premium is counted only once as a transfer between them. The comparison assumes the treaty is offered, the lower backing cost is feasible, and policyholders accept the resulting price.
+
+\paragraph{Exercise 17.6.}
+With reinsurer friction $0.02$, full backing requires capital $K_R=200-Q_R$ and premium $Q_R=2+0.02K_R$. Hence $Q_R=6/1.02\simeq5.882352941$ and $K_R\simeq194.117647059$. Primary capital remains $90/1.02\simeq88.235294118$ because its retained maximum and expected retained claims are unchanged. Its premium is $10+Q_R+0.02K\simeq17.647058824$, equal to direct full funding. Combined capital is $282.352941176$, also equal to direct funding. Both residual participation conditions and all statewise payments hold. A gain requires changing financing frictions, diversifying exposures or security constraints, or adding a real service or information benefit. Additional transaction costs can instead make cession more expensive.
+
+\paragraph{Exercise 17.7.}
+With primary assets $100$ and only $100$ of recovery in the tail, payments are $(0,100,200)$. The missing payment is $100$ in the one-percent state, or $1$ in expectation. Recovery of the promised ceded layer is $100/200=0.5$ conditional on the $300$ event; primary policyholders receive $200/300=2/3$ of their gross claim there. A recovery ratio assigned to periods with no ceded claim can approach one without describing the performance of the layer in the only state in which it is needed. The conditioning event and denominator must be stated.
+
+\paragraph{Exercise 17.8.}
+Sponsor payment plus investor payment equals $J_T+M+Q_R-J_T=M+Q_R$ statewise. Under safe return one and $\E m=1$, the investor's priced payoff is $M+Q_R-\E[mJ_T]$. Equality with the initial contribution $M$ gives $Q_R=\E[mJ_T]$, before additional costs. Basis risk can arise when an earthquake's measured regional intensity misses severe losses in the sponsor's particular book. Collateral risk arises if assets held to fund an otherwise valid trigger lose value or cannot be accessed. The event loss borne by investors through a reduction of the promised funded payoff is the intended transfer of insurance risk, not itself basis or collateral failure.

@@ -1,0 +1,138 @@
+\chapter[Long-Term Contracts]{Long-Term Contracts and Generations}
+\label{ch:long-term}
+
+A promise to renew insurance is valuable when a bad history would otherwise make renewal expensive. The promised benefit arrives before the next accident: it preserves access to a favorable price after an unfavorable change in risk. Financing that price requires resources collected from other histories or from earlier dates.
+
+The obstacle is that the favorable histories need not remain. A customer whose risk falls can buy elsewhere. The supplier must make its future promise credible while offering terms that the customer will voluntarily accept along the way. A two-period example reveals why protection, saving, and commitment cannot be separated by looking only at the first premium.
+
+\section{Insuring the event and the future price}
+
+There are two coverage periods, indexed $0$ and $1$. Wealth available for consumption is $100$ in each period before premiums and losses. Utility is the sum of the logarithms of period consumption. The loss is $40$ when an accident occurs. The first-period probability is $0.05$, so expected claims are $2$.
+
+Before second-period coverage is purchased, a public signal reveals a new risk type. With probability $0.8$, the customer is low risk with expected claims $2$. With probability $0.2$, the customer is high risk with expected claims $10$. This signal distribution is fixed and is not changed by insurance. Full coverage is credible. Interest, expenses, and capital costs are zero; sufficient backing is assumed available. The exercise isolates intertemporal expected budgets and voluntary renewal, rather than supplying a new finite-pool solvency theorem.
+
+Competitive spot coverage costs $2$ initially and either $2$ or $10$ subsequently. Each period's accident is fully insured, but second-period consumption is $98$ or $90$. Expected total utility is
+\begin{equation}
+ U_{\mathrm{spot}}=1.8\log98+0.2\log90\simeq9.15290340.
+ \label{eq:spot-dynamic-utility}
+\end{equation}
+The uninsured event risk has been replaced by risk over the price of being insured.
+
+\section{A promise with voluntary renewal}
+
+Suppose the supplier commits to offer the same full-coverage renewal premium $r$ to both types. The initial premium is $P_0$. Customers may leave freely at renewal and buy fair spot coverage. Restrict attention first to contracts that retain both types, with indifference resolved in favor of staying. The low type's renewal constraint is
+\begin{equation}
+ r\leq2.
+ \label{eq:low-renewal-constraint}
+\end{equation}
+The high type then also stays. Expected second-period claims are $0.8(2)+0.2(10)=3.6$. A zero-profit lifetime budget requires
+\begin{equation}
+ P_0+r=2+3.6=5.6.
+ \label{eq:renewal-lifetime-budget}
+\end{equation}
+The customer chooses the feasible timing of this total cost. Substituting $P_0=5.6-r$ gives
+\[
+ U(r)=\log(94.4+r)+\log(100-r).
+\]
+Without the renewal constraint this strictly concave expression is maximized at $r=2.8$. On $0\leq r\leq2$, it is increasing. The best common-renewal contract retaining everyone is therefore
+\begin{equation}
+ P_0=3.6,\qquad r=2.
+ \label{eq:frontloaded-contract}
+\end{equation}
+It collects $1.6$ more than first-period expected claims. Those funds finance the high type's expected renewal shortfall: $0.2(10-2)=1.6$. They are not distributable first-period profit if the renewal obligation remains.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{Figures/renewal-funding.pdf}
+\caption[Prefunding a renewal promise]{The initial premium of 3.6 covers expected first-period claims of 2 and prefunding of 1.6. In the second period the common premium is 2. Only the high-risk renewal has a funding gap. Its gap of 8 occurs with probability 0.2. All amounts are per initial member.}
+\label{fig:renewal-funding}
+\end{figure}
+
+Figure~\ref{fig:renewal-funding} follows the expected financing of that obligation. The reserve must still be held in assets that can meet actual payments.
+
+Total utility becomes
+\begin{equation}
+ U_{\mathrm{GR}}=\log96.4+\log98\simeq9.15347368,
+ \label{eq:gr-dynamic-utility}
+\end{equation}
+slightly above the spot arrangement. These constructed utility levels are not estimates of a real market's welfare gain. They demonstrate that moving some resources forward can remove reclassification risk while respecting free exit.
+
+\begin{proposition}[A constrained renewal optimum]
+Within the stated class of fully insured, common-renewal, all-retained contracts, the lifetime budget and voluntary renewal imply that $(P_0,r)=(3.6,2)$ maximizes the customer's expected utility. It does not establish optimality over arbitrary contingent payments, saving opportunities, or contracts allowing selective exit.
+\end{proposition}
+
+The qualification matters. A liquidity-constrained customer may be unable to pay $3.6$ initially. Different wealth profiles, discounting, signal probabilities, or supplier financing costs change the preferred timing. If individual saving and borrowing are available, they must be included in the choice set before claiming that any premium profile uniquely determines consumption.
+
+\section[Why Level Premiums Can Fail]{A level premium can lose its funding base}
+
+If both sides could commit to two payments, a level premium of $2.8$ would satisfy the lifetime budget and smooth consumption at $97.2$. It yields $2\log97.2\simeq9.15354142$. But after a favorable signal the customer can buy equivalent coverage for $2$. The level contract violates voluntary renewal.
+
+Keeping the initial payment $2.8$ while allowing low types to leave does not repair the budget. The initial surplus is $0.8$. Only high types renew, creating an expected second-period deficit of $0.2(10-2.8)=1.44$. The arrangement lacks $0.64$ in expectation. A premium computed using everyone else's future contributions cannot survive their exit unchanged.
+
+A level payment $x$ with low types leaving can instead balance at
+\begin{equation}
+ (x-2)+0.2(x-10)=0,\qquad x=\frac{10}{3}.
+ \label{eq:selective-renewal-level}
+\end{equation}
+The low type then pays $2$ to a different insurer in the second period, and the high type pays $10/3$ to the incumbent. This is feasible within its specified exit pattern, but retains variation in second-period premiums and does not prove a global contractual optimum. The condition $2<x<10$ confirms the assumed exit choices.
+
+Front-loading is a response to one-sided commitment: a supplier promises future terms while customers retain an option to depart. The literature on guaranteed renewability and dynamic life-insurance contracts studies this connection \cite{pauly1995,hendellizzeri2003}. An initial payment can buy a valuable future right, so comparing first-year premiums alone mismeasures the cost of the same horizon of protection.
+
+\section{Protection that follows the customer}
+
+There is another implementation of the all-retained example. Sell first-period full coverage at its expected cost $2$ and a separate public-signal payment $H_\theta$ for the next period:
+\begin{equation}
+ H_L=0,\qquad H_H=8.
+ \label{eq:portable-health-status-payment}
+\end{equation}
+Its expected cost is $1.6$, so the total initial premium is again $3.6$. At date $1$, the customer buys spot insurance from any available supplier. The net second-period cost is $2$ for the low type and $10-8=2$ for the high type. Consumption is the same as under the common-renewal contract.
+
+This equivalence requires the future type to be publicly verifiable, the transfer to be collectible, and spot coverage to be available at the specified price. The $8$ is real funded compensation, not a rule that commands an unwilling supplier to charge $2$. A payment indexed to an inadequate measure of future costs leaves basis risk. Unknown future treatments, new prices, disputed diagnoses, and private information can make the necessary state description much harder.
+
+Cochrane's analysis of time-consistent health insurance develops the idea of protecting against premium increases through a payment that enables later purchase \cite{cochrane1995}. The two-type illustration here is deliberately narrower. It demonstrates the accounting and portability mechanism without asserting that verifiability, selection, or contracting costs disappear in an actual system.
+
+\section[Reserves and Exit Rights]{Reserves, surrender, and changing generations}
+
+A renewal obligation belongs on the liability side. The $1.6$ collected ahead of expected current claims must be held or otherwise backed against future performance. An accounting surplus computed without the renewal promise would overstate free resources. If assets lose value or claim costs rise, a positive early cash balance does not guarantee that the promise remains affordable.
+
+Exit rights determine who owns those resources. An unconditional refund of all prefunding to a departing low-risk customer may leave too little for the high-risk customers who stay. A refusal to refund any amount can discourage beneficial switching and create dependence on the incumbent. A portable transfer can preserve some protection without the same lock-in, but its amount must be defined and funded. There is no refund rule that can allocate the same assets twice.
+
+The survival of the supplier also matters. A renewal option against an insolvent firm may be worth less precisely when the customer can no longer obtain cheap replacement coverage. A guarantee scheme that only reimburses a past claim may leave the future renewal right unprotected. Policy continuation, portfolio transfer, and lump-sum compensation address different losses. Their adequacy must be assessed against the contract's remaining state-contingent benefits.
+
+Real guaranteed-renewable arrangements can permit changes in premiums for a class while restricting changes based on an individual's new risk. This distinction separates individual reclassification protection from a guarantee against all aggregate cost growth. Any specific legal entitlement depends on the jurisdiction and contract; the model here defines its own renewal promise explicitly.
+
+\section{Sharing across generations}
+
+Long horizons also allow transfers between cohorts. Consider a stylized pay-as-you-go system with one working period and one retirement period, no premature mortality, and no assets. There are $n_t$ young workers with income $y_t$ each. A contribution rate $\tau$ raises $\tau n_ty_t$, paid immediately to the old. A member of cohort $t$ receives next period
+\begin{equation}
+ b_{t+1}=\frac{\tau n_{t+1}y_{t+1}}{n_t}.
+ \label{eq:payg-cohort-benefit}
+\end{equation}
+Relative to the individual's contribution $\tau y_t$, the gross benefit ratio is
+\begin{equation}
+ \frac{b_{t+1}}{\tau y_t}
+ =\frac{n_{t+1}y_{t+1}}{n_ty_t}.
+ \label{eq:payg-growth-ratio}
+\end{equation}
+It reflects growth of the contribution base. It is not a return earned by an investment portfolio. The promise depends on future contributors and rules, not on securities already owned by the cohort.
+
+For population growth of $1\%$ and income growth of $2\%$, this ratio is $1.01(1.02)=1.0302$. With a $2\%$ population decline and $1\%$ income growth it is $0.98(1.01)=0.9898$. These hypothetical calculations do not rank systems by welfare. Risk, redistribution, survival, labor responses, the initial old generation's benefit, and the costs of transition all matter.
+
+Funded systems hold claims on future production through assets; pay-as-you-go systems rely directly on future contributions. Both ultimately depend on what the economy can produce and what rules allocate it. A funded account can be exposed to market and longevity risk. A contribution-financed promise can be exposed to demographic, wage, and political risk. Intergenerational insurance can redistribute aggregate shocks across cohorts, but those cohorts' participation and future resources impose constraints.
+
+\section{The object of the long-term promise}
+
+A useful long-term contract specifies which changes it absorbs. It may insure the realized loss, a change in individual risk, an increase in the general price of care, long survival, or some combination. Each creates a different contingent liability. A product described only as permanent insurance leaves the crucial allocation unresolved.
+
+The common model remains a budget across states and dates. Learning changes the states, free exit adds participation constraints at intermediate dates, and commitment determines which transfers can survive those constraints. The next chapter adds the organizations that choose, distribute, and govern these promises.
+
+\section{Exercises}
+\begin{BookExercises}
+\item\label{ex:long-budget} Derive the lifetime budget and the low-type renewal constraint in the two-period example. Explain why the $1.6$ early surplus is not free profit.
+\item\label{ex:long-optimum} Maximize customer utility within the all-retained common-renewal class. Compare its utility with spot coverage and bilateral commitment.
+\item\label{ex:long-level} Calculate the funding gap for the level premium $2.8$ when low types leave. Find the level premium that balances under selective renewal and verify its exit pattern.
+\item\label{ex:long-portability} Show how the state-contingent payment $(0,8)$ reproduces the common-renewal allocation. Name three conditions needed for the equivalence.
+\item\label{ex:long-refund} Explain why promising the same prefunded assets both as exit refunds and as backing for those who remain can violate feasibility. How might a portable risk-related transfer differ?
+\item\label{ex:long-payg} Derive the contribution-base growth ratio. Compute it for the two hypothetical growth scenarios. Explain why it is not an asset return.
+\item\label{ex:long-aggregate} Distinguish individual guaranteed renewability, protection against aggregate claim-cost inflation, and a fixed nominal premium. Which risks remain with customers and suppliers in each case?
+\end{BookExercises}

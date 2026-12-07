@@ -1,0 +1,117 @@
+\chapter[Solutions: Foundations]{Solutions to the Foundational Exercises}
+\label{app:solutions-foundations}
+
+These solutions use the assumptions stated in each exercise. Numerical values are rounded only at the end of the calculation. An inequality or a participation conclusion should be checked using unrounded quantities when the difference is small.
+
+\section{Chapter 1: Risk and the value of insurance}
+
+\paragraph{Exercise 1.1.}
+With logarithmic utility, the certainty equivalent is
+\[
+ \CE=\exp(0.9\log100+0.1\log60)=100^{0.9}60^{0.1}
+ \simeq95.02002.
+\]
+Expected consumption is $96$, so the risk premium is approximately $0.97998$, and the largest full-insurance premium is $4.97998$. At each positive consumption level, logarithmic absolute risk aversion $1/c$ exceeds square-root absolute risk aversion $1/(2c)$. The larger reservation premium is consistent with that comparison. These utility functions are being compared on the same initial wealth and loss, not by comparing their utility numbers.
+
+\paragraph{Exercise 1.2.}
+If $u(\CE)=\E[u(c)]$, then
+\[
+ a u(\CE)+d=a\E[u(c)]+d=\E[a u(c)+d].
+\]
+Strict monotonicity makes the same certainty equivalent unique for the transformed utility. The reservation premium is a function of that certainty equivalent, so it is unchanged. For a nonlinear increasing transformation $g$, generally $\E[g(u(c))]\neq g(\E[u(c)])$. For example, take $u(c)=c$ on positive consumption and $g(x)=\sqrt{x}$. Linear utility is indifferent between a random consumption and its mean; the square-root transformation strictly prefers the mean for a nonconstant lottery. Ordinal transformations that preserve choices under certainty need not preserve expected-utility choices.
+
+\paragraph{Exercise 1.3.}
+For $u(c)=-e^{-ac}$, full insurance gives utility $-e^{-a(w-P)}$. Indifference to the uninsured lottery requires
+\[
+ -e^{-aw}e^{aP}=-e^{-aw}\E[e^{aX}],
+\]
+so $P^{\max}=a^{-1}\log\E[e^{aX}]$. The expectation must be finite. For a binary loss, let $H=1-p+pe^{aL}$. Then
+\[
+ \frac{\partial P^{\max}}{\partial p}=\frac{e^{aL}-1}{aH}>0,
+ \qquad
+ \frac{\partial P^{\max}}{\partial L}=\frac{pe^{aL}}{H}>0.
+\]
+For $0<p<1$ and $L>0$, the derivative with respect to $L$ is a number between $p$ and $1$. A larger loss raises the value of full protection by more than its expected-loss contribution, while its increase cannot exceed the full increase in the loss. Exponential utility is defined on all real consumption; bounded binary losses automatically satisfy integrability.
+
+\paragraph{Exercise 1.4.}
+Power utility has $u'(c)=c^{-\gamma}$ and $u''(c)=-\gamma c^{-\gamma-1}$, giving $-cu''/u'=\gamma$. For $\gamma\neq1$, multiplying all consumption by $t>0$ multiplies utility by $t^{1-\gamma}$, a positive factor. For logarithmic utility it adds $\log t$. Either transformation preserves lottery rankings. Hence the certainty equivalent scales by $t$, and so does $P^{\max}=w-\CE(w-X)$. Positive consumption and finite expected utility are required.
+
+\paragraph{Exercise 1.5.}
+Expected final consumption with the policy is $w-P-pL+prL$. Without the policy it is $w-pL$. A risk-neutral household is indifferent when $P=prL$ and accepts a lower premium. The largest acceptable premium is therefore $prL$. Using $pL$ prices the promised payout as if it were the actual payout. The conditional payment probability $r$ must be used; an unrelated unconditional probability of insurer survival need not equal it.
+
+\paragraph{Exercise 1.6.}
+For example, let $u_0(c)=\log c$ and $u_1(c)=2\log c$ for $c>0$. At equal consumption, marginal utility in state 1 is twice that in state 0. A resource-allocation rule that equalizes appropriately weighted marginal values will generally assign different consumption to the states. The factor 2 represents state dependence within one person's preferences; it must not be interpreted as a comparison of arbitrary utility scales between different people. Money alone cannot determine this preference specification.
+
+\section{Chapter 2: Sharing risk in a collective}
+
+\paragraph{Exercise 2.1.}
+Uninsured expected consumption is $96$, its variance is $144$, and expected logarithmic utility is $0.9\log100+0.1\log60\simeq4.55409$. Under equal sharing the consumption outcomes are $100$, $80$, and $60$ with probabilities $0.81$, $0.18$, and $0.01$. Expected consumption remains $96$, variance becomes $72$, and expected logarithmic utility is
+\[
+ 0.81\log100+0.18\log80+0.01\log60\simeq4.55990.
+\]
+The two states in which exactly one household has a loss permit a transfer from a high-consumption household to a low-consumption household. There is no redistribution in the neither-loss or both-loss states. For an individual the expected-utility improvement comes from averaging the benefits and costs of the transfer across the two asymmetric states.
+
+\paragraph{Exercise 2.2.}
+Here $pL=4$ and $L^2p(1-p)=144$. The means and standard deviations are
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$n$ & $\E[S]$ & $\operatorname{sd}(S)$ & $\E[\bar X]$ & $\operatorname{sd}(\bar X)$\\
+\midrule
+1 & 4 & 12 & 4 & 12\\
+10 & 40 & $12\sqrt{10}$ & 4 & $12/\sqrt{10}$\\
+100 & 400 & 120 & 4 & 1.2\\
+\bottomrule
+\end{tabular}
+\end{center}
+Total variation grows with the number of exposures, while dividing the total among $n$ people reduces each person's share of that variation. The means scale in the same way: the total mean grows with $n$, while the per-member mean stays at $4$.
+
+\paragraph{Exercise 2.3.}
+The probabilities of zero, one, and two losses are $0.7125$, $0.275$, and $0.0125$. Equal sharing gives each member expected utility
+\[
+ 0.7125\sqrt{100}+0.275\sqrt{80}+0.0125\sqrt{60}
+ \simeq9.68150.
+\]
+Uninsured utilities are approximately $9.88730$ for the low risk and $9.43649$ for the high risk. The low risk refuses and the high risk accepts.
+
+The expected loss per member is $6$. Own expected losses are $2$ and $10$, so the balancing constants are $d_1=4$ and $d_2=-4$. Consumptions become $(104,84,64)$ for the low risk and $(96,76,56)$ for the high risk across the three aggregate states. Expected utilities are approximately $9.88652$ and $9.47198$. The high risk still gains, but the low risk remains slightly worse off. Preserving expected consumption is not enough: this particular equal exposure to aggregate uncertainty imports substantial risk from the high-risk member. Different risk shares or a further balancing payment may support a mutually acceptable arrangement. The exercise deliberately shows why the symmetric participation theorem cannot be extended by assertion.
+
+\paragraph{Exercise 2.4.}
+Risk tolerances are $50$ and $25$, so the efficient aggregate-loss shares are $2/3$ and $1/3$. A rise in total loss of $30$ reduces consumptions by $20$ and $10$. In the exponential case, the logarithm of weighted marginal utility is $\log(\lambda_i a_i)-a_ic_i$. Welfare weights shift the constant term. The response to a change in aggregate resources is determined by $1/a_i$, so it is independent of those shifts when no constraints bind.
+
+\paragraph{Exercise 2.5.}
+In the first-only loss state of the two-household example, the second household must transfer $20$ and would prefer to retain it if refusal had no consequences. Enforceable transfers are an explicit assumption of the baseline. A legally enforceable contribution contract can change the consequences of refusal. Alternatively, a continuing mutual relationship can make exclusion from future valuable protection costly enough to sustain contributions, provided the relevant incentive condition holds. Neither mechanism is automatic: legal collection has costs, and repeated cooperation depends on future gains and credible sanctions.
+
+\paragraph{Exercise 2.6.}
+For either state, the resource constraint is identical. With fixed weights, state-independent utilities, and strictly concave objective, the unique maximizer of the same statewise problem is identical. Different state probabilities multiply the whole objective within a state and do not change this argument when beliefs are shared. Private information about losses can restrict the implementable transfers. State-dependent utility can change the objective. Binding contribution constraints or nontransferable goods can also make the identity of the originally affected person relevant.
+
+\section{Chapter 3: The limits of pooling}
+
+\paragraph{Exercise 3.1.}
+The sum of individual variances is $n\sigma^2$, and the ordered sum of off-diagonal covariance terms is $n(n-1)\rho\sigma^2$. Dividing by $n^2$ gives $\sigma^2[\rho+(1-\rho)/n]$. With the stated numbers, this is $144(0.1+0.9/100)=15.696$, giving standard deviation approximately $3.96182$. Effective size is $100/(1+99\times0.1)\simeq9.17431$. Equal variance does not imply equal default probabilities or tail losses, so this number is not a full substitute for a joint model.
+
+\paragraph{Exercise 3.2.}
+The conditional expectation of average loss is $\mu(Z)$ and its conditional variance is $v(Z)/n$. Total variance is the expected conditional variance plus the variance of the conditional expectation. For the example it is $1600(0.08/n+0.01)$, giving variances $144$, $28.8$, and $17.28$ at sizes $1$, $10$, and $100$. The limiting variance is $16$; limiting standard deviation is $4$. The common environment remains uncertain.
+
+\paragraph{Exercise 3.3.}
+Let $N\sim\operatorname{Binomial}(n,0.1)$. The smallest integers with $\Prob(N\leq k)\geq0.99$ are $k=1,4,18$ for $n=1,10,100$. Since $S=40N$, claim quantiles are $40,160,720$ and total buffers are $36,120,320$. At those funds, the shortfall probabilities are $\Prob(N>k)$: zero for $n=1$, approximately $0.001635$ for $n=10$, and approximately $0.004581$ for $n=100$. Discreteness makes the constraint slack: the next smaller claim threshold may violate the criterion even though the chosen one is substantially safer than the target. These probabilities are calculated by exact binomial summation.
+
+\paragraph{Exercise 3.4.}
+The variance of average loss is $144/n$. With $\delta=2$, Chebyshev gives probability at most $36/n$. Thus $n\geq3600$ is sufficient for the upper bound to be at most $0.01$. This is a conservative sufficient condition. It uses only a variance and does not exploit the bounded binary distribution or its specific tail probabilities.
+
+\paragraph{Exercise 3.5.}
+Independence removes all off-diagonal covariances, leaving $\sum_i h_i^2\sigma^2$. One hundred equal weights give effective size $100$. A weight $1/2$ and one hundred weights $1/200$ give
+\[
+ \sum_i h_i^2=\frac14+100\left(\frac1{200}\right)^2=0.2525,
+\]
+and effective size approximately $3.96040$. If variances differ, the full expression is $\sum_i h_i^2\sigma_i^2$; weights and policy counts alone no longer determine it.
+
+\paragraph{Exercise 3.6.}
+Let $H$ select a common draw with probability $\rho$. In that branch every indicator equals a Bernoulli variable of probability $p$. In the other branch they are independent Bernoulli variables of the same probability. Each marginal mean is $p$. For $i\neq j$,
+\[
+ \E[D_iD_j]=\rho p+(1-\rho)p^2,
+\]
+so covariance is $\rho p(1-p)$ and correlation is $\rho$ when $0<p<1$. A mixture of two explicitly defined probability distributions is a probability distribution for every mixing weight in $[0,1]$. Thus the whole vector is jointly feasible, not merely its pairwise moments.
+
+\paragraph{Exercise 3.7.}
+Under independence and $0<p<1$, $N=n$ has positive probability $p^n$. Full reimbursement in that state requires funds at least $nL$, and this amount also suffices in every other state. Subtracting fair premiums $npL$ gives $K\geq n(1-p)L$. If at most $m$ members can have losses, the corresponding maximum claim is $mL$, and zero-default backing requires $K\geq\max\{0,mL-npL\}$, assuming the premium still equals expected loss per member. The distribution's support, not only its mean or variance, determines the worst feasible claim.

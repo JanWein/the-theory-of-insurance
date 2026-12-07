@@ -1,0 +1,148 @@
+\chapter[Public Insurance and Protection]{Public Insurance and the Protection of Policyholders}
+\label{ch:public}
+
+A public authority can require participation, subsidize premiums, supply insurance, regulate private promises, or help maintain coverage when a supplier fails. These interventions address different constraints. A mandate changes membership. A subsidy changes who pays. A capital requirement changes backing. A guarantee scheme changes the allocation after institutional failure. Treating them as one instrument obscures both their benefits and their costs.
+
+The public sector can reach resources and enforce transfers that a voluntary private pool cannot. It must still obtain those resources from people, firms, assets, or future tax bases. Its comparative advantage is institutional capacity, not exemption from the resource constraint. This chapter uses the common model to separate risk sharing, redistribution, incentives, and credible protection.
+
+\section{Compulsory membership and redistribution}
+
+Consider full credible coverage for a fixed loss $40$. A fraction $0.8$ of the population has loss probability $0.05$, and a fraction $0.2$ has probability $0.25$. Risks and population weights are known. With no expenses, expected claims per person are
+\[
+ 0.8(2)+0.2(10)=3.6.
+\]
+A compulsory common premium $3.6$ finances these claims in expectation. Relative to individually fair prices, low risks contribute $1.6$ more and high risks $6.4$ less. The weighted transfers balance: $0.8(-1.6)+0.2(6.4)=0$.
+
+Compulsion can preserve this pool when low risks would reject the common price. It does not establish that each known type benefits relative to every alternative. An evaluation before anyone knows their type can favor protection against becoming high risk; an evaluation after types are known identifies both contributors and recipients. Income differences, welfare weights, and the value assigned to access affect the social judgment.
+
+The expected claim budget also leaves the funding of aggregate fluctuations unresolved. A finite pool with deterministic premiums needs a residual bearer or state-contingent contributions. A public promise can use reserves, taxes, borrowing, or an explicit contingent rule, but the mechanism must be specified. Mandatory membership alone does not pay a catastrophe claim.
+
+A subsidy can create a related allocation without a common gross premium. Suppliers might charge risk-related prices while a public transfer reduces selected customers' net costs. This can preserve pricing information while separating redistribution from the supplier's tariff. It also requires a tax base and a definition of eligibility. Whether it outperforms a common premium depends on administration, behavior, selection, and distribution.
+
+\section[Public Coverage and Incentives]{The public insurer faces behavior too}
+
+Public insurance can reduce exposure to unemployment, disability, illness, and other states in which income and marginal utility differ. Some of these risks are affected by behavior, and some are difficult to verify. The authority's ability to mandate participation does not remove those incentive constraints.
+
+A small model makes the tradeoff precise. There is a large population of identical atomistic individuals. Employment yields income $100$, unemployment income $60$. Effort $e\in[0,0.3]$ reduces the unemployment probability to $p(e)=0.3-e$ and costs $e^2$ units of utility. Insurance pays benefit $b\geq0$ only when unemployed and collects tax $\tau$ only when employed. There is no saving, private insurance, administrative cost, or general-equilibrium wage response. Aggregate fluctuations are suppressed in this benchmark, so the expected budget is the funding rule.
+
+Let $c_E=100-\tau>0$ and $c_U=60+b$. Individuals take $b$ and $\tau$ as given when choosing effort:
+\begin{equation}
+ \max_{0\leq e\leq0.3}
+ [1-p(e)]\log c_E+p(e)\log c_U-e^2.
+ \label{eq:social-effort-choice}
+\end{equation}
+The objective is strictly concave in $e$. An interior optimum satisfies
+\begin{equation}
+ 2e=\log(c_E/c_U).
+ \label{eq:social-effort-ic}
+\end{equation}
+Boundary choices use the corresponding one-sided inequalities. The atomistic assumption is essential: a single person's extra effort does not change the tax charged to the entire population.
+
+Balanced public funding requires
+\begin{equation}
+ (1-p)\tau=pb,\qquad \tau=\frac{pb}{1-p},
+ \label{eq:social-budget}
+\end{equation}
+where $p$ is the probability induced by the actual benefit and balanced tax. Effort, probability, and tax must be solved jointly. Holding a favorable effort level fixed after changing benefits would overstate what the policy implements.
+
+\section[The Marginal Insurance Tradeoff]{A marginal welfare calculation}
+
+Let $e(b)$ and $p(b)$ describe an interior equilibrium branch. The authority values the same expected utility as individuals, including effort cost. Differentiating the balanced tax gives
+\begin{equation}
+ \tau'(b)=\frac{p}{1-p}+\frac{b p'}{(1-p)^2}.
+ \label{eq:social-tax-derivative}
+\end{equation}
+The effort derivative in welfare cancels by the individual's first-order condition. Therefore
+\begin{align}
+ W'(b)
+ &=p\left(\frac1{c_U}-\frac1{c_E}\right)
+   -\frac{bp'}{1-p}\frac1{c_E}.
+ \label{eq:social-welfare-derivative}
+\end{align}
+The first term values a balanced marginal transfer toward the high-marginal-utility state. The second is the additional financing burden created by the behavioral response. At an interior stationary benefit,
+\begin{equation}
+ \frac{c_E}{c_U}-1=\frac{bp'}{p(1-p)}.
+ \label{eq:social-optimality}
+\end{equation}
+Here $p'$ is the total probability response along the balanced-tax equilibrium, not a probability response estimated while holding every other policy component fixed.
+
+This is an original specialized illustration of the consumption-smoothing and incentive tradeoff emphasized in the social-insurance literature. Chetty develops a broader sufficient-statistic analysis and examines the assumptions behind such formulas \cite{chetty2006}. Equation~\eqref{eq:social-optimality} belongs to the explicitly defined model above. It should not be transferred unchanged to another tax base, dynamic search problem, or population.
+
+\begin{example}[An implemented partial benefit]
+Solving the individual choice and budget jointly, then maximizing welfare over feasible benefits, gives approximately
+\[
+ b^*=5.009258,\quad e^*=0.212926,\quad p^*=0.0870744,
+ \quad\tau^*=0.477780.
+\]
+Consumptions are $c_E\simeq99.522220$ and $c_U\simeq65.009258$. Along this branch, $p'\simeq0.00842480$. Expected utility including effort cost is about $4.51796288$.
+
+At zero benefit, effort is $\tfrac12\log(100/60)\simeq0.255413$, unemployment probability is about $0.0445872$, and welfare is $4.51715820$. Insurance improves welfare in the example even though unemployment becomes more likely. At $b=28$, the budget gives $\tau=12$, both consumptions are $88$, and effort is zero. Welfare is then $\log88\simeq4.47733681$. Full statewise consumption equality is inferior here because it removes the incentive to exert effort.
+\end{example}
+
+To reproduce the calculation, substitute $p=0.3-e$ into the tax and solve
+\[
+ F(e,b)=2e-\log\!\left(\frac{100-bp/(1-p)}{60+b}\right)=0.
+\]
+For $0\leq b\leq28$, the root is unique: throughout the effort interval $c_E\geq88$ and $F_e=2-b/[(1-p)^2c_E]>0$, with the appropriate signs at the endpoints. Implicit differentiation gives
+\begin{equation}
+ p'=\frac{p/[(1-p)c_E]+1/c_U}
+ {2-b/[(1-p)^2c_E]}.
+ \label{eq:social-probability-response}
+\end{equation}
+For $b>28$, the zero-effort equilibrium has $p=0.3$. No positive-effort equilibrium is possible: positive effort requires $c_E>c_U$, hence $b<40(1-p)\leq40$; in the remaining interval below $40$, $F$ is strictly increasing and already positive at $e=0$. Above $28$, welfare on the zero-effort branch decreases until positive employed consumption becomes infeasible at $b=700/3$. On $[0,28]$, reparametrizing by effort makes welfare strictly concave, proving the unique global maximum computed above; the solution to Exercise~21.4 supplies the concavity argument. The displayed parameters are hypothetical and are not a calibration or policy recommendation.
+
+Figure~\ref{fig:public-benefit-tradeoff} shows the welfare profile after both effort and the funding tax have adjusted to each benefit. The curve uses the model's own utility units.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{Figures/public-benefit-tradeoff.pdf}
+\caption[Benefits, incentives, and welfare]{Welfare relative to zero benefits in the unemployment example. The maximum is near 5.01. In the calculated range, higher benefits reduce effort and require a larger tax per employed person. The welfare gain is specific to the stated parameters.}
+\label{fig:public-benefit-tradeoff}
+\end{figure}
+
+\section{Efficiency is not the whole public objective}
+
+Different people can have different risk, income, preferences, and opportunities to reduce losses. A benefit formula derived for identical people does not settle redistribution between them. A public system may deliberately transfer toward people with low income or limited ability to work. A private premium based on expected claims need not satisfy that objective.
+
+Behavioral responses also need interpretation. A lower return to prevention can increase physical losses. A health benefit can increase useful treatment that was previously unaffordable. An unemployment benefit can finance a better job search. A disability assessment can deny an eligible claimant while reducing fraudulent claims. Counting all additional payments as waste would confuse transfers, resource costs, and benefits.
+
+The welfare calculation must therefore specify real outcomes and the feasible alternatives. Family transfers, employer coverage, savings, credit, and private insurance can adjust when a public benefit changes. Taxes can distort work or investment. Provider prices can respond to coverage. These extensions alter both sides of the marginal tradeoff, rather than being captured by a universal replacement rate.
+
+\section[Prudential and Conduct Policy]{Regulating the promise and its sale}
+
+Policyholder protection has several layers. Prudential rules concern the capacity to perform: valuation, eligible capital, investment risk, governance, liquidity, risk transfer, and intervention. Conduct rules concern the product and transaction: disclosure, sales incentives, exclusions, claims practices, and access to redress. A well-capitalized insurer can sell unsuitable coverage, and a clearly described contract can remain underfunded.
+
+The IAIS Insurance Core Principles provide an international supervisory framework \cite{iais2024principles}. They are a reference for supervisory design, not a single directly applicable insurance code in every jurisdiction. Specific legal requirements must be checked in their own jurisdiction and at the relevant date. The analytical question here is how a rule changes choices, resources, and actual protection.
+
+A larger required capital buffer can reduce shortfall under specified assets and claims. It also needs financing and can alter premiums, entry, and asset choices. A risk-sensitive requirement can discourage some exposures while creating incentives to exploit measurement errors. Supervisory valuation should avoid counting the same capital in several entities or treating an unreliable receivable as cash. Stress testing is useful when it examines joint claims, asset losses, collateral calls, and surrender rather than separate favorable marginal distributions.
+
+Early intervention can preserve options that disappear after assets are exhausted. Restrictions on distributions, management changes, recovery measures, and portfolio transfers address different stages. Their effectiveness depends on information and enforceable authority. Waiting for a formal balance-sheet threshold while usable cash has already vanished can leave little practical protection.
+
+\section[Guarantee Schemes and Continuation]{A guarantee scheme must protect a defined loss}
+
+A policyholder-protection scheme can compensate eligible unpaid claims, support a transfer, or help continue policies after a supplier fails. These functions differ especially for customers who have become expensive to insure. Reimbursing one overdue medical claim does not necessarily replace a valuable renewal right.
+
+EIOPA's technical advice published on 1 September 2026 discusses common standards for European insurance guarantee schemes, including funding and policy continuation \cite{eiopa2026igs}. It is technical advice to the European Commission, not itself an enacted uniform entitlement. The document treats continuation as particularly relevant where comparable replacement cover is difficult to obtain and discusses sufficient prefunding or an operational buffer without prescribing one common minimum percentage. This dated example illustrates design questions rather than supplying a legal guide.
+
+Prefunding collects resources before failure; later assessments collect them afterward. A hybrid can combine an initial buffer with contingent contributions or borrowing. The relevant issue is whether sufficient usable funds can arrive in the stress states. An assessment on surviving insurers can be hardest to collect when the whole sector is weak. Borrowing transfers demands to later dates and requires a credible repayment source. A public backstop shifts part of the risk to taxpayers and needs its own limits and fiscal backing.
+
+Protection can also change incentives. If policyholders expect full rescue, they may monitor supplier quality less. If riskier suppliers pay the same assessment as safer suppliers, part of their risk cost can be transferred to others. Risk-sensitive contributions, supervision, coverage limits, and resolution rules can respond, but each changes protection and implementation costs. A credible guarantee combines an explicit beneficiary and covered promise with an explicit source of resources.
+
+\section{Public capacity in a common disaster}
+
+The state can spread payments across taxpayers and dates. That can be valuable when a private market's capital is temporarily scarce or a broad mandate improves participation. Yet a disaster can simultaneously destroy insured property, reduce taxable income, weaken assets, and increase public spending. A national tax base is not independent of national catastrophe risk.
+
+Public catastrophe arrangements should therefore distinguish routine losses, privately financed tail layers, contingent public credit, and explicitly subsidized support. A premium below expected costs can encourage settlement or investment in exposed locations unless prevention and land-use incentives respond. Charging all risk costs immediately can instead make existing coverage unaffordable. The tension is real and distributional; hiding the financing does not resolve it.
+
+Public and private institutions supply different ways to enforce and finance the same state-contingent transfers. Comparing them requires the relevant behavioral and political constraints on both sides. The sector chapters that follow apply this discipline to care, survival, business liability, and large common shocks.
+
+\section{Exercises}
+\begin{BookExercises}
+\item\label{ex:public-pool} Calculate the common premium and the type-specific transfers in the compulsory pool. Distinguish prior insurance against type from redistribution after type is known.
+\item\label{ex:public-effort} Derive the individual's effort choice and the balanced tax. Why does atomistic behavior matter?
+\item\label{ex:public-envelope} Derive $W'(b)$ and the stationary benefit condition, including the total behavioral response. Identify the two welfare terms.
+\item\label{ex:public-computation} Reproduce the zero-benefit allocation and the $b=28$ allocation. Verify the budget and effort condition at the reported interior optimum.
+\item\label{ex:public-protection} Distinguish prudential supervision, conduct protection, claim compensation, and continuation of a renewal right. Give an example of a failure each addresses.
+\item\label{ex:public-funding} Compare prefunding and post-failure assessments when insurer failures are correlated. Why does a public credit line still require a repayment source?
+\item\label{ex:public-common} Explain how a catastrophe can weaken both a private pool and the tax base of its public backstop. Which financing and prevention assumptions must a comparison make explicit?
+\end{BookExercises}

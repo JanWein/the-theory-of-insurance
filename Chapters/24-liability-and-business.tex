@@ -1,0 +1,126 @@
+\chapter[Liability and Business Risks]{Liability, Employment, and Business Risks}
+\label{ch:liability}
+
+A firm can cause a loss that appears on someone else's balance sheet. A customer can be injured by a product, a worker can lose earnings after an accident, or a neighboring property can be damaged. Liability rules determine how much of that harm becomes the firm's obligation. Insurance then determines who finances the obligation and how reliably the injured party is paid.
+
+This changes the common model in two ways. A third party's resources and welfare must be included, and prevention can benefit people who do not choose the insurance contract. Business insurance adds another mechanism: a payment can preserve the capacity to keep producing after a loss. Neither problem can be assessed solely from the insured firm's variance of profits.
+
+\section{Harm, damages, and actual compensation}
+
+Let an activity cause physical harm $H$ to a victim. A specified liability rule assigns legally payable damages $J$. A policy promises payment $I(J)$, and the supplier actually pays $Y\leq I(J)$ if funds or coverage are limited. The firm may pay an additional amount $Z$ from its own resources. Victim compensation is $Y+Z$, subject to the stipulated damage and recovery rules.
+
+These quantities need not coincide. The victim can suffer losses that cannot be established or valued by the rule. Policy exclusions or limits can leave part of $J$ with the firm. Limited firm wealth and insurer failure can leave part of the damages uncollected. Defense and settlement expenses consume additional resources without necessarily reaching the victim.
+
+For example, harm of $100$, damages of $80$, a policy limit of $50$, actual insurer payment of $40$, and collectible firm resources of $20$ produce compensation of $60$. The uninsured contractual amount, the shortfall relative to damages, and uncompensated physical harm are different measures. Increasing the stated limit alone does not determine which gap closes.
+
+The legal rule is a primitive of each economic example below. Actual liability, priority, defense duties, and recoverability depend on contract and jurisdiction. The analysis does not assume that one abstract rule describes all legal systems.
+
+\section{Care under strict liability}
+
+Suppose the injurer is risk neutral and an accident causes monetary harm $L$ to a victim. Two care levels give probabilities $p_0>p_1$; high care costs $k>0$ in money. Define strict liability in this model to require payment $L$ after any accident, regardless of care, with full collection.
+
+Without insurance, the injurer chooses high care when
+\begin{equation}
+ (p_0-p_1)L\geq k.
+ \label{eq:liability-social-care}
+\end{equation}
+This also minimizes prevention cost plus expected physical harm when there are no other effects. The rule makes the injurer internalize the stated damage.
+
+Now suppose a policy fully covers liability for a premium fixed before unobservable care is chosen. The injurer no longer pays damages at the margin. With no other penalty or benefit, it chooses low care. Anticipating that choice, a fair insurer must charge $p_0L$, rather than charging $p_1L$ while assuming prevention continues.
+
+A deductible $d\in[0,L]$ leaves $d$ per accident with the injurer and implements high care if
+\begin{equation}
+ (p_0-p_1)d\geq k.
+ \label{eq:liability-deductible-care}
+\end{equation}
+If the supplier can observe and price the actual care choice, a full policy priced at $p(e)L$ also preserves the original comparison through the premium. Observability changes the implementable set.
+
+\begin{example}[Compensation and incentives]
+Let $p_0=0.2$, $p_1=0.1$, $L=40$, and $k=2$. High care saves expected harm of $4$ at cost $2$. Full fixed-premium insurance removes the monetary care incentive. A deductible of $25$ leaves an expected care benefit of $2.5$, so high care is strictly preferred. The fair premium for the remaining indemnity is $0.1(40-25)=1.5$.
+
+At that fixed premium, expected private cost is $2+1.5+0.1(25)=6$ with high care and $1.5+0.2(25)=6.5$ with low care. Without insurance, high care also has expected cost $6$. The example isolates incentives; it does not invent a risk-bearing gain for a risk-neutral firm with unrestricted resources.
+\end{example}
+
+Insurance can supply additional value through risk-averse owners or stakeholders, claims expertise, and limited financing. It can also make victim compensation more reliable. To evaluate these benefits, the relevant resources, preferences, and services must be added explicitly. Shavell's analysis is a classic reference on the interaction of liability rules, insurance, and care \cite{shavell1982}.
+
+\section[Care Standards and Limited Wealth]{Care standards and limited collectibility}
+
+Define a simple negligence rule to require damages $L$ if the injurer fails to meet a verifiable high-care standard, and no damages if it meets the standard. With the numerical parameters above and no insurance, high care costs $2$ while low care creates expected damages $8$. The injurer chooses high care. The victim nevertheless faces an accident with probability $0.1$ and receives no damages under this specified rule. First-party victim insurance could cover that residual exposure.
+
+This example shows that inducing care and allocating residual risk are separate tasks. Errors in observing care or applying a standard can change both. The care standard may also omit the scale of the activity: safe conduct of each trip does not imply the socially appropriate number of trips. A model of care alone cannot establish efficiency over every activity margin.
+
+Limited wealth adds a further constraint. If maximum collectible firm resources are $W<L$, the private expected loss under strict liability can become $p(e)W$ while the physical harm remains $p(e)L$. The incentive to prevent harm can then be too weak. Compulsory credible liability coverage can expand the resources available to victims, but if its premium is fixed and care remains hidden, the insurance moral-hazard problem remains. Coverage, assessment of risk, monitoring, and liability design address different parts of the problem.
+
+Insurance can also affect settlement. A party financing defense may prefer a different legal expenditure or settlement amount from a party bearing the remaining damages. A right to recover from another responsible party can transfer part of the enforcement task, but cannot create extra resources by counting the same recovery twice. These are multi-party contractual choices, not just uncertainty over a single claim size.
+
+\section{Long tails and the dates of coverage}
+
+An exposure can occur years before injury is discovered, a claim is made, and final payment is determined. Let those dates be $t_0<t_1<t_2$. The loss process includes the occurrence, detection, legal assessment, defense, settlement, and payment. Reserves must track remaining cash flows and information, not merely a count of reported claims.
+
+To illustrate the contract distinction, define one policy to cover qualifying events occurring within its insured period, even when a claim is made later subject to stated conditions. Define another to require a qualifying claim to be made and reported within a stated window, with an additional rule about earlier events. These constructed occurrence-based and claims-made-and-reported triggers allocate different dates. A change of supplier can create a gap if neither policy's conditions cover the relevant combination. An extension of the reporting window or earlier-event coverage changes the payoff and its price.
+
+The wording, retroactive dates, notice conditions, defense treatment, and limits matter. A label alone is insufficient to infer actual protection. Claims inflation and changes in legal interpretation can increase later payments even when the number of physical events is unchanged. Correlation between such revisions and asset returns belongs in the joint balance-sheet analysis.
+
+Defense costs can be outside an indemnity limit or consume part of it in a specified contract. If a limit of $100$ includes defense expenditure of $30$, at most $70$ remains within that limit for damages. If defense is separately covered, the supplier has a larger total potential obligation. Neither convention can be assumed universally.
+
+\section{Employment and disability}
+
+Employment-related insurance can replace earnings, pay medical expenses, finance rehabilitation, or compensate a specified impairment. These are distinct benefits. A wage-replacement payment does not restore lost health, and a medical payment does not necessarily restore the capacity to earn.
+
+Prevention can be controlled by several actors. An employer chooses equipment, staffing, and workplace design; a worker chooses some actions; providers choose treatment; an administrator assesses eligibility and return to work. Attributing the entire claim probability to a worker's effort would omit much of the problem. Premiums linked to employer experience can reward workplace prevention, while common funding can provide solidarity across firms and workers. Reporting and incentives then resemble Chapter~\ref{ch:learning}, with a different decision maker.
+
+Disability and unemployment benefits also interact with saving, other public support, and labor-market opportunities. A longer claim duration can reflect poor health, limited suitable work, delayed treatment, or an incentive response. Observing duration alone does not identify which mechanism caused it. Eligibility rules need to balance verification costs, false claims, and the cost of denying support to people who need it.
+
+\section[Business Continuity and Cash]{A payment can preserve a productive activity}
+
+Corporate owners need not be risk averse for an insurance payment to matter. If external funding is unavailable when cash is scarce, insurance can preserve a valuable project. The relevant benefit is real continuation, not a mechanical preference for lower accounting volatility.
+
+\begin{example}[An interrupted firm]
+A firm has cash $50$ in the ordinary state, probability $0.8$, and $10$ after an interruption, probability $0.2$. A subsequent project costs $30$ and returns $40$. The firm cannot borrow or obtain outside funds. Interest is zero. It invests whenever cash at that date is at least $30$.
+
+Without insurance, it invests only in the ordinary state. Terminal resources are $60$ or $10$, with expectation $50$. Buy credible interruption indemnity $b=25$ at fair premium $P=0.2b=5$, paid from the firm's resources before the loss. Cash available before investment is then $45$ or $10-5+25=30$. The firm invests in both states. Terminal resources become $55$ or $40$, with expectation $52$.
+\end{example}
+
+Expected financial transfers from the fair policy are zero. The $2$ gain is the additional project surplus of $10$ obtained in the interruption state with probability $0.2$. Actual indemnity is needed before investment. A later payment with the same present value does not supply the required cash unless interim financing is available.
+
+The minimum fair indemnity restoring the project solves $10-0.2b+b\geq30$, hence $b\geq25$. The ordinary-state project remains fundable for every $b\in[0,40]$, the physical interruption loss. Within this range, a risk-neutral firm gains no continuation benefit from smaller cover, and gains $2$ from any cover at or above the threshold, before other costs.
+
+Froot, Scharfstein, and Stein connect risk management to the availability of funds for investment \cite{frootscharfsteinstein1993}. The example is an original discrete insurance illustration of that financing channel. It would cease to produce the same gain if costless borrowing already financed the project in every state. Expenses, basis risk, supplier default, and changes in the firm's behavior can reduce or reverse the benefit.
+
+Business interruption cover must also identify what interrupted activity, revenue loss, waiting period, restoration cost, and payment limit count. Protecting a property repair and protecting the lost income during repair are related but different obligations. Supply-chain dependencies can cause interruption without damage to the insured firm's own site. Whether a contract covers that state must be established, not inferred from its general name.
+
+\section[Credit Insurance and Surety]{Credit insurance, surety, and political risks}
+
+Legal expenses cover illustrates a related distinction. Liability insurance can pay defense costs tied to a covered liability claim. A legal expenses policy can instead finance the customer's own cost of pursuing or defending an eligible dispute. That funding can improve access to enforcement and change the incentive to litigate or settle. The right to choose counsel, spending limits, and consent to settlement help define the payment and who controls it.
+
+Credit insurance can protect a seller against a customer's failure to pay an eligible invoice. It starts with a financing exposure rather than physical damage. For invoice amount \(Q\), collectible recovery \(V\) on default, and insured fraction \(\gamma\), the promised indemnity in this simplified contract is \(\gamma(Q-V)^+\) when the default meets the policy trigger. A payment with delay or counterparty risk provides different protection from immediate cash. Adverse selection may concern which customers or invoices are offered for cover. Moral hazard may concern the seller's screening, credit limits, or collection effort.
+
+\begin{example}[A covered receivable still has a residual risk]
+\label{ex:credit-receivable}
+An invoice of 100 is paid in full with probability \(0.9\) and yields a collectible 40 from the debtor otherwise. With an 80 percent policy on the eligible loss, the insurer promises 48 in the bad state and the seller retains 12 of the loss if the promise is paid. A credible fair premium is 4.8 before expenses. If the insurer can pay only 30 in the bad state, the seller ultimately receives \(40+30=70\) against the invoice. The residual loss is 30 before the premium. A recession can both reduce debtor recoveries and exhaust the capacity of an insurer covering many of the same sectors.
+\end{example}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{Figures/credit-recovery.pdf}
+\caption[Debtor recovery and actual insurance payment]{Bad-state resources in Example~\ref{ex:credit-receivable}. With full performance of the policy, debtor recovery and indemnity total 88. Limited backing reduces the total to 70. All amounts exclude the premium.}
+\label{fig:credit-recovery}
+\end{figure}
+
+In a performance surety bond, a contractor is the principal, the customer is the obligee, and the surety backs specified performance for the obligee. The surety may arrange completion or pay under the bond. Its recourse against the contractor is a separate right with its own collectibility. This changes screening and monitoring incentives relative to ordinary property cover. The U.S. Small Business Administration's program provides an institutional example of bid, payment, and performance bonds \cite{sbasurety}.
+
+Political-risk cover can make defined actions or events, such as expropriation or transfer restrictions, part of an enforceable payment trigger. MIGA's investment guarantee guide also describes certain covers for war and civil disturbance and breach of contract \cite{migaguide}. Commercial demand risk and political risk have different triggers even when both reduce project cash flow. Definitions, evidence, limits, and dispute resolution determine the indemnity in any particular contract. Concentration by country or sector can leave a common tail for the guarantor.
+
+The third-party and continuation extensions show why the beneficiary and timing are central to insurance theory. The next chapter turns to risks that can strike many beneficiaries and backing institutions together.
+
+\section{Exercises}
+\begin{BookExercises}
+\item\label{ex:liability-recovery} Distinguish harm, damages, contractual indemnity, and actual compensation in the $100/80/50/40/20$ example. Calculate the two uncompensated gaps.
+\item\label{ex:liability-care} Verify the strict-liability care choice and the deductible example. Why must the premium use the effort actually induced?
+\item\label{ex:liability-negligence} Analyze the specified negligence rule. Who bears the residual accident risk when high care is taken? What changes with limited collectible wealth?
+\item\label{ex:liability-tail} Construct an occurrence, claim, and settlement timeline. Explain coverage gaps and the effect of defense expenditure inside a stated limit.
+\item\label{ex:liability-employment} Identify the separate decisions of employers, workers, providers, and administrators in disability protection. Why is observed claim duration insufficient to identify moral hazard?
+\item\label{ex:liability-continuity} Reproduce the interruption example and derive the minimum fair indemnity. Identify the source of the expected gain.
+\item\label{ex:liability-expense} Add a fixed policy expense of $1$, so $P=0.2b+1$. Find the minimum cover restoring investment and the resulting expected terminal resources. Explain the effect of payment delay.
+\item\label{ex:credit-receivable-exercise} In Example~\ref{ex:credit-receivable}, compute the expected promised and actual insurer payments and the seller's bad-state residual losses. Identify the beneficiary and the additional recourse question when the product is a performance bond instead.
+\end{BookExercises}

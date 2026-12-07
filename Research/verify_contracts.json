@@ -1,0 +1,61 @@
+{
+  "chapter5": {
+    "default_probability": 0.2639010709000001,
+    "expected_total_actual_payment": 26.05286239600001,
+    "expected_equity_residual": 13.947137604000003,
+    "conditional_default_probability": 0.6125795109999999,
+    "expected_recovery_given_own_loss": 0.6513215599000002,
+    "fully_backed_capital": 360,
+    "fully_backed_expected_equity": 360.0000000000001
+  },
+  "chapter6": {
+    "deductible": 9.589402415059363,
+    "premium": 5.10264939623516,
+    "expected_indemnity": 4.0821195169881275,
+    "deductible_global_grid": 9.589,
+    "same_budget_coinsurance": 0.6803532528313546,
+    "deductible_utility": -0.06189090770120875,
+    "coinsurance_utility": -0.06211918543888705,
+    "best_other_fixed_budget_grid_utility": -0.06189090770120875,
+    "binary_loaded_cara_coverage": 31.622852390636467,
+    "binary_loaded_cara_premium": 3.9528565488295584
+  },
+  "chapter7": {
+    "audit_probability_log": 0.299290510648306,
+    "audit_probability_riskneutral": 0.3333333333333333,
+    "optimal_index_payment": 26.854967996891013,
+    "optimal_index_premium": 3.3568709996113766,
+    "index_utility_at_optimum": 9.78689403054475,
+    "index_utility_at_zero": 9.774596669241484,
+    "index_utility_at_40": 9.784429433876296
+  },
+  "chapter8": {
+    "ratio": 1.0512710963760241,
+    "c0": 96.4704921420467,
+    "c1": 91.76557072157972,
+    "high_effort_benefit": 35.29507857953301,
+    "high_effort_premium": 3.5295078579533055,
+    "high_effort_utility": 4.559237180672992,
+    "low_effort_full_coverage_utility": 4.5217885770490405,
+    "outside_utility": 4.549087623611493,
+    "first_best_utility": 4.559348191467836,
+    "best_feasible_two_dimensional_grid": {
+      "utility": 4.559222604738594,
+      "premium": 3.5,
+      "benefit": 35.0,
+      "effort": 1
+    },
+    "conditional_use": {
+      "efficient_m": 4,
+      "insured_m": 9,
+      "net_value_at_4": 4.047189562170502,
+      "net_value_at_9": 2.5129254649702304
+    }
+  },
+  "verification": {
+    "checks": 39,
+    "passed": 39,
+    "all_passed": true
+  },
+  "scope": "Specified Part II numerical examples and stationarity identities; not full-book completion."
+}

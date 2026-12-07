@@ -1,0 +1,23 @@
+\section{Chapter 4: Insurance, saving, and prevention}
+
+\paragraph{Exercise 4.1.}
+With $c_j'= -k'$ for both states, differentiation gives
+\[
+ V'=p'(u(c_1)-u(c_0))-k'[(1-p)u'(c_0)+pu'(c_1)].
+\]
+Setting this expression to zero gives the stated condition. The utility gap $u(c_0)-u(c_1)$ need not equal the monetary gap $L$; the right side is also measured in marginal utility, not money. Linear utility, with a consistent common scale on both sides, yields the resource-cost condition. A general risk-averse utility does not.
+
+\paragraph{Exercise 4.2.}
+Total cost is $C(e)=2e+8e^{-e}$, so $C'=2-8e^{-e}$ and $C''=8e^{-e}>0$. The unique nonnegative minimizer is $\log4$. At that point $p=0.05$, prevention cost is $2\log4\simeq2.77259$, and the premium is $2$. Under an unchanged premium and full indemnity, consumption in either state is $w-P-2e$, strictly decreasing in effort. The hidden-action choice is therefore zero. A supplier must price the contract for the action it actually induces; it cannot safely price for the verifiable-action solution while permitting a costless deviation.
+
+\paragraph{Exercise 4.3.}
+Consumption derivatives are $c_0'=-k'$ and $c_1'=-k'-L'$. Thus expected utility derivative is $-k'[(1-p)u'(c_0)+pu'(c_1)]-pL'u'(c_1)$. For the risk-neutral numerical example, minimize $C(e)=e+4e^{-e}$ over nonnegative $e$. Its derivative is $1-4e^{-e}$ and its strictly positive second derivative is $4e^{-e}$. The optimum is $\log4$, with severity $10$, expected loss $1$, and total cost $1+\log4\simeq2.38629$.
+
+\paragraph{Exercise 4.4.}
+Differentiation of two-date utility gives $-u'(c_0)+\beta R_f\E[u'(c_1)]$. It is zero at an unconstrained interior optimum. At the lower boundary $s=0$, a nonpositive derivative is necessary, giving $u'(c_0)\geq\beta R_f\E[u'(c_1)]$. Safe saving adds the same resources in all future states and consumes current resources. An indemnity is contingent on a specified event and is financed by a premium and a risk bearer. The same stated amount does not imply the same distribution of payments or the same cost.
+
+\paragraph{Exercise 4.5.}
+Logarithmic utility has $u'''(c)=2/c^3>0$ for $c>0$. Exponential utility $-e^{-ac}$ has $u'''(c)=a^3e^{-ac}>0$. Jensen's inequality applied to convex $u'$ gives a higher expected marginal utility under a mean-zero future income risk. The inference about saving additionally needs the same feasible choice set and current resources, admissible expectations and differentiation, and a strictly decreasing objective derivative. An interior solution then moves right; a constraint can prevent adjustment or leave the optimum at a boundary. This comparison does not account for a premium or another simultaneous change in wealth.
+
+\paragraph{Exercise 4.6.}
+Person $i$ minimizes $k(e_i)+p(e_1+e_2)L$, taking the other's effort as fixed. The private interior condition is $k'(e_i)=-p'(e_1+e_2)L$. A planner minimizing $k(e_1)+k(e_2)+2p(e_1+e_2)L$ has condition $k'(e_i)=-2p'(e_1+e_2)L$. The private person does not receive the benefit of the reduced expected loss of the other person. Under conditions ensuring well-behaved symmetric optima this creates an underprovision incentive. Without those conditions, the marginal equations characterize candidates and the global comparison must still be made.

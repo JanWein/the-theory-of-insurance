@@ -1,0 +1,147 @@
+\chapter[Learning and Reclassification]{Learning, Experience Rating, and Reclassification}
+\label{ch:learning}
+
+A driver has no claims for five years. Should the next premium fall? The answer depends on what the five quiet years reveal. They may indicate a persistently safer driver, ordinary luck, less driving, or losses that were not reported. A premium based on experience contains a theory of how observations are generated, even when that theory is left unstated.
+
+Learning also changes what is being insured. Before a history develops, a person may want protection against becoming expensive to insure. After the history is observed, a supplier may want to charge the newly estimated cost. Better information can improve the calculation of next year's claims while reducing protection against next year's premium. This chapter separates prediction, incentives, and insurance against reclassification.
+
+\section{A common history and an unknown fixed risk}
+
+Start with symmetric information. An individual's loss in period $t$ is $X_t=LD_t$, where $L>0$ and $D_t\in\{0,1\}$. Conditional on a fixed but unknown parameter $p$, the indicators are independent Bernoulli draws with probability $p$. Both parties share the same prior and observe the same complete history. There is no hidden action, selective reporting, default, expense, or private signal in this benchmark.
+
+Let the prior density of $p$ be proportional to $p^{a-1}(1-p)^{b-1}$, with $a,b>0$. This is a beta distribution. If $N_t=\sum_{s=1}^tD_s$, multiplying the prior by the likelihood gives
+\begin{equation}
+ p\mid D_1,\ldots,D_t\ \sim\ \operatorname{Beta}(a+N_t,b+t-N_t).
+ \label{eq:beta-posterior}
+\end{equation}
+The posterior mean and variance are
+\begin{align}
+ \mu_t&=\frac{a+N_t}{a+b+t},\\
+ v_t&=\frac{\mu_t(1-\mu_t)}{a+b+t+1}.
+ \label{eq:posterior-risk-moments}
+\end{align}
+At a credible one-period actuarial price, the next full-coverage premium is $L\mu_t$. This is an expected claim cost, not a complete price when expenses, capital, or market power matter.
+
+For $t>0$, write the mean as
+\begin{equation}
+ \mu_t=(1-z_t)\mu_0+z_t\frac{N_t}{t},\qquad
+ z_t=\frac{t}{a+b+t},\qquad \mu_0=\frac{a}{a+b}.
+ \label{eq:beta-credibility}
+\end{equation}
+The premium combines the prior mean with individual experience. The weight rises with the length of the history. The quantity $a+b$ acts like a prior sample size in this particular conjugate model; it is not literally a count of previously observed claims unless a separate interpretation justifies that description.
+
+\begin{example}[Five quiet years]
+Take $a=2$, $b=18$, and $L=40$. The initial mean probability is $0.1$, giving expected annual claims of $4$. Five periods with no claims produce $\mu_5=2/25=0.08$ and a next premium of $3.2$. Two claims in five periods instead produce $\mu_5=4/25=0.16$ and a premium of $6.4$.
+
+The observed frequencies are zero and $0.4$, but neither becomes the new probability. The credibility weight is $5/25=0.2$. Even after one hundred claim-free periods, the posterior mean is $2/120>0$. A finite history without a claim does not establish that a positive loss probability is zero.
+\end{example}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{Figures/experience-premiums.pdf}
+\caption[Past claims and future premiums]{Alternative histories evaluated every ten periods. With prior $\operatorname{Beta}(2,18)$ and loss $40$, next expected losses approach $40$ times each observed frequency. Lines join histories, not realized paths for one person.}
+\label{fig:experience-premiums}
+\end{figure}
+
+The model concerns repeated observations of one persistent risk. If each individual has an independent latent $p_i$, learning about one history does not create a common latent shock for all other individuals. If instead everyone shares an unknown regional hazard, their observations inform the same parameter and their future losses remain dependent after that parameter is integrated out. These are different pooling environments.
+
+\section{Do not count parameter uncertainty twice}
+
+Uncertainty about $p$ matters, but it must enter the prediction correctly. For the next binary outcome,
+\begin{align}
+ \Var(D_{t+1}\mid\mathcal F_t)
+ &=\E[p(1-p)\mid\mathcal F_t]+\Var(p\mid\mathcal F_t)\\
+ &=\mu_t(1-\mu_t).
+ \label{eq:single-predictive-variance}
+\end{align}
+Here $\mathcal F_t$ is the observed history. Adding $v_t$ to $\mu_t(1-\mu_t)$ would count parameter uncertainty twice. A binary random variable with predictive probability $\mu_t$ has exactly that variance.
+
+The effect is visible in several future periods. Let $S_m=\sum_{j=1}^mD_{t+j}$ for this same individual. Conditional independence given $p$ implies
+\begin{equation}
+ \Var(S_m\mid\mathcal F_t)
+ =m\mu_t(1-\mu_t)+m(m-1)v_t.
+ \label{eq:beta-binomial-variance}
+\end{equation}
+Each pair of future indicators has conditional covariance $v_t$. The uncertainty is shared across the future observations, so it cannot be diversified as if a fresh independent probability were drawn every year.
+
+In the claim-free example, $v_5=0.0736/26$. For ten future periods, expected claims counts are $0.8$ and their variance is
+\[
+ 10(0.0736)+90\frac{0.0736}{26}\simeq0.990769.
+\]
+A binomial model with a known probability $0.08$ would give only $0.736$. Multiplying these variances by $L^2$ gives the variance of the corresponding total monetary loss. Neither calculation says that every uncertainty deserves the same market risk charge. Pricing still depends on who bears it and on its relationship with other risks.
+
+\section{Credibility without an exact beta model}
+
+The weighted-average structure has a broader least-squares justification. Let $\theta$ index persistent heterogeneity. Conditional on $\theta$, observations $X_1,\ldots,X_t$ are identically distributed and independent, with conditional mean $m(\theta)$ and variance $s^2(\theta)$. Assume finite second moments, and define
+\[
+ m_0=\E m(\theta),\quad v=\Var(m(\theta)),\quad
+ s^2=\E s^2(\theta).
+\]
+For $v>0$, consider predictors $\widehat m=(1-z)m_0+z\overline X_t$. Their mean squared error for $m(\theta)$ is
+\begin{equation}
+ \E(\widehat m-m(\theta))^2
+ =(1-z)^2v+z^2\frac{s^2}{t}.
+ \label{eq:credibility-mse}
+\end{equation}
+Conditional zero-mean sampling errors eliminate the cross term. Differentiation gives
+\begin{equation}
+ z^*=\frac{v}{v+s^2/t}=\frac{t}{t+s^2/v}.
+ \label{eq:buhlmann-weight}
+\end{equation}
+This is the classical credibility tradeoff: more persistent heterogeneity raises the usefulness of individual experience; more within-risk noise lowers it. If $v=0$, the common mean already predicts the conditional mean exactly and $z=0$ suffices. Degenerate cases with no variation need no division by zero.
+
+This calculation optimizes within the stated class of linear predictors. It does not show that the full posterior mean is linear for every loss distribution. Nor does minimizing squared prediction error establish a welfare-optimal tariff. The latter must include participation, distribution, incentives, and protection against later premium changes. B\"uhlmann's foundational treatment links experience rating to conditional means and develops the linear approximation \cite{buhlmann1967}.
+
+\section[Learning and Premium Risk]{A better estimate can produce a new risk}
+
+With a correctly specified fixed-parameter model, the posterior mean is a martingale:
+\begin{equation}
+ \E[\mu_{t+1}\mid\mathcal F_t]=\mu_t.
+ \label{eq:experience-posterior-martingale}
+\end{equation}
+An average decline in premiums for everyone cannot be attributed to Bayesian updating alone in this unchanged population and unchanged model. Claim-free members can receive reductions because other histories receive increases. Changed exposure, technology, prevention, expenses, and competitive margins can separately change the population average.
+
+The martingale property concerns conditional means, not utility. A policyholder buying future insurance at $L\mu_{t+1}$ faces a random price. Holding other resources and decisions fixed, concavity favors an affordable prior commitment that removes this price risk. Chapter~\ref{ch:data-solidarity} examined that prior welfare comparison. Here the history supplies the signal that generates the price changes.
+
+A commitment to a common renewal premium therefore insures more than next period's realized accident. It also transfers resources toward histories that predict high future claims. The transfer needs funding, and customers whose histories predict low claims may be able to leave. Learning and long-term contracting meet at this exit constraint.
+
+\section[Experience and Incentives]{Experience changes reporting and prevention}
+
+Experience rating can reward prevention when effort affects losses. It can also discourage reporting. In a simple monetary comparison, let filing a valid claim yield current payment $I$ and raise the next premium by $\Delta P$. If the customer remains insured and discounts money by $\delta$, filing is attractive only if
+\begin{equation}
+ I\geq\delta\Delta P,
+ \label{eq:report-bonus-condition}
+\end{equation}
+before other costs or benefits. A payment of $100$ is unattractive when the resulting premium increase is $120$ and $\delta=0.95$. This particular calculation ignores risk aversion, further future tariff changes, and switching. Its purpose is to show why observed reports can differ from accidents.
+
+Once reporting is selective, a beta update that treats every unreported year as an accident-free year uses the wrong likelihood. A statistical model should describe reports conditional on true losses and incentives, or use independently observed information. A good fit to reported claims does not by itself identify physical risk.
+
+For prevention, consider high and low effort with probabilities $p_1<p_0$ and high-effort utility cost $\psi>0$. Let current consumptions be $c_0$ without a loss and $c_1$ with a loss. Let $V_0,V_1$ be continuation utilities after those outcomes, excluding current utility. High effort is preferred precisely when
+\begin{equation}
+ (p_0-p_1)\{u(c_0)-u(c_1)+\beta(V_0-V_1)\}\geq\psi.
+ \label{eq:dynamic-prevention-ic}
+\end{equation}
+This is the two-action comparison from Chapter~\ref{ch:moral-hazard}, extended by future consequences. A worse continuation after a loss can preserve incentives even with generous current indemnity. It also exposes customers to history-dependent consumption. An incentive benefit and a risk-bearing cost are present together.
+
+The continuation difference must describe the contract actually available after the observation. Customers may switch insurers, hide reports, or face a premium ceiling. Assuming an arbitrary future punishment without checking those possibilities does not implement an incentive scheme.
+
+\section{When experience ceases to be comparable}
+
+The fixed-$p$ assumption makes persistence explicit, but people age, move, change occupations, and install protection. Law and climate can change hazards. Combining these years without adjustment can precisely estimate an obsolete probability.
+
+Exposure and severity also matter. One claim during little driving can convey different information from one during extensive driving. Limits and inflation change recorded payments without changing physical damage. These belong in the likelihood and prediction target; a universal credibility weight cannot repair their omission.
+
+Private information requires an additional layer. A customer may know about a diagnosis before a supplier does, or a supplier may have a proprietary signal. Symmetric learning then becomes asymmetric selection or disclosure. Sharing histories across insurers can improve assessment and remove an information advantage of the incumbent, but it can also make adverse reclassification harder to escape. Privacy restrictions and solidarity rules change the admissible information set.
+
+Experience reveals risk, changes behavior, and changes future prices. The next chapter asks which of those price changes a long-term promise can absorb.
+
+\section{Exercises}
+\begin{BookExercises}
+\item\label{ex:learning-beta} Derive the beta posterior and credibility weight. Calculate next-period expected claims for the two five-period histories in the example.
+\item\label{ex:learning-variance} Derive the single-period predictive variance and the variance of $S_m$. Explain why adding posterior variance to a Bernoulli variance is incorrect.
+\item\label{ex:learning-linear} Derive the linear credibility weight from mean squared error. Find it when $t=4$, $v=9$, and $s^2=36$. Distinguish linear optimality from exact Bayesian prediction.
+\item\label{ex:learning-martingale} Verify the posterior martingale directly by conditioning on the next indicator. Explain why this does not remove premium risk.
+\item\label{ex:learning-report} Analyze the $100$ claim and $120$ renewal increase. What goes wrong with updating from reported claims as if they were all accidents?
+\item\label{ex:learning-effort} Derive inequality~\eqref{eq:dynamic-prevention-ic}. Explain how voluntary exit can weaken the continuation incentive.
+\item\label{ex:learning-drift} Contrast independent latent probabilities, a shared unknown probability, and a changing probability. Which assumptions differ?
+\end{BookExercises}

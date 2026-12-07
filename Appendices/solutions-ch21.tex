@@ -1,0 +1,41 @@
+\section[Chapter 21: Public Insurance]{Chapter 21: Public insurance and policyholder protection}
+
+\paragraph{Exercise 21.1.}
+Expected claims are $0.8(0.05)(40)+0.2(0.25)(40)=3.6$. Low risks pay $1.6$ above their own expected claims; high risks pay $6.4$ below. Weighted net transfers sum to zero. Before type is known, the common premium can insure the financial consequences of becoming high risk. After type is known, the same allocation contains a transfer between identified groups and need not make every type better off relative to its own fair price. Expected financing also does not determine statewise backing in a finite pool.
+
+\paragraph{Exercise 21.2.}
+At fixed $b,\tau$, the derivative of expected utility with respect to effort is $\log c_E-\log c_U-2e$, with second derivative $-2$. The optimal effort is the projection of $\tfrac12\log(c_E/c_U)$ onto $[0,0.3]$. Budget balance gives $\tau=pb/(1-p)$ at the induced aggregate probability. An atomistic individual treats the population tax as fixed; a collective planner choosing effort and tax together would internalize the tax consequences. The decentralized incentive equation must not replace the first problem by the second.
+
+\paragraph{Exercise 21.3.}
+Differentiate $\tau=bp/(1-p)$ to obtain $\tau'=p/(1-p)+bp'/(1-p)^2$. In $W$, the coefficient on $e'$ is the individual's effort first-order condition and vanishes on an interior branch. The remaining derivative is $-(1-p)\tau'/c_E+p/c_U$, which simplifies to equation~\eqref{eq:social-welfare-derivative}. The first term values the balanced transfer toward the higher marginal utility state; the second prices the added financing burden from an increased unemployment probability. Setting the derivative to zero and multiplying by $c_E/p$ gives $c_E/c_U-1=bp'/[p(1-p)]$. The relevant $p'$ includes the balanced-tax response and is specific to the stated equilibrium and tax base.
+
+\paragraph{Exercise 21.4.}
+At $b=0$, $\tau=0$ and $e=\tfrac12\log(100/60)\simeq0.255412812$, giving $p\simeq0.044587188$ and welfare $4.517158203$. At $b=28$, $e=0$, $p=0.3$, and $\tau=0.3(28)/0.7=12$. Both consumptions are $88$, the effort derivative at zero is zero, and welfare is $\log88\simeq4.477336814$.
+
+At the reported interior solution, $p\simeq0.087074380$ and $\tau\simeq0.477780477$. The two expected flows $(1-p)\tau$ and $pb$ are equal, and $2e\simeq0.425851240$ equals $\log(99.522219523/65.009258037)$. Differentiating the implicit effort equation gives $p'\simeq0.008424796$ and a welfare derivative numerically zero.
+
+A continuous global check is available by using effort to parametrize the interior branch. Let $e_0=\tfrac12\log(5/3)$, $x=0.7+e$, $z=\exp(2e)$, and $H(e)=xz+1-x$. The budget and incentive equations imply $c_U=(88+40e)/H(e)$, $c_E=zc_U$, and
+\[
+ W(e)=\log(88+40e)-\log H(e)+1.4e+e^2,
+ \qquad 0\leq e\leq e_0.
+\]
+Here $H'=z(1+2x)-1$ and $H''=4z(1+x)$. Direct expansion gives
+\begin{align*}
+ H''H-(H')^2-2H^2
+ &=6z-(1+2x^2)z^2-1-2(1-x)^2\\
+ &\geq6z-3z^2-1.18\geq\frac{73}{150}>0.
+\end{align*}
+The bounds use $0.7\leq x\leq1$ and $1\leq z\leq5/3$; the concave quadratic in $z$ takes its minimum over that interval at an endpoint. Consequently $(\log H)''>2$ and
+\[
+ W''(e)=2-\frac{1600}{(88+40e)^2}-(\log H(e))''<0.
+\]
+The interior stationary allocation is therefore the unique maximum on this branch. Benefits above $28$ give the decreasing zero-effort branch described in the chapter, completing the global comparison. This result is specific to the stated hypothetical model, not a calibrated optimum for a public program.
+
+\paragraph{Exercise 21.5.}
+Prudential supervision addresses the capacity to pay, for example excessive joint exposure of assets and claims to one catastrophe. Conduct protection addresses the transaction and treatment, for example misleading exclusions or unsuitable sales. Claim compensation replaces an eligible payment left unpaid after failure. Continuation protects remaining contractual services, such as a favorable renewal right held by a customer who has become high risk. Cash for one unpaid claim may leave the last loss unresolved. The mechanisms can complement each other but are not interchangeable.
+
+\paragraph{Exercise 21.6.}
+Prefunding supplies cash before stress at an earlier financing cost. Post-failure assessments collect from survivors who may themselves be weak, making collection procyclical or inadequate. A hybrid's credibility depends on buffers, caps, asset quality, legal access, and timing. Public credit bridges timing but must be repaid through specified levies, taxes, recoveries, or transfers.
+
+\paragraph{Exercise 21.7.}
+A common catastrophe can raise claims, depress assets, reduce tax revenue, and increase other public spending together. A comparison must specify diversification, tax and borrowing capacity, eligible layers and limits, prevention and subsidy incentives, and residual loss. Public authority expands enforcement and financing options while retaining fiscal and political constraints.

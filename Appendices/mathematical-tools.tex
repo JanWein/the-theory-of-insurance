@@ -1,0 +1,137 @@
+\chapter[Mathematical Tools and Notation]{Mathematical Tools and Notation}
+\label{app:tools}
+
+This appendix collects tools used throughout the book. Its purpose is to make the reasoning easier to reconstruct, including the assumptions under which a calculation is valid. The chapter models supply the economic meaning of the variables and the institutional restrictions.
+
+\section{Recurring notation and units}
+
+\begin{center}
+\begin{tabular}{p{0.20\linewidth}p{0.72\linewidth}}
+\toprule
+Symbol & Recurring meaning\\
+\midrule
+$i,n,s,t$ & Individual, pool size, state, and date.\\
+$w_i,c_i,u_i$ & Resources, consumption, and utility.\\
+$X_i,D_i,L$ & Monetary loss, binary loss indicator, and fixed severity.\\
+$p,P,\Pi$ & Loss probability, individual premium, and total premiums.\\
+$b,I(x),T_i$ & Binary indemnity, loss-contingent schedule, and net transfer received.\\
+$K,A,B$ & Contributed capital, available assets, and promised claims.\\
+$Y_i,\alpha$ & Actual indemnity and proportional claim recovery.\\
+$e,\theta,Z$ & Action, private or latent type, and common environment.\\
+$R,r,m$ & Gross asset return, interest rate, and state discount factor.\\
+$\E,\Prob,\Var,\Cov$ & Expectation, probability, variance, and covariance.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Each local model defines additional notation. In particular, treatment $m$ in Chapter~\ref{ch:health} is not a discount factor. The symbol $q$ denotes a quantile level, a coinsurance share, or survival in different explicitly defined settings. Beta-distribution parameters $a,b$ differ from an insurance indemnity $b$. Such local reuse does not identify the underlying economic objects.
+
+Track units before manipulating an equation. A monetary prevention expense reduces consumption; a utility cost enters utility directly. A reserve is a liability valuation, not cash held in addition to the assets. A probability has no currency units; a recovery rate needs a stated denominator and conditioning event. A present value and a payment at a future date require a conversion before they can be added.
+
+\section{Expectations and conditioning}
+
+For finitely many states with probabilities $\pi_s$, expectation is $\E X=\sum_s\pi_sX(s)$. Conditional expectation uses probabilities updated by the specified information. If $\mathcal F$ represents that information, the tower property is
+\begin{equation}
+ \E[\E(X\mid\mathcal F)]=\E X.
+ \label{eq:tools-tower}
+\end{equation}
+For nested information sets $\mathcal F\subseteq\mathcal G$, the conditional version gives $\E[\E(X\mid\mathcal G)\mid\mathcal F]=\E(X\mid\mathcal F)$. This requires the relevant integrability. It is the basis of the posterior-mean martingale and of reserve revaluation under a fixed probability model.
+
+The conditioning event is part of an insurance statement. Average recovery over years with no claim does not describe recovery conditional on a loss. Average population cost does not describe selected purchasers. Average ceded recovery does not establish timely payment in the catastrophe state. Write the event or information set before choosing the average.
+
+Bayes' rule for discrete type $\theta$ and signal $z$ is
+\[
+ \Prob(\theta\mid z)=
+ \frac{\Prob(z\mid\theta)\Prob(\theta)}
+ {\sum_{\theta'}\Prob(z\mid\theta')\Prob(\theta')},
+\]
+when the denominator is positive. For continuous parameters, densities replace probabilities and an integral normalizes the posterior. The likelihood must describe the data actually observed, including exposure, censoring, and strategic reporting when relevant.
+
+\section{Concavity and the value of sharing}
+
+An increasing, concave utility function values resources and dislikes a mean-preserving spread under expected utility. Jensen's inequality states $\E u(C)\leq u(\E C)$ when the expectations exist. One proof uses the supporting-line inequality for differentiable concave $u$:
+\[
+ u(c)\leq u(c_*)+u'(c_*)(c-c_*).
+\]
+Set $c_*=\E C$ and take expectations. With strict concavity and nonconstant $C$, the inequality is strict under the usual domain and integrability conditions.
+
+The same argument works statewise. For identical people and fixed total consumption $Y$, $\sum_i u(c_i)\leq n u(Y/n)$. This establishes efficient equal sharing in that symmetric problem. Voluntary participation requires an additional comparison with each person's outside option; efficiency alone does not supply it.
+
+A certainty equivalent solves $u(\CE)=\E u(C)$ when the inverse exists on the relevant range. The risk premium relative to mean consumption is $\E C-\CE$. For a small zero-mean risk $\epsilon$ around $\overline c$, a second-order expansion gives
+\begin{equation}
+ \E C-\CE\ \simeq\frac12
+ \left[-\frac{u''(\overline c)}{u'(\overline c)}\right]\Var(\epsilon).
+ \label{eq:tools-small-risk}
+\end{equation}
+The bracket is absolute risk aversion. The expansion needs smoothness and control of the approximation error; it is not an exact premium for a large catastrophe or a loss near the boundary of utility's domain.
+
+\section{Variance, dependence, and mixtures}
+
+For finite second moments,
+\begin{equation}
+ \Var\left(\sum_iX_i\right)=\sum_i\Var(X_i)+2\sum_{i<j}\Cov(X_i,X_j).
+ \label{eq:tools-sum-variance}
+\end{equation}
+Independence is sufficient for zero covariance, but zero covariance does not establish independence or exclude tail dependence. For weighted exposures, replace each variance by its squared weight and each covariance by the product of the two weights.
+
+The total-variance identity is
+\begin{equation}
+ \Var(X)=\E[\Var(X\mid Z)]+\Var(\E[X\mid Z]).
+ \label{eq:tools-total-variance}
+\end{equation}
+To see this, write $X-\E X=[X-\E(X\mid Z)]+[\E(X\mid Z)-\E X]$. The cross term has zero expectation after conditioning on $Z$. Conditional independence of $n$ identical losses then gives
+\[
+ \Var(\overline X_n)=\frac{\E[\Var(X_i\mid Z)]}{n}
+ +\Var(\E[X_i\mid Z]).
+\]
+The common component remains as the pool grows. A shared unknown probability, an economic shock, and a mortality trend can each generate such a component, with different economic meanings.
+
+Chebyshev's bound $\Prob(|X-\E X|\geq a)\leq\Var(X)/a^2$ supplies a sufficient convergence argument when variance is finite. Laws of large numbers can hold under weaker conditions; failure of this particular variance argument is not proof that no averaging result exists. Conversely, convergence in probability is not zero shortfall in every possible state of a finite pool.
+
+\section[Optimization and Incentives]{Constrained optimization and implementable choices}
+
+For maximization of a differentiable objective $f(x)$ subject to $g(x)\leq0$, a useful sign convention is
+\[
+ \mathcal L(x,\lambda)=f(x)-\lambda g(x),\qquad\lambda\geq0.
+\]
+Under appropriate regularity, an interior stationarity condition, feasibility, and complementary slackness $\lambda g(x)=0$ are necessary. With concave $f$, convex feasible restrictions, and a valid multiplier satisfying the global supporting conditions, these conditions can also establish global optimality. Without those properties, a stationary point alone does not settle the problem.
+
+Statewise minimization or maximization can simplify a contract problem when a multiplier makes states separable. The state bounds, such as $0\leq I(x)\leq x$, must still be imposed. A deductible or stop-loss result derived under a particular linear cost and verification structure need not survive a fixed claim cost, a state-dependent price, or failure of payment.
+
+Hidden actions add incentive constraints. If only two actions are possible, implementation means comparing their complete utilities, including continuation and costs. A derivative with respect to a fictitious continuous action cannot replace that comparison. For a menu, compare every type's available contracts and outside option. A feasible menu is not automatically a competitive equilibrium: profitable entry and deviations require separate analysis.
+
+At a corner, use the relevant one-sided comparison. At an atom, a quantile or positive-part objective may be nondifferentiable. At an indifference point, state the tie rule or show that a small perturbation preserves the intended behavior. Numerical grids can help identify candidates and check broad deviations, but analytical assumptions and bounds determine what the numerical evidence actually establishes.
+
+\section{The envelope and total policy responses}
+
+If $V(z)=\max_x f(x,z)$ is differentiable at an interior optimum with the required regularity, the envelope gives $V'(z)=f_z(x^*(z),z)$. With constraints depending on $z$, use the corresponding partial derivative of the Lagrangian, including those constraints. The derivative of the reoptimized private choice drops out because its first-order condition is satisfied.
+
+Other endogenous objects need not disappear. A public benefit can change a balanced tax, a coverage rule can change selected membership, and an indemnity can change the action that determines expected costs. Those responses enter the policy comparison through the objective and constraints. The Chapter~\ref{ch:public} tax derivative is an example: individual effort is optimized at a fixed population tax, while the authority's experiment changes that tax through aggregate budget balance.
+
+Where differentiability or uniqueness fails, examine directional changes and alternative branches directly. A numerical derivative near a kink can average two different economic regimes. Check the original objective and feasible choice set before interpreting it as a welfare effect.
+
+\section[Values, Tails, and Dates]{Market values, tails, and payment dates}
+
+A gross safe return $R_f$ converts initial cash into terminal cash. A state discount factor $m\geq0$ prices an eligible payoff $Y$ by $V(Y)=\E[mY]$. For a traded safe unit, $\E m=1/R_f$, and
+\begin{equation}
+ V(Y)=\frac{\E Y}{R_f}+\Cov(m,Y).
+ \label{eq:tools-value-covariance}
+\end{equation}
+The physical expected payoff, its market value, and the policyholder's utility value are different. In incomplete markets, pricing traded assets does not uniquely fix every nontraded insurance liability's value. A model must state the price or valuation criterion it uses.
+
+For loss $B$ and nonnegative available assets $A$, equal-rank aggregate payment is $Y=\min(A,B)$ and missing payment is $(B-A)^+$. These identities are statewise. Expected shortfall of payment, shortfall probability, and recovery conditional on a claim measure different aspects of performance.
+
+For a loss distribution function $F$, define $\operatorname{VaR}_q(B)=\inf\{x:F(x)\geq q\}$, $0<q<1$. Expected shortfall under the convention used in this book is
+\begin{equation}
+ \operatorname{ES}_q(B)=\inf_a\left\{a+\frac{\E(B-a)^+}{1-q}\right\},
+ \label{eq:tools-es}
+\end{equation}
+assuming integrability. When there is probability mass at the quantile, this is generally not the mean conditional on the whole event $B\geq\operatorname{VaR}_q(B)$. Only the necessary fraction of boundary mass enters the worst $1-q$ tail. Chapter~\ref{ch:capital-reserves} provides the discrete calculation.
+
+Discounted solvency does not by itself provide current cash. A payment expected after a project deadline or after a surrender demand cannot finance the earlier obligation without a usable sale, collateral arrangement, or loan. The price, limits, and repayment source of that bridge belong in the resource account. Every multistage model should therefore identify both the valuation date and the dates at which funds are accessible.
+
+\section{Reconstructing a numerical example}
+
+Begin with primitive states, probabilities, actions, and payment dates. Compute physical losses and actual transfers in each state, then verify resource balance and participation. Recalculate prices using the behavior or membership the proposed contract actually induces. Compare all relevant actions, boundaries, and outside options before reporting an optimum.
+
+For a mixture model, enumerate or integrate over both the latent environment and the conditional outcomes. For a financial guarantee, verify the statewise payoff and funding rather than only an average return. For a policy calculation, compare an analytical derivative with a finite difference of the re-solved objective. These checks serve different purposes; agreement with a rearranged version of the same formula is weaker evidence than an independent resource or deviation calculation.

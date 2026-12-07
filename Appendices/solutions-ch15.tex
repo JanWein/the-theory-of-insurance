@@ -1,0 +1,22 @@
+\section[Chapter 15: Guarantees and Default]{Chapter 15: Guarantees, default, and protection}
+
+\paragraph{Exercise 15.1.}
+If $A\geq B$, then $Y=B$, $S_D=0$, and $V_E=A-B$. If $A<B$, then $Y=A$, $S_D=B-A$, and $V_E=0$. Both cases give $Y=B-S_D=A-V_E$. Linearity of the stated pricing functional gives $V(Y)=\E[mB]-\E[mS_D]$. If $B$ varies independently of or jointly with assets, the exercise threshold also varies with the state. An ordinary fixed-strike put on $A$ does not generally pay $(B-A)^+$ for all such states; additional underlying variables or a more complete contingent claim are required.
+
+\paragraph{Exercise 15.2.}
+Loss-conditional underpayment probability is $0.01/0.1=0.1$ in both policies. A's conditional recovery is $0.9(1)+0.1(0)=0.9$ and expected missing payment $0.01(40)=0.4$. B's conditional recovery is $0.9(1)+0.1(0.9)=0.99$ and expected missing payment $0.01(4)=0.04$. Comparing utility additionally requires premiums, consumption utility, resources in the affected states, and the dependence of underpayment on other risks. Average missing payments alone do not supply that information.
+
+\paragraph{Exercise 15.3.}
+With constant state valuation and zero interest, the value change equals the expectation change. Policyholder payments lose $9$ and equity gains $9$, while total asset value remains $100$. The concern is a change after the premium and promise have been fixed, when buyers cannot automatically reprice or prevent the new portfolio. If the portfolio is chosen observably before purchase, buyer participation, pricing and capital commitments must be solved jointly instead. Convex equity payoffs alone do not establish the equilibrium portfolio once those responses are admitted.
+
+\paragraph{Exercise 15.4.}
+The put's up and down payoffs require $120\Delta+F=0$ and $80\Delta+F=20$. Hence $\Delta=-0.5$ and safe maturity amount $F=60$. Initial cost is $-50+60/1.02=8.823529412$. Adding one risky unit gives holdings $0.5$ and $60/1.02$, costing $108.823529412$ and paying $120$ or $100$. The up-state pricing weight is $(102-80)/40=0.55$. A physical up probability $0.7$ instead gives expected put payment $6$, discounted to $5.882352941$; it does not reproduce the hedge's price because it is not the pricing weight. All computations use the stated frictionless trading assumptions.
+
+\paragraph{Exercise 15.5.}
+Promised benefits are $(120,100)$ and unhedged assets $(120,80)$. Actual benefits are $(120,80)$ with shortfalls $(0,20)$. There is no down-state protection from an unfunded extra promise. Financing and holding the full replication strategy raises inception resources to $108.823529412$ and terminal assets to $(120,100)$, so both promises can be met. Trading restrictions, intermediate withdrawals, counterparties and costs would require further changes to that conclusion.
+
+\paragraph{Exercise 15.6.}
+One failure creates scheme claims of $60$, covered by the $80$ fund. Two failures create $120$ of scheme claims, so each receives $80(60/120)=40$. If available fund resources also fall to $50$ in the joint-failure state, each receives $25$. Dependence now affects both the demand on the fund and its available assets. A fund's normal size or a single-insurer failure probability cannot establish protection in that joint state.
+
+\paragraph{Exercise 15.7.}
+Premium volume need not rank expected guarantee claims: portfolios can differ in capital, asset risk, liability tails, recovery rights and correlation with other failures. A risk-sensitive assessment needs the distribution of covered shortfalls, coverage limits, joint failures and accessible assets, as well as an enforceable collection rule. Reimbursement based on realized losses can weaken incentives to control losses or settlement costs if it transfers the resulting bill to the scheme. Predetermined risk measures avoid that exact marginal reimbursement but can be noisy, manipulable or incomplete. The appropriate formula depends on the information and incentives it can implement.

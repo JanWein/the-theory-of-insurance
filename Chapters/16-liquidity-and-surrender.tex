@@ -1,0 +1,139 @@
+\chapter{Liquidity, Surrender, and Crisis}
+\label{ch:liquidity}
+
+A household whose home has burned down needs a payment while it is arranging shelter and rebuilding. A reinsurer's eventual reimbursement may not arrive soon enough. A life insurer's long-term assets may be valuable if held, but a large surrender wave can require their sale today. A derivative that reduces long-term mismatch may demand collateral before its hedging benefit can be realized.
+
+These are liquidity questions. Solvency asks whether resources are sufficient relative to obligations under a stated valuation and horizon. Liquidity asks whether usable resources are available when payments must be made. The two interact because obtaining cash quickly can destroy value or redistribute losses.
+
+\section{Two dates make the distinction visible}
+
+Let date 1 be an early payment date and date 2 final settlement. At date 1 an insurer holds cash $C$ and $Q$ units of an asset that each pay one unit at date 2. In the benchmark, the safe gross return between dates is one. Holding the asset to maturity preserves its unit payment; a forced sale yields only $h$ per unit, where $0<h\leq1$. This reduced-form discount can represent market illiquidity, intermediation costs, or a depressed price during common sales. It is an explicit assumption, not a feature of every default-free asset.
+
+Early obligations are $H$ and remaining final obligations are $B_2$. If $H>C$, the insurer must sell
+\begin{equation}
+ x=\frac{H-C}{h}
+ \label{eq:forced-asset-sale}
+\end{equation}
+units, provided $x\leq Q$. Cash payment is feasible if
+\begin{equation}
+ H\leq C+hQ.
+ \label{eq:liquidity-feasibility}
+\end{equation}
+After the payment and sale, final assets are $Q-x$. Final solvency also requires $Q-x\geq B_2$. If $H\leq C$, no sale is needed and the unused cash $C-H$ remains available at date 2. These are date-specific resource constraints, not just one terminal inequality.
+
+\begin{example}[A solvent promise can be destroyed by a costly sale]
+\label{ex:liquidity-fire-sale}
+Suppose $C=10$, $Q=100$, $H=30$, and $B_2=70$. Without sale discounts, resources exceed the two payments by $10$. If $h=0.8$, selling $25$ units raises the missing $20$ and leaves $75$ for the final obligation: surplus is $5$. If $h=0.5$, selling $40$ units raises the same cash but leaves only $60$ for a final payment of $70$.
+
+The sale has consumed or transferred $20$ of hold-to-maturity value, exceeding the original surplus. Both cases can meet the early payment, but only one can also meet the final obligation. Adequacy under a hold-to-maturity valuation has not guaranteed resilience to an early cash need.
+\end{example}
+
+Where the discount represents a transfer to outside buyers rather than a real resource cost, those buyers gain what the insurer loses. That distinction matters for social welfare. It does not repair the insurer's ability to pay its own policyholders: its remaining assets have still fallen. If the discount instead reflects a genuine deterioration in ultimate payoffs, one must revise the maturity value as well; calling it pure illiquidity would be misleading.
+
+\section{Why insurers can need cash unexpectedly}
+
+A catastrophe can accelerate many claims together. A legal decision can change the pace of settlements. Policyholders can surrender, borrow against policies, or stop paying future premiums. Reinsurance that is ultimately collectible can arrive after the primary insurer must pay. A funding plan relying on timely receipts needs the distribution of that timing, not just the present value of the receivable.
+
+Financial hedges can also create liquidity needs. Suppose a rate change reduces the market value of a liability by $15$ and reduces the value of its hedge by the same amount. Economic surplus may be unchanged. But if the hedge requires $15$ of cash collateral while the liability reduction releases no immediate cash, the insurer faces a current funding need. Collateral posted under a recoverable arrangement remains an economic claim; it is not automatically a $15$ expense. It has become unavailable for other immediate payments.
+
+The relevant cash-flow test includes collateral and settlement dates, credit-line draw conditions, asset encumbrance, and the legal entity that holds the resources. A group's consolidated assets may be adequate while a particular subsidiary cannot move money across a border or out of a ring-fenced pool in time. Pooling cash in a spreadsheet does not remove transfer restrictions.
+
+\section[Surrender and Payment Timing]{Surrender changes both payment dates and obligations}
+
+A surrender right allows a policyholder to exchange continued coverage or a future benefit for a current contractual payment $S$. This can be valuable when household needs change. It also gives the policyholder an option whose exercise may depend on market rates, product alternatives, personal information, and confidence in the insurer.
+
+If $n$ policies each promise a unit final benefit and a fraction $s$ surrender, early surrender outflow is $nsS$ and final benefit obligations fall to $n(1-s)$ in a simple all-or-nothing contract. A liquidity condition with other early obligations $H_0$ and collateral demand $M$ is
+\begin{equation}
+ nsS+H_0+M\leq C+hQ.
+ \label{eq:surrender-liquidity}
+\end{equation}
+This condition does not by itself establish final solvency. Paying surrenders may require costly asset sales, while the remaining policyholders retain their claims. Fees, reserves released, continuation rights, and the legal ranking of early and late claims need separate treatment in a more detailed contract.
+
+An increase in market rates can make an old fixed return less attractive and raise surrender incentives. It can simultaneously lower the sale price of long-duration assets. Falling rates can increase the value of a guarantee and make surrender less attractive, although households may still need cash for other reasons. A fixed lapse rate imposed independently of the financial environment omits these interactions by construction.
+
+\section{A possible coordination failure}
+
+To isolate the feedback from withdrawals to protection, consider a unit mass of otherwise identical policies. Each promises $1$ at date 2 or surrender payment $0.9$ at date 1. Policyholders maximize expected benefit in date 2 money units, with zero interest and no immediate consumption need. The insurer holds cash $0.1$ and illiquid assets paying $1$ in total at date 2. Forced sales obtain half their maturity amount, $h=0.5$.
+
+Assume early surrender payments are served until cash and sale proceeds are exhausted; simultaneous applicants have random queue positions. Any remaining deferred claims are paid from remaining assets at date 2. This payment priority and the ability to make destructive early sales are assumptions of the example, not universal features of insurance insolvency law.
+
+If everyone waits, assets $1.1$ cover final benefits $1$. A single negligible policyholder would receive only $0.9$ by surrendering, so waiting is strictly preferable. The all-wait outcome is an equilibrium of the stated withdrawal game.
+
+If everyone else surrenders, available early funds are only $0.1+0.5(1)=0.6$. A randomly queued applicant has expected payment $0.6$ per policy across the unit mass: two thirds receive $0.9$ and the rest receive zero. Someone who waits while the others exhaust the assets receives zero. Surrender is then preferable. The all-surrender outcome is also an equilibrium. The example establishes two possible outcomes, not uniqueness or an empirical frequency of runs.
+
+The insurer was initially able to meet all final claims if assets were held. The expectation of others' withdrawals made it privately attractive to seek the early payment, and the resulting sales exhausted the institution. A confidence shock can therefore be self-reinforcing under these particular contract and priority rules.
+
+\section[Cash and Final Solvency]{Cash feasibility and final solvency can diverge}
+
+For a surrender fraction $s>1/9$ in the example, cash is exhausted and asset sales are
+\[
+ x=\frac{0.9s-0.1}{0.5}=1.8s-0.2.
+\]
+Provided all surrender requests can be met, final assets are $1.2-1.8s$ and final claims are $1-s$. The difference is
+\begin{equation}
+ E_2=0.2-0.8s.
+ \label{eq:surrender-final-surplus}
+\end{equation}
+All early requests can be met up to $s=2/3$, but full final benefits cease to be feasible above $s=1/4$. Thus a payment system can appear to be meeting every current request while eroding the protection of those who remain. Monitoring only today's cash settlement misses that deterioration.
+
+The model does not turn every insurance contract into a runnable deposit. Many indemnity policies have no right to withdraw the insurer's reserves, and insured events must occur before claims become payable. Even among life products, surrender values, market-value adjustments, taxes, and coverage needs vary. The coordination mechanism applies when the stated rights and funding arrangement permit it. Institutional detail determines whether those conditions exist.
+
+\section[Resilience and Incentives]{Designing resilience changes incentives too}
+
+Holding more readily usable assets raises $C$ and can prevent destructive sales. The opportunity cost depends on the available investments and liabilities; it is not necessarily the asset's quoted yield difference alone. A committed credit facility can add funding if it remains drawable in stress, while an uncommitted promise of future support cannot be treated as cash. Selling an asset, borrowing against it, and pledging it as derivative collateral impose different future claims on the same resources.
+
+A surrender charge or market-value adjustment can reduce the transfer imposed on remaining members by costly exits. It also reduces liquidity for a household with an urgent need and can affect product demand. Notice periods and temporary payment restrictions change the withdrawal game but can interrupt valuable protection. None should be modeled as a free improvement that leaves the policyholder's options unchanged.
+
+Reinsurance can reduce ultimate claims without meeting the timing of primary cash payments. Collateralized protection can improve collectibility but still require trigger verification and settlement. A hedge can improve the final surplus while increasing intermediate cash needs. A coherent design evaluates the full sequence of cash constraints rather than judging each instrument by a single capital number.
+
+\section[First Passage and Ruin]{A path can fail before the final date}
+
+The earlier examples decide cash feasibility at two dates. A repeated underwriting model makes the difference between first failure and final shortfall explicit. Start with liquid resources \(u\geq0\), receive net cash premium \(c\) at the start of each period, and pay the period's claims \(X_t\) when due. In the absence of financing or forced sales, planned surplus after \(t\) periods is
+\[
+ U_t=u+ct-\sum_{j=1}^t X_j .
+\]
+The first crossing \(\tau=\inf\{t\geq1:U_t<0\}\) measures a missed cash constraint. The probability \(\psi_T(u)=\Prob(\tau\leq T)\) counts paths that cross before or at \(T\). The event \(U_T<0\) counts only paths still below zero at that date under the hypothetical continuation of scheduled cash flows. Classical ruin theory studies these path events and, separately, the size of the deficit at ruin \cite{gerbergoovaertskaas1987}.
+
+With independent identically distributed claims and \(\psi_0=0\) on nonnegative surplus, first-period conditioning gives
+\[
+ \psi_{T+1}(u)
+ =\Prob(X_1>u+c)
+   +\int_{[0,u+c]}\psi_T(u+c-x)\,\mathrm dF_X(x),
+\]
+where \(F_X\) is the claim distribution. The continuation term applies only after the first payment has been met. Extending the horizon can increase the first-passage probability even with positive expected premium margin.
+
+\begin{example}[The order of two losses matters]
+\label{ex:finite-ruin}
+Set \(u=15\), \(c=20\), and independent period claims of 40 with probability \(1/4\) and zero otherwise. A large first claim puts resources at \(-5\). A quiet first period gives 35, leaving enough for even a large claim in period two. Thus the chance of crossing zero by date two is \(1/4\). The hypothetical terminal value is negative only after two large claims, probability \(1/16\). A large claim followed by a quiet period and the reverse order both end at 15 on paper. Only the reverse order can finance both payments under the stated constraints. Figure~\ref{fig:ruin-paths} traces these paths.
+\end{example}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{Figures/ruin-paths.pdf}
+\caption[First failure and terminal surplus]{Reversing the order of the same two claims changes whether an insurer can pay at the first date. The dashed segment after the breach represents scheduled cash flows under hypothetical continuation.}
+\label{fig:ruin-paths}
+\end{figure}
+
+The threshold here is a cash constraint chosen for a model. Borrowing, a capital injection, a delayed settlement, or a supervisory intervention can change the stopping rule and the actual payments. The time of a legal insolvency event need not coincide with the first crossing of a modeled balance.
+
+\section[Stress Testing and Cash Flows]{Stress testing as a conditional cash-flow model}
+
+A useful stress specifies joint paths for claims, surrenders, premiums, asset prices, collateral, and recoveries. It then asks at each date which payments are due, which assets are usable, what sales or borrowing are feasible, and how those actions affect later obligations. A single terminal net asset value cannot answer those questions.
+
+Stress assumptions should also be mutually consistent. If a crisis depresses asset sale prices, assuming unlimited borrowing against unchanged collateral values may neutralize the very funding constraint being investigated. If an insurer's reputation deteriorates, assuming both normal surrenders and a large inflow of new premiums can overstate resilience. Group-wide stress should not assume that every entity can simultaneously receive scarce support from every other entity.
+
+Distinguish common exposure from feedback. If two insurers both own bonds that fall after news about the issuer, each is exposed to the same shock. If one must sell to meet collateral calls and its sale moves the market price, the other loses usable collateral or liquidation value because of the first insurer's response. Its own sales may deepen the price decline. A market-wide stress needs assumptions about who buys, the prices at which they buy, and how collateral requirements respond. The individual sale-price fraction \(h\) in the earlier example can summarize one stage of that mechanism.
+
+The IAIS June 2020 application paper discusses liquidity risk identification, stress testing, liquid assets, contingency funding, and reporting \cite{iais2020liquidity}. It explicitly provides application guidance rather than a complete universal liquidity rule. Our cash-sale and surrender games are independent illustrations, not regulatory calibrations. Their purpose is to make the timing and feedback assumptions explicit before moving to risk transfer across institutions.
+
+\section*{Exercises}
+\begin{BookExercises}
+\item\label{ex:liquidity-sale} Reproduce both cases of Example~\ref{ex:liquidity-fire-sale}. Derive the minimum sale-price fraction $h$ that permits both early and final obligations to be met with the stated assets.
+\item\label{ex:liquidity-collateral} Explain why a $15$ recoverable collateral payment can create a liquidity need without being a $15$ economic expense. What information is needed to assess whether the posted collateral can fund another claim?
+\item\label{ex:liquidity-surrender} Derive equation~\eqref{eq:surrender-final-surplus}. Calculate asset sales, remaining assets, and final surplus at $s=0.2$ and $s=0.5$.
+\item\label{ex:liquidity-coordination} Verify that both all-wait and all-surrender are equilibria under the stated priority and random-queue assumptions. Which restrictions prevent this argument from applying to every insurance contract?
+\item\label{ex:liquidity-thresholds} Derive the surrender fractions $1/9$, $1/4$, and $2/3$ and explain the different constraints each represents. Why can honoring current surrender requests weaken later policyholders?
+\item\label{ex:liquidity-reinsurer} A primary insurer must pay a valid claim today and receives an equally large, certain reinsurance recovery in six months. Explain why this can preserve ultimate net worth but fail the current cash constraint. Compare a bridge loan with an outright sale of the receivable.
+\item\label{ex:liquidity-stress} Construct a qualitative stress in which higher rates affect assets, liability values, surrender incentives, and collateral differently. Identify one assumption that would make the stress internally inconsistent.
+\item\label{ex:liquidity-ruin} Enumerate the four two-period paths in Example~\ref{ex:finite-ruin}. Calculate first-crossing and terminal-deficit probabilities, and the smallest initial cash buffer allowing all paths to pay on time.
+\end{BookExercises}

@@ -1,0 +1,129 @@
+\chapter{Data, Privacy, and Solidarity}
+\label{ch:data-solidarity}
+
+A better prediction of claims can improve underwriting without making every policyholder better off. The distinction is especially sharp when new information predicts who will become expensive to insure. If premiums are revised after the information arrives, the insurance contract may remove the uncertainty of a claim while leaving the uncertainty of its future price.
+
+This chapter separates three uses of information: predicting costs, changing decisions that affect costs, and determining who finances them. The same data can do all three. Calling a variable informative does not settle whether it should be used for every purpose. Nor does an appeal to solidarity settle how a voluntary common-price pool remains funded.
+
+\section{Two uncertainties and three dates}
+
+Consider dates $-1$, $0$, and $1$. At date $-1$, otherwise identical people do not yet know a signal $S$ about their own risk. At date $0$, the signal becomes public. At date $1$, the monetary loss $LD$ occurs. Conditional on $S$, the loss probability is $p_S=\Prob(D=1\mid S)$; the prior is $\bar p=\E p_S$. Initial resources $w>L$ and preferences $u$ are common. There are no prevention decisions, expenses, income effects across dates, or state-dependent utility. All indemnities are credibly funded.
+
+If the first contract can be bought only after $S$ is public, costless competitive suppliers offering full coverage charge
+\begin{equation}
+ P_S=Lp_S,\qquad c_S=w-Lp_S.
+ \label{eq:classification-consumption}
+\end{equation}
+Consumption no longer depends on whether the claim occurs conditional on $S$. It still depends on which rating category the person enters. That remaining uncertainty is reclassification risk.
+
+Suppose instead a binding agreement can be made before $S$ is known. A supplier commits to the full indemnity and a common premium $L\bar p$. With the stated costless credible funding, consumption is $w-L\bar p$. The agreement now covers both the claim uncertainty and the financial consequence of learning an expensive risk type. Its sustainability requires commitment to the agreed funding, not just a promise to charge everyone a low premium later.
+
+\begin{proposition}[The cost of uninsurable classification risk]
+\label{prop:classification-risk}
+Under the assumptions above, a binding prior full-insurance contract gives weakly greater ex ante expected utility than contracts priced after the public signal:
+\begin{equation}
+ u(w-L\bar p)\geq\E u(w-Lp_S).
+ \label{eq:classification-jensen}
+\end{equation}
+The inequality is strict if $u$ is strictly concave and $p_S$ is nonconstant.
+\end{proposition}
+\begin{proof}
+The mean of consumption in equation~\eqref{eq:classification-consumption} is $w-L\E p_S=w-L\bar p$. Jensen's inequality gives the result. The prior contract preserves that mean and removes its signal-induced variation.
+\end{proof}
+
+This result is an ex ante comparison for identical people before information. It is not a statement that every person, after learning her type, prefers a common premium. Those with favorable signals would generally prefer their cheaper category-specific contracts. The date at which welfare and participation are evaluated is indispensable.
+
+\begin{example}[Insurance against the price of insurance]
+\label{ex:classification-log}
+Let $w=100$, $L=40$, $u(c)=\log c$, and let $p_S$ equal $0.05$ or $0.15$ with equal probability. Rating after the signal gives premiums $2$ and $6$, with consumption $98$ and $94$. Before the signal, the common fair premium is $4$ and certain consumption is $96$.
+
+Expected utility after classification is
+\[
+ \tfrac12\log98+\tfrac12\log94\simeq4.564131,
+\]
+below $\log96\simeq4.564348$. The corresponding certainty equivalent is $\sqrt{98\cdot94}\simeq95.97916$. Expected claims have not increased. The difference is the risk of a future premium, which a contract bought only after classification cannot insure retroactively.
+\end{example}
+
+\section[Classification and Future Premiums]{More accurate information can widen future premiums}
+
+Let $Z$ be a refinement of $S$, meaning that observing $Z$ includes all information in $S$. Posterior probabilities then satisfy
+\begin{equation}
+ \E[p_Z\mid S]=p_S.
+ \label{eq:posterior-martingale}
+\end{equation}
+Conditional Jensen implies
+\[
+ \E[u(w-Lp_Z)\mid S]\leq u(w-Lp_S).
+\]
+Taking expectations gives lower or equal prior utility under finer classification in this special setting. Prediction improves while the distribution of premiums becomes more dispersed. In fact,
+\[
+ \Var(p_Z)=\Var(p_S)+\E[\Var(p_Z\mid S)].
+\]
+The added conditional variance measures the extra classification dispersion for this nested information structure.
+
+There is no contradiction with the value of information in a fixed decision problem. If a person can keep the same feasible choices and ignore an additional signal, optimal expected utility cannot fall merely because she knows more. Here the available prices change with the public information. One person's ability to ignore it does not force the rest of the market to quote the old common price.
+
+The conclusion also relies on fixed losses and fixed decisions. Information that supports treatment, prevention, safer design, or more reliable claims processing can create real gains. A complete assessment compares these gains with classification risk, data costs, incentive changes, and redistribution. More accurate prediction is neither a complete welfare theorem nor an intrinsically harmful activity.
+
+\section{Information that makes prevention useful}
+
+An elementary example separates decision value from classification. Suppose a prevention action costs $k=0.5$ in money and reduces loss probability by $0.02$ for half the population, while having no effect for the other half. The loss is $L=40$. Before learning which group responds, the expected loss reduction from the action is only $0.5(0.02)40=0.4$, below its cost. Doing nothing minimizes expected total resource cost.
+
+A perfectly informative test permits the action only for responders. Expected claim savings are still $0.4$ per person, but expected prevention costs are now $0.25$. The information creates a gross expected resource gain of $0.15$ per person. A test costing more than $0.15$ would eliminate this gain in the risk-neutral resource calculation. Utility, financing, imperfect accuracy, and the incentive to take the recommended action would need to be added for a complete insurance allocation.
+
+This is a productive use of information: it changes what resources are lost. By contrast, merely moving someone from a premium of $4$ to a premium of $6$ does not itself prevent a claim. A data system may simultaneously target prevention and revise prices. The two effects should be measured separately even when the same variable drives both.
+
+\section{What solidarity commits to}
+
+A common premium makes a transfer from below-average to above-average expected claims. In a group with type-specific probabilities $p_\theta$, full coverage, and premium $L\bar p$, the expected transfer received by type $\theta$ relative to its own claim cost is
+\begin{equation}
+ t_\theta=L(p_\theta-\bar p),\qquad \E t_\theta=0.
+ \label{eq:solidarity-transfer}
+\end{equation}
+This identity is a budget, not an ethical ranking of the transfer. It describes exactly which expected burdens are shared. It also distinguishes three arrangements that can look similar in current accounts: risk sharing agreed before types are known, redistribution across known types, and redistribution across people with different incomes. Their welfare arguments and participation problems can differ.
+
+After types are known, a low-risk person may leave a voluntary common-premium contract. A rule prohibiting the use of one characteristic for prices does not remove every way of selecting members: benefits, service access, marketing, contract complexity, and supplementary products can all affect membership. Chapter~\ref{ch:screening} explains why selective entry threatens some cross-subsidies. A solidarity arrangement therefore needs an institution that funds the transfer and limits relevant deviations.
+
+Possibilities include compulsory participation, tax-financed subsidies, broad group contracts, risk-adjusted transfers between suppliers, and binding agreements made before classification. Each relocates a participation or commitment constraint. For instance, tax financing broadens the payer population; a long-term contract must survive future opportunities to cancel; a group contract can lose members if employment ends. Their merits cannot be decided by the common-premium identity alone.
+
+\section{Fairness has more than one object}
+
+An actuarially fair price equals an expected cost under a specified information set. A prior fair premium, a category-specific fair premium, and a premium fair for the selected buyers of one contract may all be different. The adjective therefore needs its conditioning information.
+
+Other fairness criteria concern outcomes and rights rather than prediction. A society may value access to basic protection, restrict the use of characteristics outside personal control, or put greater welfare weight on people with low resources. These criteria can justify transfers that are not actuarially neutral for every known individual. Making that choice explicit is more informative than treating a predictor's statistical accuracy as a moral decision rule.
+
+Even statistical objectives can conflict. If two groups have different underlying risk distributions, a common decision threshold need not produce equal error rates. To see the arithmetic, let $f$ be a common false-positive rate and $t$ a common true-positive rate of a binary risk flag. In a group with event prevalence $p$, its positive predictive value is
+\begin{equation}
+ \Prob(D=1\mid\text{flag})=\frac{tp}{tp+f(1-p)}.
+ \label{eq:predictive-value-prevalence}
+\end{equation}
+Unless the test is in a degenerate case, different prevalences give different predictive values despite equal error rates. This calculation does not establish a universal impossibility theorem about every fairness definition. It demonstrates why a pricing or access policy must specify which metric it seeks to equalize and why.
+
+\section{Privacy, disclosure, and strategic data}
+
+Information can be privately costly even when accurate. A person may dislike revealing health, location, behavior, or family information; a breach can expose losses outside the contract. If a data-based policy gives monetary certainty equivalent $CE_d$ but imposes a privacy cost $\chi$ measured in money under an additive money-metric specification, its adjusted value is $CE_d-\chi$. This is a declared preference specification, not a way to infer privacy costs from refusal alone.
+
+Voluntary disclosure also changes the meaning of nondisclosure. Suppose a perfectly verifiable test reveals low or high risk, the test is costless and available to everyone, and low risks can disclose their favorable result. If prices reflect expected claims given what is disclosed, silence becomes evidence against a favorable result. A supposed common price for silent applicants may then fail to pool both types. The inference changes if testing is costly, access differs, the result is noisy, or silence can reflect a genuine privacy preference. One must model the disclosure decision and the insurer's beliefs together.
+
+Pricing a telematics score can reward safer behavior or induce people to optimize the score itself. A health score can partly reflect access to treatment. A model of either system should specify how actions change recorded information and actual losses, then check incentives at the resulting prices.
+
+A genetic result can predict a future diagnosis before symptoms appear and may reveal information about relatives who never sought a policy. The value of information for prevention and treatment can therefore coexist with costs from future repricing, involuntary disclosure, or avoidance of testing. Choosing which parties may use a result for which purpose changes both what they learn and the actions they take before underwriting.
+
+Data also introduce operational and model risk for the insurer: missing values, drift, errors in linkage, dependence on a vendor, and shared model failures can undermine promised decisions. The policyholder's relevant outcome is actual contract performance, including correction of errors and access to a claim. Such failures belong beside financial default when studying credible protection.
+
+\section{Institutions and further reading}
+
+Hirshleifer \cite{hirshleifer1971} distinguishes private information incentives from social value. Our three-date result fixes loss distributions and funding.
+
+EIOPA's August 2025 AI governance communication discusses data governance, fairness, explainability, cybersecurity, and oversight \cite{eiopa2025ai}. These concerns apply to how a pricing system is operated and to the decisions it shapes.
+
+\section*{Exercises}
+\begin{BookExercises}
+\item\label{ex:data-classification} Verify all premiums, expected utilities, and the certainty equivalent in Example~\ref{ex:classification-log}. Explain why known low risks may reject the common premium despite the prior utility gain.
+\item\label{ex:data-refinement} Derive equation~\eqref{eq:posterior-martingale} for nested information and prove the conditional-Jensen comparison. Give two assumptions whose relaxation could overturn the welfare ranking.
+\item\label{ex:data-prevention} Verify the $0.15$ resource value of the responder test. If its accuracy is imperfect, what joint probabilities would be needed to value a rule that treats only positive tests?
+\item\label{ex:data-transfers} For probabilities $0.05$ and $0.15$ in equal shares, calculate the expected transfers under common full coverage. Distinguish an agreement before the signal from redistribution after it.
+\item\label{ex:data-fairness} Set $t=0.8$, $f=0.1$, and prevalences $0.05$ and $0.2$. Calculate both positive predictive values. Explain which statistical properties are equal and which are not.
+\item\label{ex:data-disclosure} With costless, universal, perfectly verifiable testing, explain why nondisclosure cannot be assumed to preserve a representative mix. Give a modification that can allow favorable types to remain silent.
+\item\label{ex:data-privacy} A data-based policy has certainty equivalent $97.2$, versus $96.8$ for a policy without data collection. Under the chapter's additive money-metric privacy specification, find the largest privacy cost for which the former is preferred. Explain why different beliefs about claim payment could produce the same observed refusal.
+\end{BookExercises}

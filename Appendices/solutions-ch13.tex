@@ -1,0 +1,25 @@
+\section[Chapter 13: Reserves, Equity, and Security]{Chapter 13: Reserves, equity, and the cost of security}
+
+\paragraph{Exercise 13.1.}
+Initial surplus is $120-100=20$. Revising the liability to $110$ lowers surplus to $10$ with no cash movement. Paying a correctly reserved $10$ reduces assets to $110$ and remaining liabilities to $100$, leaving surplus $10$. The payment needs usable assets at its due date. A reserve measures obligations already set against those assets; adding it to assets would double-count funding. This example holds all other information, expenses and valuation effects fixed.
+
+\paragraph{Exercise 13.2.}
+Since $C_t$ is known at $t$, $C_t+R_t=\E[B\mid\mathcal F_t]$. For $s<t$, iterated expectations gives $\E[C_t+R_t\mid\mathcal F_s]=\E[B\mid\mathcal F_s]=C_s+R_s$. This is a martingale under the maintained true, integrable, fixed probability model. A development factor estimated from incomparable old cohorts need not equal the true conditional expectation for a new reporting regime. Its forecast error does not contradict the martingale theorem; it violates the proposed statistical identification of the reserve with the relevant conditional mean.
+
+\paragraph{Exercise 13.3.}
+Each separate distribution has probability $0.96$ at zero and $0.04$ at $100$, so its $95$ percent quantile is zero. The sum has masses $0.9216$, $0.0768$, and $0.0016$ at $0,100,200$. Its $95$ percent quantile is $100$. Expected losses remain $4$ per line and $8$ in total, by linearity of expectation; that identity does not require independence. The quantile failure concerns the chosen tail cutoff, not an increase in the expected total caused by combining the lines.
+
+\paragraph{Exercise 13.4.}
+For each line, evaluate the threshold formula at $a=0$: expected shortfall is $0+4/0.05=80$. For the sum, a minimizing threshold is $a=100$, giving $100+0.0016(100)/0.05=103.2$. The upper five percent includes all probability at $200$ and only part of the atom at $100$; conditioning on the whole event $Z\geq100$ would use too much probability. For arbitrary thresholds $a,b$, the positive-part inequality in the chapter bounds the expression for $\operatorname{ES}_q(X+Y)$ at $a+b$ by the sum of the two separate expressions. Taking infima, or arbitrarily close minimizing thresholds if necessary, gives subadditivity. Integrability makes the quantities finite.
+
+\paragraph{Exercise 13.5.}
+For $0\leq K\leq80$, expected missing payment is $0.09(80-K)+0.01(280-K)=10-0.1K$, so $C(K)=10-0.08K$. For $80\leq K\leq280$, it is $0.01(280-K)$, giving $C(K)=2.8+0.01K$. Beyond $280$, shortfall is zero and $C(K)=0.02K$. The unique minimum is $K=80$, value $3.6$. Claims exceed assets $100$ only in the $300$ state, so default probability is $0.01$ and expected missing payment is $2$. Zero-default funding needs $K=280$ and has value $5.6$ in this objective. The calculation does not choose the penalty coefficient or a regulatory confidence level.
+
+\paragraph{Exercise 13.6.}
+With inception expense $G_0$, the resource account is $\sum_iY_i+V_E=K+\Pi-G_0$. Taking expectations and substituting $\E V_E=(1+\kappa)K$ gives $\Pi=\E\sum_iY_i+G_0+\kappa K$. The principal $K$ remains invested and, subject to claim losses, returns to its owners through the residual. Treating the entire contribution as a consumed cost would ignore that residual and generally overstate the premium. The excess-cost assumption itself must still be justified for the application; it is not an automatic risk charge for a risk-neutral investor.
+
+\paragraph{Exercise 13.7.}
+One needs the joint distribution of each new line with all existing assets and claims, the capital horizon and confidence level, expected premiums and expenses, and the allocation rule. A line concentrated in the existing severe-loss states can increase the pooled tail much more than an equal-mean line paying in quiet states. Mean claims alone do not describe that dependence. Neither direction nor magnitude of a particular quantile allocation follows without the distribution: atoms can move a quantile abruptly, whereas expected shortfall also weights severity. An allocation convention must be distinguished from actual incremental funding and from a competitive premium.
+
+\paragraph{Exercise 13.8.}
+Using matched cohorts gives \(f_1=135/90=1.5\) and \(f_2=72/60=1.2\). Forecast ultimate amounts are \(72,90,108\); subtracting the latest paid amounts \(72,75,60\) gives \(0,15,48\). For the youngest cohort, payments of \(99-60=39\) and a reserve change of \(19.8-48=-28.2\) raise incurred claims by \(10.8\). The fall in the reserve measures the net change in remaining unpaid claims, while the increase in estimated ultimate measures the adverse development.

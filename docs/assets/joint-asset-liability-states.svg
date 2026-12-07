@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="400" height="207" preserveAspectRatio="xMinYMin meet" viewBox="0 0 400 207" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="400" height="207"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-207)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="27" width="193" height="180" rx="5" ry="5" style="stroke: none; stroke-linecap: butt; stroke-width: 0.9; fill: rgb(97%,98%,96%); fill-rule: evenodd;"/>
+			<text x="11" y="188" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(7%,16%,16%); stroke:none;" transform="translate(0,376) scale(1,-1)">Assets match claims</text>
+			<path d="M 13,66 L 181,66 Z" style="stroke: rgb(70%,79%,77%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<rect x="22" y="66" width="24" height="66.39999999999998" style="stroke: none; stroke-linecap: butt; stroke-width: 0.9; fill: rgb(4%,40%,38%); fill-rule: evenodd;"/>
+			<rect x="50" y="66" width="24" height="58.099999999999994" style="stroke: rgb(7%,16%,16%); stroke-linecap: butt; stroke-width: 0.9; fill: none; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<text x="28.996" y="136.39999999999998" style="font-family: Helvetica; font-size: 9px;fill: rgb(4%,40%,38%); stroke:none;" transform="translate(0,272) scale(1,-1)">80</text>
+			<text x="56.996" y="128.1" style="font-family: Helvetica; font-size: 9px;fill: rgb(7%,16%,16%); stroke:none;" transform="translate(0,256) scale(1,-1)">70</text>
+			<text x="25.7475" y="50" style="font-family: Helvetica; font-size: 9px;fill: rgb(7%,16%,16%); stroke:none;" transform="translate(0,100) scale(1,-1)">Low claims</text>
+			<rect x="106" y="66" width="24" height="99.6" style="stroke: none; stroke-linecap: butt; stroke-width: 0.9; fill: rgb(4%,40%,38%); fill-rule: evenodd;"/>
+			<rect x="134" y="66" width="24" height="91.30000000000001" style="stroke: rgb(7%,16%,16%); stroke-linecap: butt; stroke-width: 0.9; fill: none; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<text x="110.494" y="169.6" style="font-family: Helvetica; font-size: 9px;fill: rgb(4%,40%,38%); stroke:none;" transform="translate(0,339) scale(1,-1)">120</text>
+			<text x="138.494" y="161.3" style="font-family: Helvetica; font-size: 9px;fill: rgb(7%,16%,16%); stroke:none;" transform="translate(0,322) scale(1,-1)">110</text>
+			<text x="108.7485" y="50" style="font-family: Helvetica; font-size: 9px;fill: rgb(7%,16%,16%); stroke:none;" transform="translate(0,100) scale(1,-1)">High claims</text>
+			<text x="11" y="34" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(4%,40%,38%); stroke:none;" transform="translate(0,68) scale(1,-1)">No shortfall</text>
+			<rect x="207" y="27" width="193" height="180" rx="5" ry="5" style="stroke: none; stroke-linecap: butt; stroke-width: 0.9; fill: rgb(97%,98%,96%); fill-rule: evenodd;"/>
+			<text x="218" y="188" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(7%,16%,16%); stroke:none;" transform="translate(0,376) scale(1,-1)">Assets fall as claims rise</text>
+			<path d="M 220,66 L 388,66 Z" style="stroke: rgb(70%,79%,77%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<rect x="229" y="66" width="24" height="99.6" style="stroke: none; stroke-linecap: butt; stroke-width: 0.9; fill: rgb(4%,40%,38%); fill-rule: evenodd;"/>
+			<rect x="257" y="66" width="24" height="58.099999999999994" style="stroke: rgb(7%,16%,16%); stroke-linecap: butt; stroke-width: 0.9; fill: none; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<text x="233.494" y="169.6" style="font-family: Helvetica; font-size: 9px;fill: rgb(4%,40%,38%); stroke:none;" transform="translate(0,339) scale(1,-1)">120</text>
+			<text x="263.996" y="128.1" style="font-family: Helvetica; font-size: 9px;fill: rgb(7%,16%,16%); stroke:none;" transform="translate(0,256) scale(1,-1)">70</text>
+			<text x="232.7475" y="50" style="font-family: Helvetica; font-size: 9px;fill: rgb(7%,16%,16%); stroke:none;" transform="translate(0,100) scale(1,-1)">Low claims</text>
+			<rect x="313" y="66" width="24" height="66.39999999999998" style="stroke: none; stroke-linecap: butt; stroke-width: 0.9; fill: rgb(4%,40%,38%); fill-rule: evenodd;"/>
+			<rect x="341" y="66" width="24" height="91.30000000000001" style="stroke: rgb(7%,16%,16%); stroke-linecap: butt; stroke-width: 0.9; fill: none; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<rect x="341" y="132.39999999999998" width="24" height="24.900000000000006" style="stroke: rgb(65%,29%,16%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(96%,90%,87%); fill-rule: evenodd;"/>
+			<path d="M 341,156.4 L 341.9,157.3 Z" style="stroke: rgb(65%,29%,16%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 341,150.4 L 347.9,157.3 Z" style="stroke: rgb(65%,29%,16%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 341,144.4 L 353.9,157.3 Z" style="stroke: rgb(65%,29%,16%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 341,138.4 L 359.9,157.3 Z" style="stroke: rgb(65%,29%,16%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 341,132.4 L 365,156.4 Z" style="stroke: rgb(65%,29%,16%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 347,132.4 L 365,150.4 Z" style="stroke: rgb(65%,29%,16%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 353,132.4 L 365,144.4 Z" style="stroke: rgb(65%,29%,16%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 359,132.4 L 365,138.4 Z" style="stroke: rgb(65%,29%,16%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="319.996" y="136.39999999999998" style="font-family: Helvetica; font-size: 9px;fill: rgb(4%,40%,38%); stroke:none;" transform="translate(0,272) scale(1,-1)">80</text>
+			<text x="345.494" y="161.3" style="font-family: Helvetica; font-size: 9px;fill: rgb(7%,16%,16%); stroke:none;" transform="translate(0,322) scale(1,-1)">110</text>
+			<text x="315.7485" y="50" style="font-family: Helvetica; font-size: 9px;fill: rgb(7%,16%,16%); stroke:none;" transform="translate(0,100) scale(1,-1)">High claims</text>
+			<text x="218" y="34" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(65%,29%,16%); stroke:none;" transform="translate(0,68) scale(1,-1)">Shortfall 30 in high state</text>
+			<rect x="26" y="9" width="14" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 0.9; fill: rgb(4%,40%,38%); fill-rule: evenodd;"/>
+			<text x="48" y="10" style="font-family: Helvetica; font-size: 9px;fill: rgb(31%,39%,39%); stroke:none;" transform="translate(0,20) scale(1,-1)">Assets</text>
+			<path d="M 145,13 L 162,13 Z" style="stroke: rgb(7%,16%,16%); stroke-linecap: butt; stroke-width: 1.7; stroke-dasharray: 5, 3;"/>
+			<text x="167" y="10" style="font-family: Helvetica; font-size: 9px;fill: rgb(31%,39%,39%); stroke:none;" transform="translate(0,20) scale(1,-1)">Claims promised</text>
+			<rect x="281" y="9" width="14" height="8" style="stroke: rgb(65%,29%,16%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(96%,90%,87%); fill-rule: evenodd;"/>
+			<path d="M 281,11 L 287,17 Z" style="stroke: rgb(65%,29%,16%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 285,9 L 293,17 Z" style="stroke: rgb(65%,29%,16%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 291,9 L 295,13 Z" style="stroke: rgb(65%,29%,16%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="303" y="10" style="font-family: Helvetica; font-size: 9px;fill: rgb(31%,39%,39%); stroke:none;" transform="translate(0,20) scale(1,-1)">Shortfall</text>
+		</g>
+	</g>
+</svg>

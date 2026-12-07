@@ -1,0 +1,32 @@
+\section[Chapter 12: Demand and Affordability]{Chapter 12: Trust, complexity, and affordability}
+
+\paragraph{Exercise 12.1.}
+The utility at $\widehat t=0$ is $A=0.9\sqrt{96}+0.1\sqrt{56}$. Increasing trust adds $0.1\widehat t(\sqrt{96}-\sqrt{56})$. With uninsured utility $U_0=9+0.1\sqrt{60}$, the threshold is
+\[
+ \widehat t^*=\frac{U_0-A}{0.1(\sqrt{96}-\sqrt{56})}
+       \simeq0.8990674164.
+\]
+Subjective nonpayment changes evaluated demand; it need not change supplier costs or actual outcomes. Actual nonpayment reduces claims paid and leaves the buyer exposed precisely when a loss occurs. A welfare calculation must choose the relevant beliefs and actual payment process explicitly. An advertising-induced change in beliefs is not automatically an improvement in actual protection.
+
+\paragraph{Exercise 12.2.}
+Rearranging the current budget gives $P=y_0+d-z-c_0$. Thus $P\leq y_0+\bar d-\underline c_0$ because $z\geq0$. The new current-budget upper bound is $3+2-1=4$. It is reached only with maximal borrowing and zero productive outlay. Future repayment, future admissible consumption, and the utility trade-off still matter. The bound establishes necessary current cash feasibility, not optimal purchase or full intertemporal feasibility without further data.
+
+\paragraph{Exercise 12.3.}
+Holding optimally chosen $z,d$ fixed in the partial derivatives, $V_P=-u_0'(c_0)$ and $V_b=\beta\E[D u_1'(c_1)]$. The chain rule for $P=qb$ gives equation~\eqref{eq:intertemporal-coverage-margin}. Indemnity must arrive in date-1 loss states as stated, and the premium at date 0. The value function must be differentiable at the optimum, relevant consumption constraints slack for these unconstrained envelope expressions, and the feasible set for $z,d$ independent of $P,b$ except through the stated budgets. Binding consumption bounds require multipliers or directional derivatives. At an interior $z$, differentiating directly gives the chapter's investment condition.
+
+\paragraph{Exercise 12.4.}
+With a common base premium $P_H$, the expected exponential consumption term for deductible $d$ is proportional to $1-p+pe^{ad}$. Indifference gives $e^{a\Delta P}(1-p+pe^{ad_L})=1-p+pe^{ad_H}$, yielding the formula. For the numerical inputs the threshold is $a\simeq0.002343593598$ per money unit. The risk-neutral value is $0.04(1000-500)=20$. To check uniqueness, write the formula as
+\[
+ \Delta P^*(a)=\int_{d_L}^{d_H}
+       \frac{pe^{ax}}{1-p+pe^{ax}}\,dx.
+\]
+For $0<p<1$ and $0<d_L<d_H$, the integrand increases strictly with $a$. The value increases continuously from $20$ to $500$, so there is exactly one positive crossing of $100$. Interpreting this as a preference estimate requires the stated loss, financing, belief, and background-risk assumptions.
+
+\paragraph{Exercise 12.5.}
+The likelihood is proportional to $t^s(1-t)^{n-s}$; multiplying by the beta prior yields posterior parameters $a_0+s$ and $b_0+n-s$. The mean is $(a_0+s)/(a_0+b_0+n)$. A year without a loss does not require the supplier to settle a valid claim, so in this model it supplies no new Bernoulli observation about conditional payment reliability. Learning from other information is possible, but requires another likelihood. The update assumes correctly identified valid claims, comparable independent settlements conditional on a common $t$, and a representative observation process; selective reporting can invalidate it.
+
+\paragraph{Exercise 12.6.}
+At fixed prices, a reduced comparison cost can permit a better policy choice net of that cost. If low-claim members disproportionately move out of a comprehensive plan, its selected average claims rise and later premiums can increase for remaining members. Overall welfare needs risk and preference distributions, the actual decision friction, available contracts, the insurer pricing rule and market structure, risk adjustment and subsidies, financing, and a money-metric or utility-based welfare criterion. The direction cannot be inferred from the number of people switching alone.
+
+\paragraph{Exercise 12.7.}
+Loss-state consumption is $w-P-L+b+\rho(L-b)=w-P-(1-\rho)(L-b)$. Holding the premium fixed, its derivative with respect to $b$ is $1-\rho$. Some additional private payment displaces aid rather than increasing consumption. This conclusion requires aid to be paid as specified and available after the same loss. If aid is fixed independently of private coverage, the derivative is one; if aid is uncertain or fails with the disaster, its joint distribution with the loss and private payment is needed. The premium response and public financing costs remain part of a full welfare comparison.

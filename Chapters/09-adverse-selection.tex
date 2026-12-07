@@ -1,0 +1,125 @@
+\chapter[Private Information and Selection]{Private Information and Adverse Selection}
+\label{ch:adverse-selection}
+
+A collective does not acquire a representative membership merely by opening its doors. People who expect to claim more may find a given premium particularly attractive. If people with smaller expected claims leave, the average cost of those who remain rises. A price intended to cover an average population can consequently fail to cover the population that actually buys.
+
+This is a problem of membership before it is a problem of diversification. An arbitrarily large collection of selected risks can have a very predictable average claim and still be unprofitable at the wrong premium. Conversely, a heterogeneous collective can function well if its funding and participation arrangements accommodate the heterogeneity. We therefore retain the loss and consumption model, but make the distribution of members an outcome of choice.
+
+\section{A risk type is information, not an action}
+
+Let $\theta\in\{\ell,h\}$ denote a person's privately known type, with loss probabilities $0<p_\ell<p_h<1$. Type is learned before purchase. The insurer observes the population share $\pi$ of high types, but cannot distinguish individuals. Everyone has wealth $w>L$, the same strictly increasing, strictly concave utility $u$, and the same monetary loss $L$. There is no prevention decision in this chapter. The promise is credible and the loss is verifiable.
+
+A contract $C=(P,b)$ gives
+\begin{equation}
+ U_\theta(C)=(1-p_\theta)u(w-P)
+       +p_\theta u(w-P-L+b),\qquad
+ \Pi_\theta(C)=P-p_\theta b.
+ \label{eq:type-utility-profit}
+\end{equation}
+The second expression is expected underwriting profit before expenses. It uses actual payments, which equal promised payments under the maintained credibility assumption. Learning a type does not cause the loss probability to change. Hidden action in Chapter~\ref{ch:moral-hazard} did change it. Both problems may coexist, but their incentive constraints are different.
+
+If type were observable and prices could depend on it, credible competition without expenses would offer $b=L$ at $P=p_\theta L$. This is a useful benchmark, not an assertion that individually differentiated prices are the desired social arrangement. It measures the information cost relative to a particular allocation of expected burdens.
+
+\section{A pool that cannot retain its intended members}
+
+First restrict suppliers to one product: full coverage, purchased or rejected. The maximum premium acceptable to type $\theta$ is
+\begin{equation}
+ v_\theta=w-u^{-1}\big((1-p_\theta)u(w)
+                         +p_\theta u(w-L)\big).
+ \label{eq:type-reservation-premium}
+\end{equation}
+Strict risk aversion implies $v_\theta>p_\theta L$. It does not imply $v_\ell$ exceeds the average claim of a mixed pool.
+
+\begin{example}[A predictable pool with an unsustainable price]
+Let $w=100$, $L=40$, $u(c)=\sqrt c$, $p_\ell=0.05$, $p_h=0.25$, and $\pi=0.3$. If everyone joins, expected claims per person are
+\[
+ \bar p L=[0.7(0.05)+0.3(0.25)]40=4.4.
+\]
+But reservation premiums are approximately $v_\ell=2.24133$ and $v_h=10.95262$. At $P=4.4$, low types reject full coverage. The remaining buyers cost $10$ each in expectation. Charging $10$ supports a high-type-only market: high types still buy and low types still abstain. A full-coverage price low enough to attract low types cannot cover the mixed pool's costs.
+
+Under the stated product restriction, insurance survives for high types, while low types lose access to a mutually beneficial transaction at their own expected cost. This conclusion concerns an extensive margin of purchase. It is not yet a result about all possible partial-coverage contracts.
+\end{example}
+
+There is a useful comparison with Chapter~\ref{ch:risk-sharing}. Sharing realized losses equally can reduce dispersion within a group, but it does not automatically make every risk type willing to join that group. A low-risk person's decision compares both the reduction in consumption uncertainty and the expected transfer to others. Pooling technology and participation are separate constraints.
+
+\section{The premium determines the claims distribution}
+
+For a fixed product with indemnity $b$, let $v_\theta(b)$ be willingness to pay. Write $a_\theta(P)=\ind\{v_\theta(b)\geq P\}$, using purchase on indifference. With type distribution $F$, the enrolment mass and average expected claim are
+\begin{align}
+ Q(P)&=\int a_\theta(P)\,dF(\theta),\label{eq:selection-demand}\\
+ AC(P)&=\frac{\int p_\theta b\,a_\theta(P)\,dF(\theta)}{Q(P)},
+ \qquad Q(P)>0.\label{eq:selected-average-cost}
+\end{align}
+A candidate competitive premium satisfies $P=AC(P)$, plus any actual expense per enrollee. The integral is over those who buy. Replacing it with an unconditional population average assumes away selection.
+
+The fixed-point equation is necessary for break-even with the selected membership. Alone it does not establish an equilibrium against every price deviation. A lower price may attract a different mix, and a higher price may retain only expensive buyers. Contract variation adds further deviations in Chapter~\ref{ch:screening}. Institutions also matter: a premium fixed for a year, an employer contribution, a mandate, or restrictions on entry change the feasible adjustment process.
+
+A supposed ``death spiral'' is therefore a mechanism to investigate, not an automatic implication of heterogeneous risk. One can ask whether a repricing rule $P_{t+1}=AC(P_t)$ moves toward an equilibrium, away from it, or across a discontinuity in take-up. A static zero-profit condition and the stability of a chosen adjustment rule are distinct questions.
+
+\section{Average costs and the marginal member}
+
+For a transparent continuous example, rank a unit mass of potential buyers by decreasing willingness to pay. Let $q$ denote the mass insured, let $v(q)$ be the marginal buyer's willingness to pay, and let $k(q)$ be that buyer's expected claim cost. These are functions along the demand ranking, not a technological production schedule independent of membership. The average cost of the first $q$ buyers is
+\begin{equation}
+ AC(q)=\frac1q\int_0^q k(x)\,dx,
+ \qquad AC'(q)=\frac{k(q)-AC(q)}q.
+ \label{eq:ranked-selection-cost}
+\end{equation}
+When expensive risks are willing to pay more, $k(q)$ decreases along this ranking. The marginal entrant then costs less than the existing pool's average, so $AC'(q)<0$. At an interior uniform-price zero-profit allocation, $v(q)=AC(q)$.
+
+For welfare comparisons in this reduced-form diagram, additionally assume money-metric values have no relevant income effects, transfers can be financed without extra resource costs, and claims are the only production cost. The transferable surplus from covering the first $q$ buyers is
+\begin{equation}
+ W(q)=\int_0^q[v(x)-k(x)]\,dx.
+ \label{eq:selection-money-surplus}
+\end{equation}
+An interior efficient margin satisfies $v(q)=k(q)$, not $v(q)=AC(q)$. The money-metric assumption is substantive: with wealth effects or distributional social weights, willingness to pay cannot simply be summed as a complete welfare criterion.
+
+\begin{example}[A selected market that stops too soon]
+\label{ex:selection-curves}
+Consider the constructed schedules
+\[
+ v(q)=14-8q,\qquad k(q)=12-8q,\qquad 0\leq q\leq1.
+\]
+Then $AC(q)=12-4q$. The uniform-price competitive allocation is $q=1/2$, $P=10$. It is an equilibrium within the fixed-product model: an entrant's lower price attracts a larger pool with average cost above that price, while a higher price attracts no buyers away from the identical product available at $10$. All buyers have a positive individual surplus from insurance at their own cost, $v(q)-k(q)=2$. Covering everyone is efficient under the stated welfare assumptions. The market creates surplus $1$ rather than $2$; the lost surplus is $1$ per unit of potential population.
+\end{example}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{Figures/selection-costs.pdf}
+\caption[Demand and costs in a selected pool]{The constructed example in which willingness to pay meets average cost before it meets the efficient boundary. Expected cost belongs to the marginal member; average cost belongs to all members already insured.}
+\label{fig:selection-costs}
+\end{figure}
+
+At $P=10$, the marginal buyer values coverage at $10$ but costs only $8$. The obstacle to expansion is the effect of a common lower price on the existing pool. It is possible for the insurer to need $10$ from an enrollee even though the next enrollee would add only $8$ to expected claims. This is the membership externality at the center of the example.
+
+\section{What interventions change}
+
+A subsidy changes the purchase threshold, a mandate changes participation, risk adjustment changes the net cost associated with a member, and contract design changes both value and selection. These are different interventions and need different budgets.
+
+In Example~\ref{ex:selection-curves}, let the supplier receive $P$ while the buyer pays $P-s$. The interior conditions give
+\[
+ 14-8q+s=12-4q,\qquad q=\tfrac12+\tfrac{s}{4},
+\]
+until the upper boundary is reached. A subsidy $s=2$ supports full coverage with supplier revenue $8$ and buyer payment $6$ per enrollee. Financing the subsidy requires $2$ per unit of population. That transfer is not itself a resource loss in equation~\eqref{eq:selection-money-surplus}, but raising it can have distributional consequences and tax costs outside this benchmark. The incremental surplus is only $1$. A public intervention must be evaluated with its financing, not just its take-up effect.
+
+Mandatory membership would also prevent low types from leaving the two-type example, permitting the common full-coverage premium $4.4$. Low types would pay more than their reservation value. This is not a Pareto improvement conditional on known types. Whether an earlier, uninformed individual would prefer a system that also insures the risk of becoming a high type is a different question, taken up in Chapter~\ref{ch:data-solidarity}.
+
+Transfers between insurers can preserve a common consumer price while compensating predictable cost differences. Let $r_\theta$ be a payment to the insurer for enrolling type $\theta$. Its net expected cost becomes $p_\theta b-r_\theta$. Perfectly observing the type for this payment would relax the information constraint, however. In practice the formula can only use available, permitted indicators. Imperfect adjustment may leave incentives to attract members whose residual expected costs are low. An adjustment payment also needs a payer; it is not a new loss-reduction technology.
+
+\section{What evidence must establish}
+
+Finding that claimants buy more coverage is consistent with adverse selection, but does not identify it alone. Coverage may change behavior, and observable prices, income, preferences, eligibility, or access may differ across buyers. A credible investigation must specify what the insurer knew and could price, what the buyer knew before purchase, and which subsequent outcomes this information predicts. The appropriate comparison is conditional on the contract opportunities actually offered.
+
+Theoretical absence of a particular contract is also different from observed absence of a whole market. Expenses, capital scarcity, legal restrictions, and limited demand can each matter. Hendren's analysis of insurance rejections connects private information to missing trade in specific life, disability, and long-term-care settings \cite{hendren2013}. It provides a reason to investigate a no-trade margin, rather than a presumption that every refusal is explained by selection.
+
+The foundational competitive-contract analysis is due to Rothschild and Stiglitz \cite{rothschildstiglitz1976}. Einav and Finkelstein \cite{einavfinkelstein2011} give a useful demand-and-cost framework for empirical welfare analysis. Our numerical examples are constructed to expose the selected-membership budget; they are not estimates from either paper. The next chapter relaxes the fixed-product restriction and asks what a menu can accomplish.
+
+\section*{Exercises}
+\begin{BookExercises}
+\item\label{ex:selection-reservation} Derive equation~\eqref{eq:type-reservation-premium}. Verify both reservation premiums in the two-type square-root example and explain why the $4.4$ premium fails.
+\item\label{ex:selection-product} Under that example's full-coverage-only restriction, verify the high-type-only equilibrium at $P=10$ against every alternative uniform premium. Explain why this does not verify equilibrium when partial coverage is available.
+\item\label{ex:selection-average} Differentiate equation~\eqref{eq:ranked-selection-cost}. For $k(q)=12-8q$, calculate total claims, average costs, and marginal costs at $q=1/2$.
+\item\label{ex:selection-welfare} Solve Example~\ref{ex:selection-curves} and verify the equilibrium against lower and higher price deviations. Compute market and efficient surplus under equation~\eqref{eq:selection-money-surplus}.
+\item\label{ex:selection-subsidy} In the same example, set $s=0.4$. Find enrolment, supplier price, buyer price, subsidy expenditure, and the change in surplus. Distinguish transfers from resource costs.
+\item\label{ex:selection-stability} Suppose suppliers update to the preceding period's average cost in the linear example. Derive the interior price map and determine its local stability. Give a reason why this conclusion need not hold for two discrete types.
+\item\label{ex:selection-evidence} An analyst finds a positive correlation between coverage and losses. Describe one selection explanation, one hidden-action explanation, and the information needed to distinguish them.
+\end{BookExercises}

@@ -1,0 +1,98 @@
+\documentclass[11pt,openany]{book}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[paperwidth=178mm,paperheight=254mm,inner=24mm,outer=22mm,top=23mm,bottom=25mm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[authoryear,round]{natbib}
+\input{Manuscript/design}
+\usepackage[colorlinks,linkcolor=BookTeal,citecolor=BookTeal,urlcolor=BookTeal]{hyperref}
+\urlstyle{same}
+\let\cite\citep
+\renewcommand{\bibsection}{\chapter*{Bibliography}\markboth{Bibliography}{Bibliography}\addcontentsline{toc}{chapter}{Bibliography}}
+\hypersetup{pdftitle={The Theory of Insurance},pdfsubject={Risk sharing, contracts, and credible protection},bookmarksdepth=1}
+\theoremstyle{bookresult}
+\newtheorem{proposition}{Proposition}[chapter]
+\theoremstyle{bookexample}
+\newtheorem{definition}[proposition]{Definition}
+\newtheorem{example}[proposition]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[proposition]{Remark}
+\let\cleardoublepage\clearpage
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\CE}{\operatorname{CE}}
+\newcommand{\ind}{\mathbf 1}
+\setlength{\emergencystretch}{2em}
+\setcounter{tocdepth}{0}
+\begin{document}
+\frontmatter
+\BookCover
+\input{Manuscript/preface}
+\begingroup
+\small
+\linespread{0.95}\selectfont
+\setlength{\parskip}{0pt}
+\tableofcontents
+\endgroup
+\setcounter{tocdepth}{1}
+\cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{List of Figures}
+\begingroup
+\setlength{\parskip}{0pt}
+\renewcommand{\addvspace}[1]{}
+\listoffigures
+\endgroup
+\mainmatter
+\BookPart{Why Insurance Works}{How people value relief from risk, what they can pool, and where common losses remain.}
+\input{Chapters/01-risk-and-value}
+\input{Chapters/02-risk-sharing}
+\input{Chapters/03-limits-of-pooling}
+\input{Chapters/04-saving-and-prevention}
+\BookPart{Designing Insurance Contracts}{How prices, evidence, and incentives shape the payments a contract can deliver.}
+\input{Chapters/05-fixed-promises}
+\input{Chapters/06-optimal-coverage}
+\input{Chapters/07-verification-and-basis-risk}
+\input{Chapters/08-moral-hazard}
+\BookPart{Membership, Information, and Demand}{How the people who join a pool change its costs, and how information changes who joins.}
+\input{Chapters/09-adverse-selection}
+\input{Chapters/10-screening-and-classification}
+\input{Chapters/11-data-and-solidarity}
+\input{Chapters/12-insurance-demand}
+\BookPart{Making Protection Credible}{How assets, capital, and reinsurance support claims and guarantees when payments fall due.}
+\input{Chapters/13-capital-and-reserves}
+\input{Chapters/14-asset-liability-management}
+\input{Chapters/15-guarantees-and-default}
+\input{Chapters/16-liquidity-and-surrender}
+\input{Chapters/17-reinsurance}
+\BookPart{Insurance over Time and as an Institution}{How learning, exit, ownership, and public rules change commitments across dates.}
+\input{Chapters/18-learning-and-reclassification}
+\input{Chapters/19-long-term-contracts}
+\input{Chapters/20-markets-and-organization}
+\input{Chapters/21-public-insurance}
+\BookPart{Important Risks and Wider Consequences}{How the model changes when treatment, survival, other parties, and networks enter the same resource account.}
+\input{Chapters/22-health-and-care}
+\input{Chapters/23-life-and-longevity}
+\input{Chapters/24-liability-and-business}
+\input{Chapters/25-climate-cyber-pandemics}
+\input{Chapters/26-insurance-in-the-economy}
+\appendix
+\input{Appendices/solutions-foundations}
+\input{Appendices/solutions-ch04}
+\input{Appendices/solutions-contracts}
+\input{Appendices/solutions-information}
+\input{Appendices/solutions-security}
+\input{Appendices/solutions-institutions}
+\input{Appendices/solutions-applications}
+\input{Appendices/mathematical-tools}
+\input{Appendices/common-model-atlas}
+\backmatter
+\begingroup
+\small
+\setlength{\bibsep}{2.2pt plus 0.7pt}
+\input{Manuscript/references}
+\endgroup
+\end{document}

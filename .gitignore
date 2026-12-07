@@ -1,0 +1,14 @@
+/tmp/
+/output/
+/book-memory-bank/
+/Outlines/Master_Outline.md
+/Research/*
+!/Research/topic-coverage-review.md
+!/Research/figure-design.md
+!/Research/source-ledger.json
+!/Research/revision-verification.json
+!/Research/verify_*.py
+!/Research/verify_*.json
+!/Research/final-layout-review.md
+!/Research/final-layout-review.json
+__pycache__/

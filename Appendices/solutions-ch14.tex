@@ -1,0 +1,22 @@
+\section{Chapter 14: Assets and liabilities together}
+
+\paragraph{Exercise 14.1.}
+Expected gross claims are $0.9(40)+0.1(100)=46$. Stable assets give payments $(40,100)$, equity $(60,0)$ and no shortfall. Adverse exposure gives payments $(40,10)$, equity $(70,0)$ and shortfall $(0,90)$; expectations are $37,63,9$. The hedge gives payments $(40,100)$, equity $(50,90)$ and no shortfall; expected equity is $54$. In every state payments plus equity equal assets. Giving claims priority makes equity absorb losses first, but limited assets still cap aggregate payments. A different ranking could change the allocation; it cannot change the resources available.
+
+\paragraph{Exercise 14.2.}
+The mean discount factor is $0.9(0.9)+0.1(1.9)=1$. Promised claims value is $51.4$, so the covariance term is $51.4-46=5.4$. Values of the three asset portfolios are respectively $100$, $0.81(110)+0.19(10)=91$, and $0.81(90)+0.19(190)=109$. In this valuation, adverse exposure's actual payments are worth $34.3$ and its missing payments $17.1$, summing to promised value $51.4$; equity is worth $56.7$, and $34.3+56.7=91$. Payoffs in the disaster have higher state value, so a common physical mean does not give a common price.
+
+\paragraph{Exercise 14.3.}
+Differentiation gives $V'=-\sum_t tF_te^{-rt}=-DV$ and $V''=\sum_t t^2F_te^{-rt}=CV$. Applying Taylor's formula separately to assets and liabilities gives the surplus expression. If $D_A=D_B=D$ but $V_A\ne V_B$, its first derivative is $D(V_B-V_A)$, which is not zero unless $D=0$ or the values coincide. The matching condition is equality of dollar durations. These derivatives hold for the specified fixed cash flows and scalar continuous yield, not automatically for an option-dependent liability.
+
+\paragraph{Exercise 14.4.}
+For a rate change $\delta$, exact surplus is $110e^{-2\delta}-100e^{-10\delta}$. At $\delta=-0.01$ it is $1.705055595$; at $\delta=0.01$ it is $17.338112260$. First-order surplus is $10+780\delta$, giving $2.2$ and $17.8$. Dollar convexity difference is $4(110)-100(100)=-9560$, so second-order surplus is $10+780\delta-4780\delta^2$, giving $1.722$ and $17.322$. The remaining approximation error reflects higher-order terms. Asset value rising when rates fall does not prevent surplus falling more through liability valuation.
+
+\paragraph{Exercise 14.5.}
+Factor $100e^{-10\delta}$ from the asset-minus-liability expression to obtain $[(e^{8\delta}+e^{-8\delta})/2-1]$, which is $\cosh(8\delta)-1\geq0$. This uses fixed positive zero-coupon cash flows, an initially flat yield curve, and a common parallel shift. If only year 2 and year 18 yields rise by $0.01$, assets become $50e^{-0.02}+50e^{-0.18}\simeq90.773444236$, while the year 10 liability remains $100$. The deficit is approximately $9.226555764$. One parallel duration constraint does not hedge independent movements of the curve's maturities.
+
+\paragraph{Exercise 14.6.}
+Expanding variance gives $\Var(Z_0)-2x\Cov(Z_0,H)+x^2\Var(H)$. Differentiation gives $x^*=6/4=1.5$ and residual variance $25-36/4=16$. The strictly positive hedge variance makes this the unique quadratic minimum. Default losses depend on tails and thresholds rather than variance alone; collateral and trading constraints may also make the hedge unavailable or require costly funding. Its expected payoff and price can matter for the mean deficit and buyer welfare. A variance calculation omitting those quantities is not a full insurance optimum.
+
+\paragraph{Exercise 14.7.}
+The actual liability is promised value minus the value of default shortfall. If expected underpayment becomes larger or more concentrated in expensive states, actual claim value can fall even though the promised benefit is unchanged. Policyholders then have less reliable protection. This differs from a mutually agreed smaller promise and from prevention that reduces underlying claims while preserving their funding. A favorable arithmetic change in one valuation measure does not by itself establish more resources or better security.

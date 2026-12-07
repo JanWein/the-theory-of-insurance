@@ -1,0 +1,151 @@
+\chapter{Risk and the Value of Insurance}
+\label{ch:risk-value}
+
+A household pays a premium at the beginning of the year. By the end of the year its home is undamaged, its income is intact, and no claim has been made. Nothing has been paid back. It is tempting to conclude that the insurance was a poor purchase. Yet this conclusion judges a decision made before uncertainty was resolved by an outcome observed afterward. A fire extinguisher is not useless because there was no fire. Insurance is valuable for a different but related reason: it changes the household's financial circumstances in the event that there is one.
+
+To understand that value, we need to specify the circumstances that matter, the resources available in each circumstance, and the household's preferences over uncertain resources. No insurance company is needed for this first step. We ask how much a person would give up to replace an uncertain financial burden with a more predictable one. The next chapter asks how a group can produce that improvement through exchange.
+
+\section{Resources, losses, and preferences}
+
+Consider a person with initial resources $w$ and a nonnegative random loss $X$. Initial resources include whatever can be used to meet the loss within the period under consideration. They need not equal total lifetime wealth. A household may own a valuable but illiquid home and still have few resources available to pay a medical bill today. For the moment, however, we treat resources as a single divisible good and ignore borrowing and liquidity restrictions.
+
+Without any transfer, final consumption is
+\begin{equation}
+ c=w-X.\label{eq:uninsured-consumption}
+\end{equation}
+We call this quantity consumption even when some of it could instead be retained as wealth. In a one-period model, it represents the resources left for all valued uses. A later model with several dates will distinguish consumption from saving.
+
+The person evaluates uncertain consumption by expected utility,
+\begin{equation}
+ \E[u(c)],\label{eq:expected-utility}
+\end{equation}
+where $u$ is increasing on an interval containing every feasible consumption level. Increasing utility means that more resources are preferred in any given state. Concavity means that a transfer from a high-consumption outcome to a low-consumption outcome can improve the distribution, even if its average is unchanged. Strict concavity makes this preference strict for a nondegenerate redistribution of that kind.
+
+We initially assume that the probabilities entering the expectation are known and shared by everyone. This is a benchmark, not a description of every insurance decision. People may disagree about flood probabilities, misunderstand exclusions, or distrust an insurer's ability to pay. Keeping these issues out of the first model lets us identify the value of protection even before information and behavior complicate it.
+
+For a running example, let
+\begin{equation}
+ X=LD,\qquad \Prob(D=1)=p,\qquad \Prob(D=0)=1-p,
+ \label{eq:binary-loss}
+\end{equation}
+where $0<p<1$ and $0<L<w$. The loss is $L$ when $D=1$ and zero otherwise. The restriction $w>L$ makes positive-consumption utility functions easy to use. It is not a statement that all insurable losses are affordable without insurance. Insolvency and borrowing constraints will later relax that convenience.
+
+\section{Why the average is not enough}
+
+The expected loss is $\E[X]=pL$, so expected uninsured consumption is $w-pL$. Suppose a credible arrangement could instead charge the certain amount $pL$ and eliminate the loss. Consumption would then be exactly $w-pL$ in both outcomes. The average would be unchanged. Its distribution would be different.
+
+\begin{proposition}[Value of removing a pure risk]
+\label{prop:risk-aversion}
+Let $u$ be concave and let the relevant expectations exist. A certain consumption equal to $\E[c]$ is weakly preferred to random consumption $c$. If $u$ is strictly concave and $c$ is not constant, the preference is strict.
+\end{proposition}
+
+\begin{proof}
+Jensen's inequality gives $u(\E[c])\geq\E[u(c)]$. Strict concavity gives strict inequality for a nonconstant random variable whose values lie in the domain of $u$.
+\end{proof}
+
+This elementary observation explains how an insurance purchase can be worthwhile even if its expected payout is below its premium. The difference pays for a preferable distribution of consumption, as well as for the real costs of providing it. It does not imply that any premium is acceptable. The size of the improvement places an upper bound on the amount the person is willing to pay.
+
+The result also tells us what it does not explain. If utility is linear and there are no other constraints, changing the distribution while keeping its mean fixed creates no value for this person. Insurance can still be valuable to a business whose owners are diversified, but its value must then come from an additional mechanism, such as costly external finance, taxes, lost investment opportunities, or financial distress. Calling a corporation ``risk averse'' without identifying that mechanism would conceal the question.
+
+\section{Certainty equivalents and reservation premiums}
+
+\begin{definition}[Certainty equivalent]
+For a given increasing utility function, the certainty equivalent of random consumption $c$ is the certain amount $\CE(c)$ satisfying
+\begin{equation}
+ u(\CE(c))=\E[u(c)].\label{eq:ce-definition}
+\end{equation}
+It exists whenever the expected utility lies in the range of $u$ and is unique when $u$ is strictly increasing.
+\end{definition}
+
+The certainty equivalent converts the person's evaluation of a distribution into resource units. For a risk-averse person it is no larger than average consumption. The difference
+\begin{equation}
+ \pi(c)=\E[c]-\CE(c)\label{eq:risk-premium}
+\end{equation}
+is the risk premium for bearing that distribution rather than its mean. This use of the word premium refers to a preference measure. It is not yet a market insurance price.
+
+Now consider full protection against $X$ for a certain charge $P$. If protection is actually delivered, consumption is $w-P$. The largest acceptable charge, denoted $P^{\max}$, solves
+\begin{equation}
+ u(w-P^{\max})=\E[u(w-X)].
+\end{equation}
+Consequently,
+\begin{equation}
+ \boxed{P^{\max}=w-\CE(w-X)=\E[X]+\pi(w-X).}
+ \label{eq:reservation-premium}
+\end{equation}
+The reservation premium has two components: the expected financial loss and the value of removing its uncertainty. A competitive supplier's costs may or may not fit below this ceiling. Whether they do is a question about the supply of protection, not about the definition of its value.
+
+\begin{example}[A hypothetical household]
+\label{ex:sqrt-reservation}
+Let $w=100$, $L=40$, $p=0.1$, and $u(c)=\sqrt c$. Without insurance, expected consumption is $96$, but expected utility is
+\[
+ 0.9\sqrt{100}+0.1\sqrt{60}\simeq9.77460.
+\]
+The certainty equivalent is the square of this quantity, approximately $95.54274$. The household would therefore pay up to $4.45726$ for credible full protection. The expected loss is $4$ and the risk premium is approximately $0.45726$. A price of $4.30$ would be acceptable; a price of $4.80$ would not be acceptable under these assumptions. These are illustrative units, not an estimate of actual household preferences.
+\end{example}
+
+A useful feature of this calculation is that its interpretation does not depend on the numerical scale of utility. Replacing $u$ by $a u+d$, with $a>0$, changes neither the certainty equivalent nor the reservation premium. Utility numbers themselves are not money and cannot be compared directly across people without additional assumptions. If an effort cost is later measured in utility units, the same change of scale must also be applied to that cost.
+
+\section{How curvature measures the cost of risk}
+
+The sign of $u''$ identifies aversion to mean-preserving uncertainty. Its magnitude alone does not provide a scale-independent measure. A useful measure is absolute risk aversion,
+\begin{equation}
+ a(c)=-\frac{u''(c)}{u'(c)}.\label{eq:absolute-risk-aversion}
+\end{equation}
+It is unchanged by a positive affine transformation of utility. Relative risk aversion is $r(c)=ca(c)$. Absolute risk aversion is useful for additive monetary risks; relative risk aversion is useful when risks scale with resources.
+
+To see why $a(c)$ matters, write consumption as $\mu+\varepsilon$, where $\E[\varepsilon]=0$ and $\Var(\varepsilon)=\sigma^2$. A second-order Taylor expansion around $\mu$ gives
+\[
+ \E[u(\mu+\varepsilon)]
+ \simeq u(\mu)+\frac12u''(\mu)\sigma^2.
+\]
+For a small risk premium, $u(\mu-\pi)\simeq u(\mu)-u'(\mu)\pi$. Equating these expressions yields
+\begin{equation}
+ \pi\simeq\frac12a(\mu)\sigma^2.\label{eq:small-risk-premium}
+\end{equation}
+Both curvature and the size of the risk matter. This is a local approximation, requiring smoothness and control of the Taylor remainder. It should not be used as if every insurance loss were small. A rare loss that removes most of a household's resources is exactly a case in which higher-order terms may matter greatly.
+
+For square-root utility, $a(c)=1/(2c)$. In Example~\ref{ex:sqrt-reservation}, the variance of uninsured consumption is $144$. Evaluating the approximation at $\mu=96$ gives $\pi\simeq0.375$, below the exact value $0.45726$. The comparison illustrates the difference between an informative local formula and a complete evaluation of a sizeable loss.
+
+Two families of utility functions will recur. Exponential utility,
+\[
+ u(c)=-\exp(-ac),\qquad a>0,
+\]
+has constant absolute risk aversion. For a bounded loss, its maximum full-insurance premium is
+\begin{equation}
+ P^{\max}=\frac1a\log\E[\exp(aX)].\label{eq:cara-reservation}
+\end{equation}
+This follows by factoring $-\exp(-aw)$ out of expected utility and solving the indifference equation. Wealth drops out because absolute risk aversion is constant. The exponential moment must exist; it does not exist for every unbounded loss distribution.
+
+Power utility $u(c)=c^{1-\gamma}/(1-\gamma)$ for $\gamma>0$, $\gamma\neq1$, and logarithmic utility for $\gamma=1$, have constant relative risk aversion $\gamma$ on positive consumption. Their absolute risk aversion is $\gamma/c$. The same monetary risk becomes less burdensome as resources rise, holding other circumstances fixed. Neither family is a universal description of preferences. Each is a controlled way to expose a mechanism without repeatedly solving a new preference problem.
+
+\section{What insurance does and does not restore}
+
+A monetary transfer cannot restore every consequence of an event. A payment after a death can support dependents, but it does not reverse the death. Medical spending may change health, while a cash transfer only changes the resources available in a health state. Treating every adverse event as a cash loss is useful only when the economic question is adequately represented by its financial consequences.
+
+If the value of consumption depends on the state, write utility as $u_s(c)$ rather than using the same function everywhere. Even credible protection need not then aim to make consumption identical across states. An extra unit of consumption may be more useful when ill because care is expensive, or less useful because certain activities are no longer possible. The appropriate comparison is between marginal benefits in the relevant states, together with the cost of transferring resources to them. We will derive that comparison when designing contracts.
+
+The expected-utility benchmark also separates a financial loss from the reason it is painful. A repair bill may be manageable for a wealthy household but disastrous for a household close to a subsistence constraint. Two people facing the same monetary loss can therefore value the same policy differently. Conversely, observing different insurance purchases does not by itself establish different degrees of risk aversion. Prices, wealth, beliefs, other coverage, and the expected reliability of the insurer may differ.
+
+There is a second limitation. Insurance reallocates resources within the set of feasible outcomes. If a storm destroys buildings, transferring money does not recreate those buildings at no cost. Insurance may finance reconstruction, support consumption during recovery, and encourage investment before the event. These are economically important effects. But the loss of real resources remains part of the aggregate constraint. The distinction will become central when many insured people are struck together.
+
+\section{The institutional question}
+
+The analysis so far describes a demand for credible protection. It does not show that an institution can supply protection at an acceptable price. A seller must finance payments, cover real administrative costs, verify claims, and survive bad outcomes. A buyer may also have to retain some exposure to preserve an incentive to prevent losses. There may be information that makes a mutually beneficial exchange hard to arrange.
+
+It is useful to keep three quantities separate. The expected loss describes a physical or economic risk. The reservation premium describes a person's valuation under specified preferences and beliefs. The offered premium describes a market or institutional arrangement. Calling the offered premium ``too high'' is incomplete unless we know which comparison is intended. It may exceed expected claims while still be below willingness to pay. It may be actuarially adequate yet unaffordable to a household. It may be low because the promised protection is unlikely to be delivered.
+
+The natural next question is whether people can create insurance value for one another. If losses occur at different times or to different members, a group may smooth individual burdens without an outside source of wealth. To establish that result we must move from a person's valuation to a feasible allocation of resources among people.
+
+\section*{Literature and further reading}
+
+Pratt's analysis provides the classical connection between utility curvature, risk premiums, and comparative risk aversion \cite{pratt1964}. The demonstrations and hypothetical examples above are developed here from their definitions. Arrow's discussion of medical care emphasizes why uncertainty and information call for attention to institutions as well as prices \cite{arrow1963}. Mossin's contribution is a foundational reference for rational insurance purchasing \cite{mossin1968}; the contract-design chapters will derive the relevant purchasing results directly. The recent handbook volumes provide a broad map of theoretical and applied insurance research \cite{dionne2025a,dionne2025b}.
+
+\section*{Exercises}
+\begin{BookExercises}
+\item\label{ex:ch1-log} A person has resources $100$, faces a loss of $40$ with probability $0.1$, and has logarithmic utility. Calculate the certainty equivalent, risk premium, and largest acceptable premium for full insurance. Compare the result with square-root utility.
+\item\label{ex:ch1-affine} Prove that certainty equivalents and reservation premiums are unchanged when utility is replaced by $a u+d$, with $a>0$. Explain why replacing utility by an arbitrary increasing transformation need not preserve decisions under uncertainty.
+\item\label{ex:ch1-cara} Derive equation~\eqref{eq:cara-reservation}. For a binary loss, differentiate the reservation premium with respect to $p$ and $L$. State the domain and integrability conditions needed for the calculation.
+\item\label{ex:ch1-scaling} Show that the relative risk aversion of power utility is constant. If both wealth and the loss are multiplied by a positive constant, show that the full-insurance reservation premium is multiplied by the same constant.
+\item\label{ex:ch1-riskneutral} A risk-neutral household is offered insurance with premium $P$, promised indemnity $L$, and payment probability $r$ conditional on a loss. The loss probability is $p$. Ignore any partial payments and assume $r$ is known. Find its largest acceptable premium. Explain why using $pL$ instead gives the wrong answer when $r<1$.
+\item\label{ex:ch1-stateutility} Give an example of two increasing concave state-dependent utility functions for which equal consumption in the two states does not equalize marginal utility. Explain why a cash-loss interpretation alone cannot determine the desired allocation.
+\end{BookExercises}

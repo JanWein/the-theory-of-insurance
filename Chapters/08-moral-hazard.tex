@@ -1,0 +1,156 @@
+\chapter{Insurance Changes Behavior}
+\label{ch:moral-hazard}
+
+A contract can pay every valid claim and still alter the frequency or size of those claims. A person who bears a smaller share of a preventable loss may devote less effort to avoiding it. A person who faces a lower price for treatment or repair may use more of it. An insurer can also supply inspections, advice, or services that reduce losses. The contract changes an economic environment in which decisions are made.
+
+This chapter introduces hidden action while holding private risk types fixed. Everyone initially has the same known opportunities and preferences. Losses can be verified and promised payments are credibly funded. The information problem is that the insurer cannot contract directly on the action taken after the policy has been purchased. We first solve a two-action model, so that incentive compatibility can be checked exactly rather than replaced by an unverified local condition.
+
+\section{Timing and the cost of prevention}
+
+At date 0, the policyholder chooses a contract $(P,b)$. She then privately chooses $e\in\{0,1\}$. Low effort gives loss probability $p_0$; high effort gives $p_1<p_0$. A loss of $L$ is then realized, verified, and indemnified by $b$ if it occurs.
+
+Let high effort cost $\psi>0$ in utility units and low effort cost zero. For this chapter, the effort cost is separable from consumption utility:
+\begin{equation}
+ U_e(P,b)=(1-p_e)u(c_0)+p_eu(c_1)-\psi e,
+ \quad c_0=w-P,\quad c_1=w-P-L+b.
+ \label{eq:binary-hidden-action-utility}
+\end{equation}
+This is different from the monetary cost $k(e)$ in Chapter~\ref{ch:saving-prevention}, which reduced resources in both states. The choice gives a particularly clear incentive condition. A positive affine rescaling of $u$ must rescale $\psi$ by the same positive factor; otherwise preferences have been changed, not merely renormalized.
+
+There is no inference here that effort is necessarily unpleasant in every application. The utility cost can represent time, attention, inconvenience, or foregone activities. Nonfinancial benefits of avoiding an accident would require additional state dependence. We focus on the stated financial incentive and separable cost.
+
+\section{The incentive constraint}
+
+High effort is a best response if $U_1\geq U_0$. Subtracting the two expected utilities gives the exact condition
+\begin{equation}
+ \boxed{(p_0-p_1)[u(c_0)-u(c_1)]\geq\psi.}
+ \label{eq:binary-effort-ic}
+\end{equation}
+The contract must leave a sufficient utility difference between avoiding and suffering the loss. Full financial coverage makes $c_0=c_1$, so it cannot induce costly high effort in this model. Some consumption exposure must remain if high effort is to be privately worthwhile.
+
+That observation does not yet identify an optimal contract. A contract might instead accept low effort and provide full insurance. A policyholder might prefer not to buy and choose her own effort while uninsured. An insurer might charge a price that does not cover the claims induced by the actual behavior. All of these alternatives belong in the comparison.
+
+For each target action $e$, the credible risk-neutral supplier's expected participation condition is $P\geq p_e b$ in the no-expense benchmark. A contract targeting high effort must satisfy equation~\eqref{eq:binary-effort-ic}; one targeting low effort must satisfy the reverse inequality. The policyholder chooses the best feasible contract, and it must beat the outside option
+\begin{equation}
+ U^{\mathrm{out}}=\max_{e\in\{0,1\}}
+ \{(1-p_e)u(w)+p_eu(w-L)-\psi e\}.
+ \label{eq:hidden-action-outside-option}
+\end{equation}
+The action in the outside option is chosen, not imposed. Comparing insured high effort only with uninsured low effort would exaggerate the gain from the contract.
+
+\section{A complete logarithmic example}
+
+\begin{example}[Protection that sustains prevention]
+\label{ex:log-moral-hazard}
+Let $w=100$, $L=40$, $p_0=0.2$, $p_1=0.1$, $u(c)=\log c$, and $\psi=0.005$. There are no expenses and the supplier can fund all payments. The choice set is $P\geq0$, $0\leq b\leq40$, with positive consumption.
+
+For high effort, equation~\eqref{eq:binary-effort-ic} becomes
+\[
+ \frac{c_0}{c_1}\geq r,\qquad
+ r=\exp\!\left(\frac{0.005}{0.2-0.1}\right)
+ =e^{0.05}\simeq1.051271.
+\]
+The supplier's expected budget is
+\[
+ 0.9c_0+0.1c_1\leq100-0.1(40)=96.
+\]
+The optimum uses the budget and selects the smallest feasible consumption ratio, $c_0/c_1=r$. It is therefore
+\begin{equation}
+ c_0=\frac{96}{0.9+0.1/r},\qquad c_1=\frac{c_0}{r},
+ \label{eq:log-effort-consumption}
+\end{equation}
+which gives $b\simeq35.29508$ and $P\simeq3.52951$. Expected utility net of effort is approximately $4.559237$.
+
+For low effort, full coverage at its fair price gives $b=40$, $P=8$, and certain consumption $92$. It indeed induces low effort and gives utility approximately $4.521789$. Without a contract, high effort is preferable, giving outside utility approximately $4.549088$. The partial-coverage high-effort contract beats both alternatives and is therefore the preferred implementable contract in this example.
+\end{example}
+
+The example's optimization can be justified globally. In the high-effort branch, the budget and ratio constraint are linear restrictions in $(c_0,c_1)$, and the objective is strictly concave. Along a binding budget, logarithmic expected utility is maximized at equality of consumption if that is feasible. The incentive constraint excludes equality and requires $c_0>c_1$, so the best point is the nearest permitted ratio $r$. The resulting contract satisfies its coverage bounds. In the low-effort branch, Jensen's inequality bounds utility by $\log92$, attained by the feasible full-coverage contract.
+
+At the high-effort optimum the person is indifferent between the two actions. The calculation uses the convention that the recommended high action is chosen at equality. To require strict incentives, lower coverage by a sufficiently small amount and use the corresponding high-effort fair premium. This makes high effort strict and attains a value arbitrarily close to the reported optimum. Tie-breaking conventions are part of implementation, not a reason to ignore the incentive condition.
+
+If effort were contractible, high effort with full coverage would give utility $\log96-0.005\simeq4.559348$. The difference from the implementable value is the incentive cost of leaving risk with the policyholder. The first-best comparison must still include the low-effort alternative; it is not always efficient to induce the higher action merely because the model allows it.
+
+\section{Premiums must reflect induced behavior}
+
+The two lines in Figure~\ref{fig:effort-coverage} separate the gain from preventing a loss from the utility cost of high effort. The gain is evaluated along the candidate high-effort price schedule. Beyond the crossing, a person facing those posted premiums would choose low effort.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{Figures/effort-coverage.pdf}
+\caption[Coverage and the incentive to prevent losses]{Higher indemnity narrows the consumption gap in Example~\ref{ex:log-moral-hazard}. The high-effort fair premium \(0.1b\) applies only where high effort is implemented. Above the crossing it is a counterfactual quote.}
+\label{fig:effort-coverage}
+\end{figure}
+
+The high-effort policy costs less in expected indemnities because it actually induces the lower probability. If the insurer offered the same premium for a full-coverage contract while hoping that high effort continued, the hope would fail. Full coverage would induce low effort, and the supplier's budget would no longer be the one used to quote its price.
+
+This feedback distinguishes moral hazard from an ordinary insurance-demand calculation with an exogenous loss probability. Coverage changes consumption differences, consumption differences change behavior, and behavior changes expected costs. A viable contract must close that loop.
+
+The same reasoning explains why additional unobserved coverage can matter. If another insurer or a private arrangement reimburses the retained exposure, the original contract's consumption incentive can disappear. Exclusive coverage, information about other policies, or terms that account for the complete insurance portfolio can become relevant. Their costs and effects on competition must then be included; exclusivity is not automatically desirable simply because it helps one insurer's model.
+
+We have assumed that the person knows her wealth and that no hidden saving decision alters it. Different wealth can change the utility difference attached to the same nominal deductible. Future borrowing and saving can also change the incentive of a long-term contract. These extensions will return when insurance is placed across time.
+
+\section{What informative outcomes contribute}
+
+The binary loss gives only one observable performance comparison. With several outcomes, a contract can allocate incentive exposure more selectively. Suppose outcome $j$ has positive probabilities $f_1(j)$ under high effort and $f_0(j)$ under low effort. Target high effort and choose consumption $c_j$. Its incentive condition is
+\begin{equation}
+ \sum_j[f_1(j)-f_0(j)]u(c_j)\geq\psi.
+ \label{eq:multistate-effort-ic}
+\end{equation}
+For a fixed target action and resource budget, introduce a nonnegative multiplier $\mu$ on this incentive constraint and multiplier $\eta>0$ on expected resources. At an interior allocation with no binding payment bounds, stationarity gives
+\begin{equation}
+ \frac1{u'(c_j)}
+ =\frac1\eta\left[1+\mu\left(1-\frac{f_0(j)}{f_1(j)}\right)\right].
+ \label{eq:likelihood-incentive-allocation}
+\end{equation}
+To derive it, the coefficient on $u(c_j)$ in the Lagrangian is $f_1(j)+\mu[f_1(j)-f_0(j)]$, while the coefficient on resource cost is $\eta f_1(j)$. Divide the first-order condition by $f_1(j)$. The right side must be positive for the stated interior solution; otherwise bounds or a different characterization must be considered.
+
+An outcome relatively more likely under high effort can be rewarded with higher consumption. An outcome relatively associated with low effort can carry more exposure. Its information about action, not merely its monetary size, matters. This is why a general moral-hazard model does not automatically imply a particular straight deductible or constant coinsurance fraction.
+
+A new observable signal about action can improve this allocation if it adds useful information, is contractible, and can be used or ignored without additional costs. For example, a verifiable safety measure can reduce reliance on a noisy accident outcome. Privacy costs, measurement errors, manipulation, and changes in who can be insured are additional questions. A conclusion about an information improvement inside a fixed hidden-action problem is not a universal conclusion about social data policy.
+
+\section{Continuous actions require global incentives}
+
+If effort is continuous, the proper incentive condition is
+\begin{equation}
+ e\in\mathop{\rm arg\,max}_{\tilde e}
+ \{\E_{\tilde e}[u(w-P-X+I(X))]-v(\tilde e)\}.
+ \label{eq:global-effort-incentive}
+\end{equation}
+A first-order condition for the person's action can be useful but need not be sufficient. It can identify a local minimum or overlook another effort choice that is better. A contract designer who substitutes the first-order condition without the assumptions making it globally valid can produce a contract that the insured person will not follow.
+
+The two-action model avoids that shortcut by comparing every available deviation explicitly. With more actions, numerical methods must similarly check the entire relevant action set or establish sufficient conditions for a reduced approach. The additional technical work serves an economic purpose: it proves that the behavior used to price the contract is actually induced.
+
+\section{Behavior after a loss}
+
+Moral hazard can concern decisions after an adverse event as well as efforts to prevent it. Let $m$ be a treatment or repair activity with resource cost $m$. In a simple conditional model, its monetary-equivalent benefit is an increasing concave function $v(m)$. If the person pays fraction $\tau$ of the bill and the rest is insured, she chooses
+\[
+ \max_{m\geq0}\{v(m)-\tau m\}.
+\]
+An interior private choice satisfies $v'(m)=\tau$. The corresponding unconstrained resource-efficient condition is $v'(m)=1$. If $\tau<1$, private use can exceed that benchmark because the person does not bear the full marginal resource cost. The premium is assumed fixed when the action is taken; it is priced for the anticipated behavior earlier.
+
+For illustration, let $v(m)=5\log(1+m)$. Without coverage of the marginal bill, $\tau=1$ gives $m=4$. With $\tau=0.5$, the private choice is $m=9$. The second choice has a lower value of $v(m)-m$ in this deliberately simple conditional comparison. It does not evaluate the whole ex ante insurance contract, which may have a valuable risk-sharing benefit.
+
+The benchmark changes when access is constrained, treatment has external benefits, the person does not know its effectiveness, or a provider influences the decision. An increase in utilization after insurance can then include valuable care previously forgone. The correct welfare comparison needs the benefits, resource costs, and constraints, rather than a presumption that every induced expenditure is wasteful. Health insurance will require the provider and health state explicitly.
+
+\section{Contracts can organize prevention services}
+
+Insurance is not confined to leaving customers exposed. An insurer can arrange an inspection, finance a protective device, monitor a vulnerable system, or coordinate recovery. These services can change the technology or information in the incentive problem. A deductible is one instrument among several.
+
+The gains depend on who can act effectively and on what the insurer can capture through lower claims or greater demand. A service that helps noncustomers creates a spillover. A service chosen by the insurer can itself be hard for customers to observe, creating an incentive problem on the supplier's side. The same discipline applies: identify the decision, the information, the cost, and the financial consequences for its decision maker.
+
+The preceding chapters assumed a known common risk before the contract. The next part removes that assumption. Customers may arrive with private information about their probability of loss, their preferences, or their willingness to take precautions. Their choice of coverage then changes not only behavior but also the composition of the insured group.
+
+\section*{Literature and further reading}
+
+Holmstrom's analysis connects hidden action, informative observations, and incentive contracts \cite{holmstrom1979}. Parra and Winter develop the insurance-specific theory across ex ante and ex post moral hazard and discuss the restrictions needed for particular contract forms \cite{parrawinter2023}. The two-action calculations here are independently derived pedagogical models. They retain global deviation checks rather than assuming that a local continuous-effort condition establishes implementation.
+
+\section*{Exercises}
+\begin{BookExercises}
+\item\label{ex:ch8-ic} Derive equation~\eqref{eq:binary-effort-ic}. Explain why the cost $\psi$ must change when the scale of $u$ changes, and why an outside-option comparison must allow the uninsured person to choose effort.
+\item\label{ex:ch8-log} Reproduce Example~\ref{ex:log-moral-hazard}, including both effort branches and the outside option. Verify the budget and incentive conditions using unrounded quantities.
+\item\label{ex:ch8-firstbest} Calculate the first-best value when effort is observable in the example. Compare its allocation with the hidden-action optimum and explain the role of the tie-breaking convention at the latter.
+\item\label{ex:ch8-likelihood} Derive equation~\eqref{eq:likelihood-incentive-allocation} from the Lagrangian. For the binary probabilities in the example, calculate $f_0(j)/f_1(j)$ in the no-loss and loss states. Which state supplies a relative reward for high effort?
+\item\label{ex:ch8-expost} For $v(m)=5\log(1+m)$, compute the private use at $\tau=1$ and $\tau=0.5$. Compare $v(m)-m$ at the two choices. Explain why this conditional calculation is not the welfare effect of offering the whole insurance contract.
+\item\label{ex:ch8-otherpolicy} A second policy covers all retained loss. Reevaluate equation~\eqref{eq:binary-effort-ic} and the original premium if effort falls.
+\item\label{ex:ch8-global} Construct a smooth objective with a stationary point that fails to maximize it globally. Explain how equation~\eqref{eq:global-effort-incentive} rules out such deviations.
+\end{BookExercises}

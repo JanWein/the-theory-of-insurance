@@ -1,0 +1,98 @@
+% The type, color, and page styles used by the revised edition.
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{caption}
+
+\definecolor{BookInk}{HTML}{142B2B}
+\definecolor{BookTeal}{HTML}{0C6663}
+\definecolor{BookMuted}{HTML}{506565}
+\definecolor{BookRule}{HTML}{B5CBC5}
+
+\linespread{1.045}
+\setlength{\parskip}{1.35pt plus 0.55pt}
+\setlength{\parindent}{1.1em}
+\setlength{\headheight}{24pt}
+\setlength{\headsep}{13pt}
+\setlength{\footskip}{32pt}
+\setlength{\floatsep}{13pt plus 3pt minus 2pt}
+\setlength{\textfloatsep}{16pt plus 3pt minus 2pt}
+\setlength{\intextsep}{14pt plus 3pt minus 2pt}
+\clubpenalty=10000
+\widowpenalty=10000
+
+\newcommand{\BookKicker}[1]{%
+  {\sffamily\bfseries\footnotesize\color{BookTeal}\textls[110]{#1}}}
+\newcommand{\BookRuleLine}{{\color{BookRule}\rule{\linewidth}{0.55pt}}}
+\newcommand{\BookChapterHeading}{\rmfamily\bfseries\color{BookInk}\fontsize{27}{31}\selectfont}
+\titleformat{\chapter}[display]
+  {\BookChapterHeading}
+  {\BookKicker{\chaptertitlename\ \thechapter}}
+  {9pt}{\raggedright}
+  [\vspace{6pt}{\color{BookRule}\titlerule[0.55pt]}]
+\titleformat{name=\chapter,numberless}[display]
+  {\BookChapterHeading}{}{0pt}{\raggedright}
+  [\vspace{6pt}{\color{BookRule}\titlerule[0.55pt]}]
+\titlespacing*{\chapter}{0pt}{10pt}{16pt}
+
+\newcommand{\BookPartNote}{}
+\newcommand{\BookPart}[2]{\renewcommand{\BookPartNote}{#2}\part{#1}}
+\titleformat{\part}[display]
+  {\rmfamily\bfseries\color{BookInk}\fontsize{32}{36}\selectfont}
+  {\BookKicker{Part \thepart}}{12pt}{\raggedright}
+  [\vspace{11pt}{\color{BookRule}\titlerule[0.55pt]}\vspace{12pt}%
+   \noindent\parbox{0.79\linewidth}{\normalfont\sffamily\color{BookMuted}%
+   \fontsize{12}{17}\selectfont\raggedright\BookPartNote}]
+\titleformat{\section}
+  {\sffamily\bfseries\Large\color{BookInk}}
+  {\color{BookTeal}\thesection}{0.65em}{\raggedright}
+\titlespacing*{\section}{0pt}{2.6ex plus 0.6ex minus 0.3ex}{0.9ex}
+\titleformat{\subsection}
+  {\sffamily\bfseries\large\color{BookInk}}
+  {\color{BookTeal}\thesubsection}{0.65em}{\raggedright}
+\titlespacing*{\subsection}{0pt}{2ex plus 0.5ex minus 0.2ex}{0.7ex}
+\titlespacing*{\paragraph}{0pt}{1.6ex plus 0.35ex minus 0.2ex}{0.7em}
+
+\newenvironment{BookExercises}
+  {\small\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}}
+  {\end{enumerate}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\fancyhead[LE,RO]{\small\sffamily\color{BookMuted}\nouppercase{\leftmark}}
+\fancyfoot[LE,RO]{\small\sffamily\bfseries\color{BookTeal}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{BookRule}\leaders
+  \hrule height \headrulewidth\hfill}\vskip-\headrulewidth}
+\fancypagestyle{plain}{%
+  \fancyhf{}\fancyfoot[LE,RO]{\small\sffamily\bfseries\color{BookTeal}\thepage}%
+  \renewcommand{\headrulewidth}{0pt}}
+
+\captionsetup{font=small,labelfont={bf,sf,color=BookTeal},labelsep=period,
+  justification=raggedright,singlelinecheck=false,skip=7pt}
+\newtheoremstyle{bookresult}
+  {8pt}{8pt}{\itshape}{}{\sffamily\bfseries\color{BookTeal}}{.}{0.6em}{}
+\newtheoremstyle{bookexample}
+  {8pt}{8pt}{\normalfont}{}{\sffamily\bfseries\color{BookTeal}}{.}{0.6em}{}
+
+\newcommand{\BookCover}{%
+  \begin{titlepage}
+    \thispagestyle{empty}
+    \noindent\BookKicker{An insurance economics textbook}\par
+    \vspace{20mm}
+    \noindent{\color{BookInk}\rmfamily\bfseries\fontsize{44}{47}\selectfont
+      The Theory\\of Insurance\par}
+    \vspace{5mm}
+    \noindent{\sffamily\fontsize{13}{17}\selectfont\color{BookMuted}
+      Risk Sharing, Contracts, and Credible Protection\par}
+    \vfill
+    \noindent\includegraphics[width=\linewidth]{Figures/insurance-motif.pdf}\par
+    \vfill
+    \noindent\BookRuleLine\par
+    \noindent\BookKicker{Revised edition \enspace / \enspace December 2026}\par
+  \end{titlepage}%
+}
