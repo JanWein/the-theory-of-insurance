@@ -27,6 +27,9 @@ def sha(path):
 
 def payload():
     paths = [ROOT / 'README.md', ROOT / '.gitignore', ROOT / '.gitattributes', PDF]
+    cover = PDF.with_name('the-theory-of-insurance-front-cover.pdf')
+    if cover.is_file():
+        paths.append(cover)
     for folder in DIRECTORIES:
         for path in (ROOT / folder).rglob('*'):
             if not path.is_file() or '__pycache__' in path.parts:

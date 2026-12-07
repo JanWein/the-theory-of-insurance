@@ -2,7 +2,9 @@
 
 An English-language textbook on risk sharing, contracts, and credible protection. The book uses a common model to examine collective pooling, information, incentives, asset–liability management, guarantees, default, and the role of insurance in the economy.
 
-[Book website](https://janwein.github.io/the-theory-of-insurance/) · [Read the revised PDF](https://janwein.github.io/the-theory-of-insurance/book/the-theory-of-insurance.pdf)
+By Jan-Hendrik Weinert.
+
+[Book website](https://janwein.github.io/the-theory-of-insurance/) · [Read the revised PDF](https://janwein.github.io/the-theory-of-insurance/book/the-theory-of-insurance.pdf) · [Front cover PDF](https://janwein.github.io/the-theory-of-insurance/book/the-theory-of-insurance-front-cover.pdf)
 
 The revised December 2026 edition has 26 chapters in six parts, 20 explanatory figures, 183 worked solutions, 58 references, mathematical tools, and a chapter-by-chapter model atlas.
 
@@ -18,7 +20,7 @@ The revised December 2026 edition has 26 chapters in six parts, 20 explanatory f
 Use Python 3.10 or later and pdfLaTeX with the packages listed in `Manuscript/book.tex` and `Manuscript/design.tex` installed. The figure PDFs and manual bibliography are included.
 
 1. Run `python tools/build_book.py` to compile the PDF into `output/pdf/`.
-2. With Poppler's `pdfinfo` on PATH, run `python tools/build_site.py` to update the copy in `docs/book/` and regenerate all chapter links from the new PDF destinations.
+2. With Poppler's `pdfinfo`, `pdfseparate`, and `pdftoppm` on PATH, run `python tools/build_site.py` to update the copy in `docs/book/`, export the front cover, and regenerate all chapter links from the new PDF destinations.
 3. Run `python -m http.server --directory docs` to preview the site. GitHub Pages serves the `docs` directory on `main`.
 
 To regenerate vector assets, run `python Figures/make_figures.py` with ReportLab installed. The site fonts include their SIL Open Font License notices in `docs/assets/fonts/`.

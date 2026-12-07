@@ -11,6 +11,9 @@
 \definecolor{BookTeal}{HTML}{0C6663}
 \definecolor{BookMuted}{HTML}{506565}
 \definecolor{BookRule}{HTML}{B5CBC5}
+\definecolor{BookMint}{HTML}{87D1C1}
+\definecolor{BookPaper}{HTML}{F8FAF7}
+\definecolor{BookCoverRule}{HTML}{3C6060}
 
 \linespread{1.045}
 \setlength{\parskip}{1.35pt plus 0.55pt}
@@ -81,18 +84,46 @@
 
 \newcommand{\BookCover}{%
   \begin{titlepage}
-    \thispagestyle{empty}
-    \noindent\BookKicker{An insurance economics textbook}\par
-    \vspace{20mm}
-    \noindent{\color{BookInk}\rmfamily\bfseries\fontsize{44}{47}\selectfont
+    \pagecolor{BookInk}%
+    \color{BookPaper}\raggedright
+    \noindent{\color{BookMint}\sffamily\bfseries\footnotesize
+      \textls[135]{INSURANCE ECONOMICS}}\par
+    \vspace{16mm}
+    \noindent{\rmfamily\bfseries\fontsize{51}{51}\selectfont
       The Theory\\of Insurance\par}
-    \vspace{5mm}
-    \noindent{\sffamily\fontsize{13}{17}\selectfont\color{BookMuted}
-      Risk Sharing, Contracts, and Credible Protection\par}
+    \vspace{4.5mm}
+    \noindent{\color{BookRule}\sffamily\fontsize{12}{16}\selectfont
+      \BookSubtitle\par}
+    \vspace{8mm}
+    \noindent{\sffamily\bfseries\fontsize{17}{21}\selectfont
+      \BookAuthor\par}
     \vfill
     \noindent\includegraphics[width=\linewidth]{Figures/insurance-motif.pdf}\par
     \vfill
-    \noindent\BookRuleLine\par
-    \noindent\BookKicker{Revised edition \enspace / \enspace December 2026}\par
+    \noindent{\color{BookCoverRule}\rule{\linewidth}{0.55pt}}\par
+    \noindent{\color{BookRule}\sffamily\footnotesize
+      \textls[75]{REVISED EDITION}\hfill December 2026}\par
+  \end{titlepage}%
+  \nopagecolor
+}
+
+\newcommand{\BookTitlePage}{%
+  \begin{titlepage}
+    \raggedright
+    \vspace*{37mm}
+    \noindent\BookKicker{Revised edition}\par
+    \vspace{9mm}
+    \noindent{\color{BookInk}\rmfamily\bfseries\fontsize{35}{39}\selectfont
+      The Theory\\of Insurance\par}
+    \vspace{4mm}
+    \noindent{\color{BookMuted}\sffamily\fontsize{13}{17}\selectfont
+      \BookSubtitle\par}
+    \vspace{10mm}
+    \noindent{\color{BookTeal}\rule{25mm}{0.8pt}}\par
+    \vspace{4mm}
+    \noindent{\color{BookInk}\sffamily\bfseries\fontsize{16}{20}\selectfont
+      \BookAuthor\par}
+    \vfill
+    \noindent\BookKicker{December 2026}\par
   \end{titlepage}%
 }

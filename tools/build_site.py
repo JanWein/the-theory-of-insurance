@@ -5,6 +5,7 @@ import json
 import re
 import shutil
 import subprocess
+import tempfile
 from pathlib import Path
 from string import Template
 
@@ -12,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PDF = ROOT / "output" / "pdf" / "the-theory-of-insurance.pdf"
 DOCS = ROOT / "docs"
 PDF_URL = "book/" + PDF.name
+COVER_NAME = "the-theory-of-insurance-front-cover.pdf"
 ROMAN = ("I", "II", "III", "IV", "V", "VI")
 
 
@@ -19,6 +21,21 @@ def pdf_info(*options):
     return subprocess.check_output(
         ["pdfinfo", *options, str(PDF)], text=True, encoding="utf-8", errors="replace"
     )
+
+
+def export_cover():
+    assets = DOCS / "assets"
+    assets.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory() as directory:
+        work = Path(directory)
+        subprocess.run(["pdfseparate", "-f", "1", "-l", "1", str(PDF),
+                        str(work / "cover-%d.pdf")], check=True, capture_output=True)
+        subprocess.run(["pdftoppm", "-f", "1", "-l", "1", "-scale-to", "1200",
+                        "-singlefile", "-png", str(PDF), str(work / "book-cover")],
+                       check=True, capture_output=True)
+        shutil.copyfile(work / "cover-1.pdf", PDF.with_name(COVER_NAME))
+        shutil.copyfile(work / "cover-1.pdf", DOCS / "book" / COVER_NAME)
+        shutil.copyfile(work / "book-cover.png", assets / "book-cover.png")
 
 
 def build():
@@ -31,7 +48,11 @@ def build():
     }
     if set(pages) != {chapter["number"] for chapter in chapters}:
         raise SystemExit("Current PDF chapter destinations do not match the book structure.")
-    page_count = int(re.search(r"^Pages:\s+(\d+)", pdf_info(), re.M).group(1))
+    metadata = pdf_info()
+    page_count = int(re.search(r"^Pages:\s+(\d+)", metadata, re.M).group(1))
+    author = re.search(r"^Author:[ \t]*(\S[^\n]*)$", metadata, re.M)
+    if not author:
+        raise SystemExit("The current PDF must include its author in the document metadata.")
     sources = [(ROOT / chapter["file"]).read_text(encoding="utf-8") for chapter in chapters]
     figure_count = sum(source.count(r"\begin{figure}") for source in sources)
     solution_count = sum(len(re.findall(r"^\\item\\label\{ex:", source, re.M)) for source in sources)
@@ -59,6 +80,7 @@ def build():
         parts.append("\n".join(part_html))
     template = Template((ROOT / "Website" / "index.html").read_text(encoding="utf-8"))
     index = template.substitute(
+        author=html.escape(author.group(1).strip()),
         chapter_count=len(chapters),
         figure_count=figure_count,
         solution_count=solution_count,
@@ -68,6 +90,7 @@ def build():
         alm_link=chapter_link(14),
     )
     (DOCS / "book").mkdir(parents=True, exist_ok=True)
+    export_cover()
     shutil.copyfile(PDF, DOCS / PDF_URL)
     (DOCS / "index.html").write_text(index, encoding="utf-8")
     print(f"Generated site with {len(chapters)} chapter links and the {page_count}-page PDF.")

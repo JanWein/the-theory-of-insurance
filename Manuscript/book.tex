@@ -5,12 +5,14 @@
 \usepackage{graphicx}
 \usepackage{booktabs}
 \usepackage[authoryear,round]{natbib}
+\newcommand{\BookAuthor}{Jan-Hendrik Weinert}
+\newcommand{\BookSubtitle}{Risk Sharing, Contracts, and Credible Protection}
 \input{Manuscript/design}
 \usepackage[colorlinks,linkcolor=BookTeal,citecolor=BookTeal,urlcolor=BookTeal]{hyperref}
 \urlstyle{same}
 \let\cite\citep
 \renewcommand{\bibsection}{\chapter*{Bibliography}\markboth{Bibliography}{Bibliography}\addcontentsline{toc}{chapter}{Bibliography}}
-\hypersetup{pdftitle={The Theory of Insurance},pdfsubject={Risk sharing, contracts, and credible protection},bookmarksdepth=1}
+\hypersetup{pdftitle={The Theory of Insurance},pdfauthor={\BookAuthor},pdfsubject={\BookSubtitle},bookmarksdepth=1}
 \theoremstyle{bookresult}
 \newtheorem{proposition}{Proposition}[chapter]
 \theoremstyle{bookexample}
@@ -28,8 +30,11 @@
 \setlength{\emergencystretch}{2em}
 \setcounter{tocdepth}{0}
 \begin{document}
-\frontmatter
+\hypersetup{pageanchor=false}
 \BookCover
+\frontmatter
+\hypersetup{pageanchor=true}
+\BookTitlePage
 \input{Manuscript/preface}
 \begingroup
 \small
